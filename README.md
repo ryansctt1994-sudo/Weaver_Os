@@ -4,6 +4,24 @@
 
 Weaver OS is a compact verification spine for checking authority claims, replay protection, schema alignment, and release provenance. The repository is intentionally kept small: useful code, tests, schemas, and promotion rules stay; speculative or non-executable material belongs in external research notes until it has implementation evidence.
 
+## For reviewers: start here
+
+| Question | Where |
+| --- | --- |
+| What does the runtime actually enforce, and what is schema-only? | [`docs/ENFORCED_VS_METADATA.md`](docs/ENFORCED_VS_METADATA.md) |
+| What is not claimed? | [`audit-package/LIMITATIONS_AND_NONCLAIMS.md`](audit-package/LIMITATIONS_AND_NONCLAIMS.md) and [Security Boundary](#security-boundary) below |
+| How do I reproduce the replay package? | [`audit-package/REPRODUCTION_INSTRUCTIONS.md`](audit-package/REPRODUCTION_INSTRUCTIONS.md). Its `SHA256SUMS.txt` is still a placeholder until the package is frozen, so step 1 cannot be completed yet. |
+| What earns promotion? | [`docs/PROMOTION_RULES.md`](docs/PROMOTION_RULES.md) |
+
+Fastest local check (about a minute):
+
+```bash
+python -m pip install -e ".[dev]"
+pytest -q                                  # verifier, policy, replay, release tests
+python -m tools.check_verifier_mutations   # verifier gate mutations must be killed
+bash demo/run_demo.sh                      # ACCEPT / REJECT / REJECT / DEFER verdict sequence
+```
+
 ## Portfolio Status
 
 See [`PORTFOLIO_STATUS.md`](PORTFOLIO_STATUS.md) for the canonical portfolio status and [`PORTFOLIO_REGISTRY.md`](PORTFOLIO_REGISTRY.md) for the complete repository/upstream provenance inventory.
@@ -110,7 +128,10 @@ EVIDENCE_NOT_FROZEN
 AUTHORITY_NOT_EARNED
 ```
 
-Production deployment still requires persistent replay-cache storage with atomic multi-process semantics, operational key management, deployment-specific governance policy, and independent replay receipts.
+`weaver_runtime.replay_cache.SQLiteReplayCache` provides a persistent replay cache whose
+check-and-record is a single atomic SQLite insert on one host. Production deployment still
+requires replay state shared across hosts, operational key management, deployment-specific
+governance policy, and independent replay receipts.
 
 ## License
 
