@@ -36,13 +36,14 @@ jobs:
         run: python -m pytest -q test_gate1_replay_failclosed.py
 
       - name: Run Gate 1 harness
+        id: harness
         working-directory: weaver_auth/bedrock/tests
         run: python test_all_harnesses.py
 
       - name: Upload execution receipt
-        if: always()
+        if: ${{ !cancelled() && (steps.harness.outcome == 'success' || steps.harness.outcome == 'failure') }}
         uses: actions/upload-artifact@v4
         with:
           name: gate1-execution-receipt
           path: weaver_auth/receipts/execution_receipt.json
-          if-no-files-found: warn
+          if-no-files-found: error
