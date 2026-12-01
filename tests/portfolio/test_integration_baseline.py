@@ -20,8 +20,10 @@ def test_baseline_is_pinned_and_not_authority():
     repos = MANIFEST["components"]
     assert len({r["repository"] for r in repos}) == len(repos)
     assert all(re.fullmatch(r"[0-9a-f]{40}", r["commit"]) for r in repos)
-    assert SPEC["commit"] == next(r["commit"] for r in repos if r["repository"].endswith("/Weaver_Os"))
-    assert hashlib.sha1(b"blob " + str(len(RAW)).encode() + b"\0" + RAW).hexdigest() == SPEC["git_blob_sha1"]
+    weaver = next(r for r in repos if r["repository"].endswith("/Weaver_Os"))
+    assert SPEC["commit"] == weaver["commit"]
+    blob = b"blob " + str(len(RAW)).encode() + b"\0" + RAW
+    assert hashlib.sha1(blob).hexdigest() == SPEC["git_blob_sha1"]
     assert len(VECTORS["valid"]) == SPEC["valid_vectors"]
     assert len(VECTORS["reject"]) == SPEC["reject_vectors"]
 
