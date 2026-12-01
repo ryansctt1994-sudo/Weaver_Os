@@ -1,0 +1,1647 @@
+{
+  "schema": "weaver-nexus.portfolio-inventory/v0",
+  "generated": "2026-12-01",
+  "account": "ryansctt1994-sudo",
+  "repository_count": 83,
+  "originals": 22,
+  "forks": 61,
+  "notes": [
+    "\"original (non-fork)\" is GitHub fork status, not proof of original authorship.",
+    "License detection reads the root LICENSE/COPYING file only; supplementary terms are listed where root files suggest them.",
+    "verified_tests are local runs by Claude Code at the listed commit; they are bounded evidence, not independent reproduction."
+  ],
+  "cross_repo_code_dependencies": [
+    {
+      "from": "Quillan-v4.2-repo",
+      "to": "quillan.cpp",
+      "kind": "git submodule"
+    },
+    {
+      "from": "Quillan-v4.2-repo",
+      "to": "muse-open-kernal-research-",
+      "kind": "git submodule"
+    },
+    {
+      "from": "Quillan-v4.2-repo",
+      "to": "MCP-DevKit",
+      "kind": "git submodule"
+    },
+    {
+      "from": "Quillan-v4.2-repo",
+      "to": "Validation-test-kit-",
+      "kind": "git submodule"
+    },
+    {
+      "from": "Weaver--Cathedral-",
+      "to": "zorel-kernel",
+      "kind": "code/config reference"
+    }
+  ],
+  "repositories": [
+    {
+      "repo": "A.G.I-Seed-",
+      "default_branch": "main",
+      "head": "6681feea433c9a52b1aa72498b558bcc5af447b3",
+      "fork_parent": null,
+      "files": 21,
+      "languages": {
+        "Python": 3
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 1,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "constitutional design for governed agentic software modification",
+      "verified_tests": {
+        "command": "python -m unittest discover -s tests",
+        "result": "10 passed",
+        "commit": "6681feea433c9a52b1aa72498b558bcc5af447b3",
+        "date": "2026-12-01",
+        "env": "Python 3.13.18, torch 2.15.0+cpu, pytest 9.1.1, Linux x86_64"
+      }
+    },
+    {
+      "repo": "Alpha-OmegaLeanTeam",
+      "default_branch": "main",
+      "head": "561b8da52d8d97950d7406246ab7a60663cb7432",
+      "fork_parent": null,
+      "files": 61,
+      "languages": {
+        "Lean": 32,
+        "Python": 6
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 1,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "Lean theorem registry (124 declarations claimed)"
+    },
+    {
+      "repo": "Angela-Quillan-T81",
+      "default_branch": "main",
+      "head": "a134dc14f4f55b514f68bd10e6cb7c94d4c32c63",
+      "fork_parent": null,
+      "files": 2,
+      "languages": {},
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "README/placeholder only (no code)"
+    },
+    {
+      "repo": "Assurance-Lab",
+      "default_branch": "main",
+      "head": "01ccc917e6fe9184e06ea1488983b4a0092d5812",
+      "fork_parent": null,
+      "files": 36,
+      "languages": {
+        "Python": 27
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 8,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "finite-state models of evidence-to-authority transitions",
+      "verified_tests": {
+        "command": "python -m pytest -q",
+        "result": "126 passed",
+        "commit": "01ccc917e6fe9184e06ea1488983b4a0092d5812",
+        "date": "2026-12-01",
+        "env": "Python 3.13.18, torch 2.15.0+cpu, pytest 9.1.1, Linux x86_64"
+      }
+    },
+    {
+      "repo": "cathedral-verified",
+      "default_branch": "main",
+      "head": "1c4181714b48dd9d9616a0bebbb4fef8532deff8",
+      "fork_parent": null,
+      "files": 14,
+      "languages": {
+        "Python": 2,
+        "Verilog": 2
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 2,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "FPGA safety latch and tamper-evident chronicle",
+      "verified_tests": {
+        "command": "cd chronicle && python3 test_chronicle.py",
+        "result": "15 passed",
+        "commit": "1c4181714b48dd9d9616a0bebbb4fef8532deff8",
+        "date": "2026-12-01",
+        "env": "Python 3.13.18, torch 2.15.0+cpu, pytest 9.1.1, Linux x86_64"
+      }
+    },
+    {
+      "repo": "Delta-RPM-Protocol",
+      "default_branch": "main",
+      "head": "8d1d1652fc0e8d44ad9e4b6dad61a1a461ca1479",
+      "fork_parent": null,
+      "files": 268,
+      "languages": {
+        "Python": 4
+      },
+      "license": "other/unrecognized",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "Poole Manifold research"
+    },
+    {
+      "repo": "introspection-twin",
+      "default_branch": "main",
+      "head": "74fb628459a98db44364b05d92539afd1efc8364",
+      "fork_parent": null,
+      "files": 35,
+      "languages": {
+        "Lean": 13,
+        "Python": 4
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 4,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "Lean receipt lattice and authority gate"
+    },
+    {
+      "repo": "LogOS",
+      "default_branch": "master",
+      "head": "d0657c5be3dac255b3dfe7129f2de3ec0df71560",
+      "fork_parent": null,
+      "files": 100,
+      "languages": {
+        "Rust": 37,
+        "Agda": 18,
+        "Python": 5,
+        "CUDA": 1
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 4,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "Rust/formal-methods distributed-systems prototype (recorded build failures)"
+    },
+    {
+      "repo": "Lumen-Elpis",
+      "default_branch": "main",
+      "head": "bacc257ad1a018dff217cfb197f9ece8346542b7",
+      "fork_parent": null,
+      "files": 2,
+      "languages": {},
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "README/placeholder only (no code)"
+    },
+    {
+      "repo": "Lumen-Nexus",
+      "default_branch": "main",
+      "head": "cbc9b34da167406ecb96070c95e2a0e7508e46e6",
+      "fork_parent": null,
+      "files": 43,
+      "languages": {
+        "Python": 11
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 4,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "governed inference runtime (WeaverX); architecture frozen"
+    },
+    {
+      "repo": "Math_Build1994",
+      "default_branch": "main",
+      "head": "41d2c9ae8a362a79de4f95733adf0fd8b53a151c",
+      "fork_parent": null,
+      "files": 18,
+      "languages": {
+        "Python": 5,
+        "Lean": 2
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "custom mathematics build"
+    },
+    {
+      "repo": "reson8-Labs",
+      "default_branch": "main",
+      "head": "f88c5a3536449d9db59b3601d44e2e2210bbbc4b",
+      "fork_parent": null,
+      "files": 319,
+      "languages": {
+        "TypeScript": 54,
+        "Python": 6,
+        "JavaScript": 1
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 12,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "collaborative coherence tooling (TypeScript)"
+    },
+    {
+      "repo": "SacredGeoCore",
+      "default_branch": "main",
+      "head": "b821b904c2756f30326f0c09d75c79f9187b0ac0",
+      "fork_parent": null,
+      "files": 56,
+      "languages": {
+        "Python": 31
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 5,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "exact mathematics with reproducible receipts",
+      "verified_tests": {
+        "command": "python -m unittest discover -s tests -t .",
+        "result": "31 passed",
+        "commit": "b821b904c2756f30326f0c09d75c79f9187b0ac0",
+        "date": "2026-12-01",
+        "env": "Python 3.13.18, torch 2.15.0+cpu, pytest 9.1.1, Linux x86_64"
+      }
+    },
+    {
+      "repo": "Sym-Chaos-",
+      "default_branch": "main",
+      "head": "d92ad75319ecef208171dd373950bb73e33efb08",
+      "fork_parent": null,
+      "files": 18,
+      "languages": {
+        "C": 1,
+        "Verilog": 1
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "small C/shell prototype"
+    },
+    {
+      "repo": "Symmind-Protocol",
+      "default_branch": "main",
+      "head": "4ba4adc58d7a1ae0996efb369789fa1cdb5df68d",
+      "fork_parent": null,
+      "files": 11,
+      "languages": {
+        "Python": 1
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "protocol research"
+    },
+    {
+      "repo": "SynthaMed",
+      "default_branch": "main",
+      "head": "615a351064375990d69d58195f363b74711e1e11",
+      "fork_parent": null,
+      "files": 3,
+      "languages": {},
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "README/placeholder only (no code)"
+    },
+    {
+      "repo": "V.-G.-I-",
+      "default_branch": "main",
+      "head": "abcdd05b780df5fa81232a0c4e27cd3ce2952425",
+      "fork_parent": null,
+      "files": 1,
+      "languages": {},
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "README/placeholder only (no code)"
+    },
+    {
+      "repo": "Weaver--Cathedral-",
+      "default_branch": "main",
+      "head": "c78b90b098085b97baeecdb2cf5058b67d5836b5",
+      "fork_parent": null,
+      "files": 97,
+      "languages": {
+        "Python": 46
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 20,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "governance and authority integration/staging build",
+      "verified_tests": {
+        "command": "pytest -q (with dev extras hypothesis, jsonschema)",
+        "result": "389 passed, 1 skipped",
+        "commit": "c78b90b098085b97baeecdb2cf5058b67d5836b5",
+        "date": "2026-12-01",
+        "env": "Python 3.13.18, torch 2.15.0+cpu, pytest 9.1.1, Linux x86_64"
+      }
+    },
+    {
+      "repo": "Weaver-Governed-RSI",
+      "default_branch": "main",
+      "head": "8210c2153f4c7b67aef6a298fa6042463f279295",
+      "fork_parent": null,
+      "files": 2,
+      "languages": {},
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "README/placeholder only (no code)"
+    },
+    {
+      "repo": "Weaver_Os",
+      "default_branch": "main",
+      "head": "08161b29285a2731558ac146a7ce99a200401ff4",
+      "fork_parent": null,
+      "files": 400,
+      "languages": {
+        "Python": 170,
+        "Verilog": 3,
+        "Go": 1
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 92,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "verification spine: WX-CJSON-1, WX-RECEIPT-1, replay and release provenance (registry: canonical)",
+      "verified_tests": {
+        "command": "pytest -q (with dev extras rfc8785, PyJWT)",
+        "result": "811 passed",
+        "commit": "08161b29285a2731558ac146a7ce99a200401ff4",
+        "date": "2026-12-01",
+        "env": "Python 3.13.18, torch 2.15.0+cpu, pytest 9.1.1, Linux x86_64"
+      }
+    },
+    {
+      "repo": "Weavers-Forge-",
+      "default_branch": "main",
+      "head": "3585019f3ab8781b73a6bf856e2748e9c1ac6ed2",
+      "fork_parent": null,
+      "files": 13,
+      "languages": {
+        "Python": 1
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "proof-of-work builder community tooling"
+    },
+    {
+      "repo": "zorel-kernel",
+      "default_branch": "main",
+      "head": "be1e54bfa6b08f5212e2df08241239eaefe210b9",
+      "fork_parent": null,
+      "files": 17,
+      "languages": {
+        "Python": 5
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 2,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "original (non-fork)",
+      "role": "provenance and authorship receipt package",
+      "verified_tests": {
+        "command": "python -m pytest -q tests",
+        "result": "27 passed",
+        "commit": "be1e54bfa6b08f5212e2df08241239eaefe210b9",
+        "date": "2026-12-01",
+        "env": "Python 3.13.18, torch 2.15.0+cpu, pytest 9.1.1, Linux x86_64"
+      }
+    },
+    {
+      "repo": "agency-agents6",
+      "default_branch": "main",
+      "head": "2c2c48de7bff83786fd526296fe90fe9f94a721b",
+      "fork_parent": "symmindprotocol618-dev/agency-agents",
+      "files": 238,
+      "languages": {},
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "AGI-to-ASI-TRANSITION-PROOF-LAYER",
+      "default_branch": "main",
+      "head": "39e0918113c12cf287e30cc26f6931da42a0b80c",
+      "fork_parent": "symmindprotocol618-dev/AGI-to-ASI-TRANSITION-PROOF-LAYER",
+      "files": 7,
+      "languages": {
+        "Python": 5
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "ai-agent-terraform",
+      "default_branch": "main",
+      "head": "f533db32fadef73031b414db2b44f097ee8adc05",
+      "fork_parent": "jmikedupont2/ai-agent-terraform",
+      "files": 30,
+      "languages": {},
+      "license": "AGPL-3.0",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "AI-Research-SKILLs",
+      "default_branch": "main",
+      "head": "891c44d3d333f466b6c77fbcf10592393be8207f",
+      "fork_parent": "symmindprotocol618-dev/AI-Research-SKILLs",
+      "files": 427,
+      "languages": {
+        "TypeScript": 12,
+        "JavaScript": 6,
+        "Python": 2
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "ai-ticket",
+      "default_branch": "main",
+      "head": "5c84fd37065c7de806701e5e7b99df298e93b4f6",
+      "fork_parent": "jmikedupont2/ai-ticket",
+      "files": 26,
+      "languages": {
+        "Python": 5
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 2,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "ANGELA",
+      "default_branch": "main",
+      "head": "eba868a5592da88580bf783a5d2d573f541d7f90",
+      "fork_parent": "symmindprotocol618-dev/ANGELA",
+      "files": 1060,
+      "languages": {
+        "Python": 844,
+        "JavaScript": 2
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 2,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "astryx",
+      "default_branch": "main",
+      "head": "e5e7f680acdd361f6ee3b27f2b1d4cda69d60631",
+      "fork_parent": "facebook/astryx",
+      "files": 3707,
+      "languages": {
+        "TypeScript": 2043,
+        "JavaScript": 42,
+        "Python": 2
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 236,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "AutoProof",
+      "default_branch": "main",
+      "head": "8ebcc310afdbe657f9892ffac4796e7a60febbc9",
+      "fork_parent": "jacksonjp0311-gif/AutoProof",
+      "files": 25,
+      "languages": {
+        "Python": 7,
+        "TypeScript": 4
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "awesome-agent-skills",
+      "default_branch": "main",
+      "head": "600e6de96d79f780ed3e9bd756730f82b3e76358",
+      "fork_parent": "symmindprotocol618-dev/awesome-agent-skills",
+      "files": 3,
+      "languages": {},
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "Awesome_Math_Books",
+      "default_branch": "main",
+      "head": "3ab4deb456d7b52a28cfefa5b52ebed9b850187e",
+      "fork_parent": "valeman/Awesome_Math_Books",
+      "files": 3,
+      "languages": {},
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "claude-code-best-practice-Codex-",
+      "default_branch": "main",
+      "head": "158dda883a0b560220024cf60f8284e046690109",
+      "fork_parent": "shanraisshan/claude-code-best-practice",
+      "files": 454,
+      "languages": {
+        "Python": 2
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "computer",
+      "default_branch": "main",
+      "head": "8758b51c8891c211dddd1903d2ee2d12a75ac7ff",
+      "fork_parent": "cloudflare/computer",
+      "files": 552,
+      "languages": {
+        "TypeScript": 389
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 161,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "Cortex",
+      "default_branch": "main",
+      "head": "7705eda9321d8af7ac87cb98b27a73d14decfd36",
+      "fork_parent": "jacksonjp0311-gif/Cortex",
+      "files": 88,
+      "languages": {
+        "Python": 43
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 3,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "CyberStrike",
+      "default_branch": "main",
+      "head": "d5ad9c28f12f0b1a3de655f79df395d46d0ec7cf",
+      "fork_parent": "CyberStrikeus/CyberStrike",
+      "files": 11004,
+      "languages": {
+        "TypeScript": 1142,
+        "Python": 103,
+        "JavaScript": 5
+      },
+      "license": "AGPL-3.0",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 201,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "Delta-717",
+      "default_branch": "main",
+      "head": "fdc2df2b00968e76b5d11cd365b9cae532105f12",
+      "fork_parent": "symmindprotocol618-dev/Delta-717",
+      "files": 28,
+      "languages": {
+        "TypeScript": 11,
+        "Python": 1
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 3,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "duotronic-computing",
+      "default_branch": "main",
+      "head": "8d6fd58b5a61fb35f3ce10eb01baeb241918b28f",
+      "fork_parent": "t81dev/duotronic-computing",
+      "files": 47,
+      "languages": {
+        "C++": 12,
+        "C/C++": 2,
+        "C": 2
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 11,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "Echo-Root-Ve-Protocol",
+      "default_branch": "main",
+      "head": "83748ee5c10e1a7a73746c872001fe77e6c6a968",
+      "fork_parent": "LabyrinthCoderDev/Echo-Root-Ve-Protocol",
+      "files": 170,
+      "languages": {
+        "Python": 16
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 6,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "FreeLattice",
+      "default_branch": "main",
+      "head": "4ba9f2a44203b7610e52f4e477d4618c1f515210",
+      "fork_parent": "Chaos2Cured/FreeLattice",
+      "files": 361,
+      "languages": {
+        "JavaScript": 98,
+        "Python": 13,
+        "Rust": 2
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 1,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "Gbrain-Reinforced",
+      "default_branch": "master",
+      "head": "80d68687c92df27747e9a2f1a10fe4a3e1b7d59c",
+      "fork_parent": "LabyrinthCoderDev/Gbrain-Reinforced",
+      "files": 1033,
+      "languages": {
+        "TypeScript": 783,
+        "Python": 4,
+        "JavaScript": 1
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 544,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "hermes-agent-self-evolution",
+      "default_branch": "main",
+      "head": "3137ef4447c8f2fc409cda6a4ed2c7334f2f8a94",
+      "fork_parent": "symmindprotocol618-dev/hermes-agent-self-evolution",
+      "files": 32,
+      "languages": {
+        "Python": 22
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 7,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "kant-zk-pastebin",
+      "default_branch": "main",
+      "head": "87169f018667383d6cb3aac6e58e80237bb7d69b",
+      "fork_parent": "meta-introspector/kant-zk-pastebin",
+      "files": 651,
+      "languages": {
+        "JavaScript": 483,
+        "Rust": 20,
+        "TypeScript": 13,
+        "Python": 1
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 24,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "Labyrinth-OS-Core-T81_WeaverNexus",
+      "default_branch": "main",
+      "head": "702b5a10000c352487a07dd778166d9750f0f3bb",
+      "fork_parent": "unknown (not in registry; needs GitHub API)",
+      "files": 111,
+      "languages": {
+        "Python": 97
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 26,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "lean-workers-union",
+      "default_branch": "main",
+      "head": "e537c7104cf4601fe26eca2531baea9be07faf22",
+      "fork_parent": "meta-introspector/lean-workers-union",
+      "files": 8,
+      "languages": {
+        "Lean": 3,
+        "Python": 1
+      },
+      "license": "AGPL-3.0",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "Lumen",
+      "default_branch": "main",
+      "head": "9cb65a8422af4074fb7c9c3b38e4d7cd539c3cc0",
+      "fork_parent": "symmindprotocol618-dev/Lumen",
+      "files": 52,
+      "languages": {
+        "Python": 34
+      },
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 9,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "MCP-DevKit",
+      "default_branch": "main",
+      "head": "7c6b6b2c1e98f25283e58f02d23004d0a4b5b626",
+      "fork_parent": "unknown (not in registry; needs GitHub API)",
+      "files": 158,
+      "languages": {
+        "Python": 67,
+        "TypeScript": 17,
+        "JavaScript": 2,
+        "C++": 1
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 1,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": "MCP services (fork, Quillan submodule)"
+    },
+    {
+      "repo": "meta-meme",
+      "default_branch": "main",
+      "head": "7bc3272cc5e7e0e1ac2700f886489bebc7ecc8e2",
+      "fork_parent": "meta-introspector/meta-meme",
+      "files": 123,
+      "languages": {
+        "Python": 7,
+        "Verilog": 1
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 2,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "muse-open-kernal-research-",
+      "default_branch": "main",
+      "head": "406d3ab0f5cd1d448af7dee1f5d4b27d528e52c6",
+      "fork_parent": "unknown (not in registry; needs GitHub API)",
+      "files": 52,
+      "languages": {
+        "Python": 31,
+        "CUDA": 5
+      },
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 2,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": "CUDA kernel research (fork, Quillan submodule)"
+    },
+    {
+      "repo": "n00b",
+      "default_branch": "main",
+      "head": "a6005c1cbdbf24d400860d05e03392d8a4e05295",
+      "fork_parent": "meta-introspector/n00b",
+      "files": 30,
+      "languages": {
+        "Rust": 5,
+        "Python": 2
+      },
+      "license": "AGPL-3.0",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 1,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "NexusGate",
+      "default_branch": "main",
+      "head": "b71a587ac7d59bd674d408bdddf53eb31d4b88ac",
+      "fork_parent": "jacksonjp0311-gif/NexusGate",
+      "files": 3263,
+      "languages": {
+        "Python": 409,
+        "TypeScript": 76,
+        "JavaScript": 59,
+        "C": 7
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 197,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "offensive-maldev",
+      "default_branch": "main",
+      "head": "b6475ea44ae3da319abaabf3fb6f24711c507085",
+      "fork_parent": "SlugRegister/offensive-maldev",
+      "files": 1,
+      "languages": {},
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "OpenMythos",
+      "default_branch": "main",
+      "head": "65158669f034ea706e3d5f99a7f0bb054451f7d9",
+      "fork_parent": "symmindprotocol618-dev/OpenMythos",
+      "files": 24,
+      "languages": {
+        "Python": 15
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 6,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": "recurrent-depth transformer reconstruction (fork)",
+      "verified_tests": {
+        "command": "python -m pytest -q tests (with transformers)",
+        "result": "62 passed, 14 failed: 13 RoPE fixture mismatches + 1 LTI numerical defect (see report)",
+        "commit": "65158669f034ea706e3d5f99a7f0bb054451f7d9",
+        "date": "2026-12-01",
+        "env": "Python 3.13.18, torch 2.15.0+cpu, pytest 9.1.1, Linux x86_64"
+      }
+    },
+    {
+      "repo": "Ouroboros",
+      "default_branch": "main",
+      "head": "1d787a09e0bb42e59861252cbf35eec3e98b25e9",
+      "fork_parent": "AIOSPANDORA/Ouroboros",
+      "files": 735,
+      "languages": {
+        "Python": 353,
+        "Rust": 30,
+        "C/C++": 25,
+        "C++": 21
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 90,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "owl",
+      "default_branch": "main",
+      "head": "1b9c1677d13ca6f3c014783f810d2f3da5bb2e23",
+      "fork_parent": "camel-ai/owl",
+      "files": 153,
+      "languages": {
+        "Python": 61
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "Pandora",
+      "default_branch": "main",
+      "head": "7cdf657712d4adad375a1b15e255446f4287d2b6",
+      "fork_parent": "symmindprotocol618-dev/Pandora",
+      "files": 233,
+      "languages": {
+        "Python": 127,
+        "Rust": 1
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 31,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "Perci",
+      "default_branch": "main",
+      "head": "279a21c11fc9de319b0a608e8e2561a53944fd72",
+      "fork_parent": "jacksonjp0311-gif/Perci",
+      "files": 617,
+      "languages": {
+        "Python": 97,
+        "Rust": 60
+      },
+      "license": "Apache-2.0",
+      "license_file": "LICENSE-APACHE",
+      "supplementary_terms": null,
+      "test_files": 5,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "polyclaude",
+      "default_branch": "main",
+      "head": "28acedc2e85f4323a3c2efd6b81495578a8d13e2",
+      "fork_parent": "Riley-Coyote/polyclaude",
+      "files": 9,
+      "languages": {},
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "Quillan-",
+      "default_branch": "main",
+      "head": "b9abaaa92dbd72ea73bfcbb785045e4d780a3753",
+      "fork_parent": "symmindprotocol618-dev/Quillan-",
+      "files": 21,
+      "languages": {
+        "TypeScript": 10
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "Quillan-v4.2-repo",
+      "default_branch": "main",
+      "head": "de2ec1e2ced56736134bb42ed8c7008899b6e9ed",
+      "fork_parent": "symmindprotocol618-dev/Quillan-v4.2-repo",
+      "files": 821,
+      "languages": {
+        "Python": 170,
+        "Notebook": 4,
+        "TypeScript": 4,
+        "C++": 1
+      },
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "supplementary_terms": [
+        "Patent rider"
+      ],
+      "test_files": 11,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": "council model, inference, DREAMS, authorization, MCP (fork of Josh Lee's Quillan)",
+      "verified_tests": {
+        "command": "unittest discover: runtime_tests, dreams_tests, mcp_tests",
+        "result": "109 run (80+20+10), all OK, 1 opt-in live test skipped",
+        "commit": "de2ec1e2ced56736134bb42ed8c7008899b6e9ed",
+        "date": "2026-12-01",
+        "env": "Python 3.13.18, torch 2.15.0+cpu, pytest 9.1.1, Linux x86_64"
+      }
+    },
+    {
+      "repo": "quillan.cpp",
+      "default_branch": "main",
+      "head": "faf5f4b69e703c3471bd5afb9eb5aa2610a8e48b",
+      "fork_parent": "unknown (not in registry; needs GitHub API)",
+      "files": 20,
+      "languages": {
+        "C++": 8,
+        "Python": 3,
+        "C/C++": 1,
+        "CUDA": 1
+      },
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 1,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": "native C++ runtime (fork, Quillan submodule)"
+    },
+    {
+      "repo": "rosclaw",
+      "default_branch": "main",
+      "head": "109ffabd9775208bed6f983715f3212790237cd7",
+      "fork_parent": "symmindprotocol618-dev/rosclaw",
+      "files": 85,
+      "languages": {
+        "TypeScript": 32,
+        "Python": 6
+      },
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "ruflo",
+      "default_branch": "main",
+      "head": "865dd7dd2b2a830209e64bb3e4aed935d2471d76",
+      "fork_parent": "ruvnet/ruflo",
+      "files": 5103,
+      "languages": {
+        "TypeScript": 1973,
+        "JavaScript": 79,
+        "Rust": 20
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 467,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "skills",
+      "default_branch": "main",
+      "head": "c1cd47139f401b8615d8ed8e7be7555f1312c179",
+      "fork_parent": "symmindprotocol618-dev/skills",
+      "files": 106,
+      "languages": {
+        "Python": 29,
+        "TypeScript": 1
+      },
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 1,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "solfunmeme",
+      "default_branch": "main",
+      "head": "8643592b6517058e42c299c9d1084555cc3a2be2",
+      "fork_parent": "jmikedupont2/solfunmeme",
+      "files": 106,
+      "languages": {
+        "TypeScript": 47,
+        "JavaScript": 3
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "SpiralSafe",
+      "default_branch": "main",
+      "head": "1aed8f6c5eb59c7c7dc695151f534277ec2c7f12",
+      "fork_parent": "ginjaninja78/spiralsafe",
+      "files": 1016,
+      "languages": {
+        "Python": 56,
+        "TypeScript": 47,
+        "Notebook": 13,
+        "JavaScript": 3
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 23,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "spiralsafe-mono",
+      "default_branch": "main",
+      "head": "5de2bfa986c1814c7ac528b14c40f2a5dc2319d5",
+      "fork_parent": "toolate28/spiralsafe-mono",
+      "files": 57,
+      "languages": {
+        "TypeScript": 26,
+        "Python": 5
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 5,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "strix",
+      "default_branch": "main",
+      "head": "5d91500564e4a3436df1be54a85eb250cc331df8",
+      "fork_parent": "symmindprotocol618-dev/strix",
+      "files": 189,
+      "languages": {
+        "Python": 94
+      },
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 10,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "SuperAGI",
+      "default_branch": "main",
+      "head": "c3c1982e7bd6a11cfed53c5a193ea502f924b1b6",
+      "fork_parent": "symmindprotocol618-dev/SuperAGI",
+      "files": 771,
+      "languages": {
+        "Python": 461,
+        "JavaScript": 56
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 157,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "swarms",
+      "default_branch": "master",
+      "head": "f0dd439b1c77ad7a79f592bf4f095e2b8b5b0416",
+      "fork_parent": "jmikedupont2/swarms",
+      "files": 493,
+      "languages": {
+        "Python": 246
+      },
+      "license": "AGPL-3.0",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 47,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "system-prompts-and-models-of-ai-tools",
+      "default_branch": "main",
+      "head": "ae37329aea0c7044366694e2f2484ca3fcbd0a60",
+      "fork_parent": "symmindprotocol618-dev/system-prompts-and-models-of-ai-tools",
+      "files": 107,
+      "languages": {},
+      "license": "GPL",
+      "license_file": "LICENSE.md",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "t81-benchmarks",
+      "default_branch": "main",
+      "head": "711c6d85abdab2c7243c056357e0f0b213283188",
+      "fork_parent": "symmindprotocol618-dev/t81-benchmarks",
+      "files": 37,
+      "languages": {},
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "t81-docs",
+      "default_branch": "main",
+      "head": "e467ea99f0c58b87c636e1fc2df589344449e06a",
+      "fork_parent": "symmindprotocol618-dev/t81-docs",
+      "files": 52,
+      "languages": {
+        "Python": 1
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "t81-foundation",
+      "default_branch": "main",
+      "head": "62a511abe48f0090efaa4454441e0fe65e0a6ce6",
+      "fork_parent": "symmindprotocol618-dev/t81-foundation",
+      "files": 1713,
+      "languages": {
+        "C++": 418,
+        "Python": 60,
+        "Notebook": 19,
+        "C/C++": 4
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 561,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "t81-hardware",
+      "default_branch": "main",
+      "head": "72b16313c9cc14ea246b1010f53a30373d1c02ba",
+      "fork_parent": "symmindprotocol618-dev/t81-hardware",
+      "files": 28,
+      "languages": {
+        "Python": 2
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "t81-roadmap",
+      "default_branch": "main",
+      "head": "faa2fba3ce62440ebc9fa8228af12a6b5325702d",
+      "fork_parent": "symmindprotocol618-dev/t81-roadmap",
+      "files": 72,
+      "languages": {
+        "Python": 6
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "t81lib",
+      "default_branch": "main",
+      "head": "995ea70796259a8f9c5f265a6cb3084143e2b949",
+      "fork_parent": "t81dev/t81lib",
+      "files": 165,
+      "languages": {
+        "Python": 43,
+        "C++": 25,
+        "Notebook": 5,
+        "CUDA": 1
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 19,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "ternary",
+      "default_branch": "main",
+      "head": "33fac0ee272db09b3d6e78d391e1c14c8ac6dc8c",
+      "fork_parent": "t81dev/ternary",
+      "files": 12,
+      "languages": {
+        "Python": 2,
+        "C": 1,
+        "C++": 1
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "ternary-tools",
+      "default_branch": "main",
+      "head": "a7359f98a0218466a37755851f0610f2c2e3830b",
+      "fork_parent": "t81dev/ternary-tools",
+      "files": 9,
+      "languages": {
+        "Rust": 1
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "tinyclaw",
+      "default_branch": "main",
+      "head": "e912fd4d782e439238ce12c45f7ae924669388e9",
+      "fork_parent": "symmindprotocol618-dev/tinyclaw",
+      "files": 134,
+      "languages": {
+        "TypeScript": 51,
+        "Python": 1
+      },
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": true,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "trinity",
+      "default_branch": "main",
+      "head": "f827c22b266872535259a2a6e819c59cc0702470",
+      "fork_parent": "t81dev/trinity",
+      "files": 6,
+      "languages": {
+        "C": 1
+      },
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "trinity-pow",
+      "default_branch": "main",
+      "head": "403fa9dc3fde5c718ec7a6cc074ec5d996b1aa4e",
+      "fork_parent": "t81dev/trinity-pow",
+      "files": 6,
+      "languages": {
+        "C": 1
+      },
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "supplementary_terms": null,
+      "test_files": 0,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": null
+    },
+    {
+      "repo": "Validation-test-kit-",
+      "default_branch": "main",
+      "head": "74d0a287996e06a7de4f9c5ff5024d8256ad255b",
+      "fork_parent": "unknown (not in registry; needs GitHub API)",
+      "files": 56,
+      "languages": {
+        "Python": 20,
+        "TypeScript": 17,
+        "C++": 1
+      },
+      "license": null,
+      "license_file": null,
+      "supplementary_terms": null,
+      "test_files": 4,
+      "has_ci": false,
+      "has_readme": true,
+      "origin": "fork",
+      "role": "validation dashboard (fork, Quillan submodule)"
+    }
+  ]
+}
