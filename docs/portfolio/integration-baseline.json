@@ -1,0 +1,81 @@
+{
+  "schema": "weaver.integration-baseline/v0",
+  "status": "proposal_not_release",
+  "source_pr": "https://github.com/ryansctt1994-sudo/Quillan-v4.2-repo/pull/15",
+  "production_authorized": false,
+  "components": [
+    {
+      "repository": "ryansctt1994-sudo/Weaver_Os",
+      "commit": "08161b29285a2731558ac146a7ce99a200401ff4",
+      "role": "verification spine: WX-CJSON-1, WX-RECEIPT-1, replay and release provenance (registry: canonical)",
+      "license_observation": "MIT"
+    },
+    {
+      "repository": "ryansctt1994-sudo/Quillan-v4.2-repo",
+      "commit": "de2ec1e2ced56736134bb42ed8c7008899b6e9ed",
+      "role": "council model, inference, DREAMS, authorization, MCP (fork of Josh Lee's Quillan)",
+      "license_observation": "Apache-2.0"
+    },
+    {
+      "repository": "ryansctt1994-sudo/OpenMythos",
+      "commit": "65158669f034ea706e3d5f99a7f0bb054451f7d9",
+      "role": "recurrent-depth transformer reconstruction (fork)",
+      "license_observation": "MIT"
+    },
+    {
+      "repository": "ryansctt1994-sudo/Weaver--Cathedral-",
+      "commit": "c78b90b098085b97baeecdb2cf5058b67d5836b5",
+      "role": "governance and authority integration/staging build",
+      "license_observation": "MIT"
+    },
+    {
+      "repository": "ryansctt1994-sudo/Assurance-Lab",
+      "commit": "01ccc917e6fe9184e06ea1488983b4a0092d5812",
+      "role": "finite-state models of evidence-to-authority transitions",
+      "license_observation": "MIT"
+    },
+    {
+      "repository": "ryansctt1994-sudo/SacredGeoCore",
+      "commit": "b821b904c2756f30326f0c09d75c79f9187b0ac0",
+      "role": "exact mathematics with reproducible receipts",
+      "license_observation": "MIT"
+    },
+    {
+      "repository": "ryansctt1994-sudo/zorel-kernel",
+      "commit": "be1e54bfa6b08f5212e2df08241239eaefe210b9",
+      "role": "provenance and authorship receipt package",
+      "license_observation": "MIT"
+    },
+    {
+      "repository": "ryansctt1994-sudo/cathedral-verified",
+      "commit": "1c4181714b48dd9d9616a0bebbb4fef8532deff8",
+      "role": "FPGA safety latch and tamper-evident chronicle",
+      "license_observation": "MIT"
+    }
+  ],
+  "contracts": {
+    "canonical": {
+      "id": "WX-CJSON-1",
+      "repository": "ryansctt1994-sudo/Weaver_Os",
+      "commit": "08161b29285a2731558ac146a7ce99a200401ff4",
+      "path": "packages/contracts/weaver_contracts/vectors/wx_cjson_1.json",
+      "git_blob_sha1": "138f4e2ea7b7c51ce828736f1b940e0fc109c2d0",
+      "valid_vectors": 19,
+      "reject_vectors": 14
+    },
+    "ledger_receipt": {
+      "id": "WX-RECEIPT-1",
+      "scope": "ledger commits only",
+      "commit": "08161b29285a2731558ac146a7ce99a200401ff4",
+      "path": "governance/specs/WX-RECEIPT-1.md"
+    }
+  },
+  "acceptance": {
+    "baseline_contract_vectors": "required",
+    "cross_repository_receipt_verification": "not_implemented",
+    "legacy_receipt_verification": "not_implemented",
+    "end_to_end_governance_denial": "not_implemented",
+    "numerical_recovery": "local candidate only",
+    "dependency_locks": "pending"
+  }
+}

@@ -118,3 +118,108 @@ NO PORTFOLIO REPO INHERITS UPSTREAM AUTHORSHIP.
 ## 2026-10-06 reconciliation note
 
 The current connector inventory contains 73 repositories. The previous 15/56 fork split is retained only as a historical 2026-10-04 observation until the two newly visible repositories are re-audited. `introspection-twin` is treated as a portfolio research artifact for status purposes, but that does not by itself establish original authorship, independence, or external witness status. `Alpha-OmegaLeanTeam` remains provenance-pending.
+
+## 2026-12-01 reconciliation proposal
+
+The preceding registry is retained as historical evidence. The [December 1 inventory](docs/portfolio/inventory-2026-12-01.json) is a point-in-time snapshot imported from [Quillan draft PR #15](https://github.com/ryansctt1994-sudo/Quillan-v4.2-repo/pull/15), not a new independently audited enumeration. It records 83 repositories (22 non-fork, 61 fork). GitHub fork status is not proof of authorship. In particular, OpenMythos is classified non-fork in the December snapshot while the October registry records an upstream parent; preserve both observations until provenance is reconciled. Former-account identity is unconfirmed.
+
+- 20 repositories lack a root license file; license review only, no relicensing.
+- 50 repositories have CI configuration; this does not establish CI success.
+- Five fork-parent entries remain unresolved in the snapshot.
+- Two consuming repositories have five cross-repository dependency edges (four submodules and one code/config reference); the reference is not yet proven to be an executed dependency.
+- Test accounting from the draft report: 1,579 passed, 14 failed, two skipped, subject to raw-log reconciliation. Cathedral used pytest 9 despite its declared pytest<9 constraint.
+
+The recovered OpenMythos October patch chain was reconstructed locally against 65158669f034ea706e3d5f99a7f0bb054451f7d9; 123 tensor cases passed on CPU (torch 2.10.0, import-only Transformers stub). This does not modify the recorded baseline or establish production approval. No GPU or tokenizer qualification.
+
+### December snapshot: non-fork classification
+
+| Repository | Role |
+| --- | --- |
+| `A.G.I-Seed-` | constitutional design for governed agentic software modification |
+| `Alpha-OmegaLeanTeam` | Lean theorem registry (124 declarations claimed) |
+| `Angela-Quillan-T81` | README/placeholder only (no code) |
+| `Assurance-Lab` | finite-state models of evidence-to-authority transitions |
+| `cathedral-verified` | FPGA safety latch and tamper-evident chronicle |
+| `Delta-RPM-Protocol` | Poole Manifold research |
+| `introspection-twin` | Lean receipt lattice and authority gate |
+| `LogOS` | Rust/formal-methods distributed-systems prototype (recorded build failures) |
+| `Lumen-Elpis` | README/placeholder only (no code) |
+| `Lumen-Nexus` | governed inference runtime (WeaverX); architecture frozen |
+| `Math_Build1994` | custom mathematics build |
+| `reson8-Labs` | collaborative coherence tooling (TypeScript) |
+| `SacredGeoCore` | exact mathematics with reproducible receipts |
+| `Sym-Chaos-` | small C/shell prototype |
+| `Symmind-Protocol` | protocol research |
+| `SynthaMed` | README/placeholder only (no code) |
+| `V.-G.-I-` | README/placeholder only (no code) |
+| `Weaver--Cathedral-` | governance and authority integration/staging build |
+| `Weaver-Governed-RSI` | README/placeholder only (no code) |
+| `Weaver_Os` | verification spine: WX-CJSON-1, WX-RECEIPT-1, replay and release provenance (registry: canonical) |
+| `Weavers-Forge-` | proof-of-work builder community tooling |
+| `zorel-kernel` | provenance and authorship receipt package |
+
+### December snapshot: forks
+
+| Repository | Recorded parent (not independently verified) |
+| --- | --- |
+| `agency-agents6` | symmindprotocol618-dev/agency-agents |
+| `AGI-to-ASI-TRANSITION-PROOF-LAYER` | symmindprotocol618-dev/AGI-to-ASI-TRANSITION-PROOF-LAYER |
+| `ai-agent-terraform` | jmikedupont2/ai-agent-terraform |
+| `AI-Research-SKILLs` | symmindprotocol618-dev/AI-Research-SKILLs |
+| `ai-ticket` | jmikedupont2/ai-ticket |
+| `ANGELA` | symmindprotocol618-dev/ANGELA |
+| `astryx` | facebook/astryx |
+| `AutoProof` | jacksonjp0311-gif/AutoProof |
+| `awesome-agent-skills` | symmindprotocol618-dev/awesome-agent-skills |
+| `Awesome_Math_Books` | valeman/Awesome_Math_Books |
+| `claude-code-best-practice-Codex-` | shanraisshan/claude-code-best-practice |
+| `computer` | cloudflare/computer |
+| `Cortex` | jacksonjp0311-gif/Cortex |
+| `CyberStrike` | CyberStrikeus/CyberStrike |
+| `Delta-717` | symmindprotocol618-dev/Delta-717 |
+| `duotronic-computing` | t81dev/duotronic-computing |
+| `Echo-Root-Ve-Protocol` | LabyrinthCoderDev/Echo-Root-Ve-Protocol |
+| `FreeLattice` | Chaos2Cured/FreeLattice |
+| `Gbrain-Reinforced` | LabyrinthCoderDev/Gbrain-Reinforced |
+| `hermes-agent-self-evolution` | symmindprotocol618-dev/hermes-agent-self-evolution |
+| `kant-zk-pastebin` | meta-introspector/kant-zk-pastebin |
+| `Labyrinth-OS-Core-T81_WeaverNexus` | unknown (not in registry; needs GitHub API) |
+| `lean-workers-union` | meta-introspector/lean-workers-union |
+| `Lumen` | symmindprotocol618-dev/Lumen |
+| `MCP-DevKit` | unknown (not in registry; needs GitHub API) |
+| `meta-meme` | meta-introspector/meta-meme |
+| `muse-open-kernal-research-` | unknown (not in registry; needs GitHub API) |
+| `n00b` | meta-introspector/n00b |
+| `NexusGate` | jacksonjp0311-gif/NexusGate |
+| `offensive-maldev` | SlugRegister/offensive-maldev |
+| `OpenMythos` | symmindprotocol618-dev/OpenMythos |
+| `Ouroboros` | AIOSPANDORA/Ouroboros |
+| `owl` | camel-ai/owl |
+| `Pandora` | symmindprotocol618-dev/Pandora |
+| `Perci` | jacksonjp0311-gif/Perci |
+| `polyclaude` | Riley-Coyote/polyclaude |
+| `Quillan-` | symmindprotocol618-dev/Quillan- |
+| `Quillan-v4.2-repo` | symmindprotocol618-dev/Quillan-v4.2-repo |
+| `quillan.cpp` | unknown (not in registry; needs GitHub API) |
+| `rosclaw` | symmindprotocol618-dev/rosclaw |
+| `ruflo` | ruvnet/ruflo |
+| `skills` | symmindprotocol618-dev/skills |
+| `solfunmeme` | jmikedupont2/solfunmeme |
+| `SpiralSafe` | ginjaninja78/spiralsafe |
+| `spiralsafe-mono` | toolate28/spiralsafe-mono |
+| `strix` | symmindprotocol618-dev/strix |
+| `SuperAGI` | symmindprotocol618-dev/SuperAGI |
+| `swarms` | jmikedupont2/swarms |
+| `system-prompts-and-models-of-ai-tools` | symmindprotocol618-dev/system-prompts-and-models-of-ai-tools |
+| `t81-benchmarks` | symmindprotocol618-dev/t81-benchmarks |
+| `t81-docs` | symmindprotocol618-dev/t81-docs |
+| `t81-foundation` | symmindprotocol618-dev/t81-foundation |
+| `t81-hardware` | symmindprotocol618-dev/t81-hardware |
+| `t81-roadmap` | symmindprotocol618-dev/t81-roadmap |
+| `t81lib` | t81dev/t81lib |
+| `ternary` | t81dev/ternary |
+| `ternary-tools` | t81dev/ternary-tools |
+| `tinyclaw` | symmindprotocol618-dev/tinyclaw |
+| `trinity` | t81dev/trinity |
+| `trinity-pow` | t81dev/trinity-pow |
+| `Validation-test-kit-` | unknown (not in registry; needs GitHub API) |
