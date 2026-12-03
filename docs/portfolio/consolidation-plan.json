@@ -1,0 +1,179 @@
+{
+  "schema": "weaver.consolidation-plan/v1",
+  "id": "WN-CONSOLIDATION-001",
+  "status": "candidate_unratified",
+  "source_baseline": "43954c23d1a1bd9e23bd3ad2dd6b84d4ad696107",
+  "standing": {
+    "evidence": "E2",
+    "witness": "W0",
+    "operations": "O0",
+    "hold": true,
+    "production_authorized": false
+  },
+  "linkage_owner": "weaver_runtime.ledger.ReceiptLedger",
+  "canonical_profile": "WX-CJSON-1",
+  "legacy_receipts": "preserve_original_bytes_and_profile",
+  "components": [
+    {
+      "repository": "ryansctt1994-sudo/Weaver_Os",
+      "commit": "08161b29285a2731558ac146a7ce99a200401ff4",
+      "role": "canonical_core",
+      "disposition": "retain",
+      "reference": "packages/contracts, packages/runtime, packages/verifier"
+    },
+    {
+      "repository": "ryansctt1994-sudo/Weaver--Cathedral-",
+      "commit": "c78b90b098085b97baeecdb2cf5058b67d5836b5",
+      "role": "protected_execution",
+      "disposition": "evaluate_adapter",
+      "reference": "C-MVP-01/02/03 and C-MVP-05"
+    },
+    {
+      "repository": "ryansctt1994-sudo/Lumen",
+      "commit": "9cb65a8422af4074fb7c9c3b38e4d7cd539c3cc0",
+      "role": "observability",
+      "disposition": "extract_read_only_projection",
+      "reference": "src/lumen"
+    },
+    {
+      "repository": "ryansctt1994-sudo/Lumen-Nexus",
+      "commit": "cbc9b34da167406ecb96070c95e2a0e7508e46e6",
+      "role": "promotion_assurance",
+      "disposition": "reconcile_existing_contract",
+      "reference": "PG-001R and C-RCPT-001"
+    },
+    {
+      "repository": "ryansctt1994-sudo/zorel-kernel",
+      "commit": "be1e54bfa6b08f5212e2df08241239eaefe210b9",
+      "role": "provenance",
+      "disposition": "preserve_legacy_receipt",
+      "reference": "AUTHORSHIP_RECEIPT_E3_SEALED.py"
+    },
+    {
+      "repository": "ryansctt1994-sudo/Delta-717",
+      "commit": "fdc2df2b00968e76b5d11cd365b9cae532105f12",
+      "role": "advisory_monitoring",
+      "disposition": "evaluate_extraction",
+      "reference": "constants.ts embedded Python guide"
+    },
+    {
+      "repository": "ryansctt1994-sudo/cathedral-verified",
+      "commit": "1c4181714b48dd9d9616a0bebbb4fef8532deff8",
+      "role": "verification_controls",
+      "disposition": "qualify_separately",
+      "reference": "Chronicle and RTL latch"
+    },
+    {
+      "repository": "ryansctt1994-sudo/Pandora",
+      "commit": "7cdf657712d4adad375a1b15e255446f4287d2b6",
+      "role": "executor_reference",
+      "disposition": "compare_not_import",
+      "reference": "governed/"
+    },
+    {
+      "repository": "ryansctt1994-sudo/introspection-twin",
+      "commit": "74fb628459a98db44364b05d92539afd1efc8364",
+      "role": "formal_admission",
+      "disposition": "retain_external_assurance",
+      "reference": "Lean receipt lattice"
+    },
+    {
+      "repository": "ryansctt1994-sudo/Assurance-Lab",
+      "commit": "01ccc917e6fe9184e06ea1488983b4a0092d5812",
+      "role": "finite_model_assurance",
+      "disposition": "retain_external_assurance",
+      "reference": "finite-domain transition models"
+    }
+  ],
+  "external_projects": [
+    "OpenShell",
+    "T81 Foundation",
+    "Quillan",
+    "OpenMythos"
+  ],
+  "gates": [
+    {
+      "id": "C01",
+      "obligation": "source and license review",
+      "requires": [],
+      "status": "OPEN",
+      "receipt": null
+    },
+    {
+      "id": "C02",
+      "obligation": "canonical contract and legacy profile conformance",
+      "requires": [
+        "C01"
+      ],
+      "status": "OPEN",
+      "receipt": null
+    },
+    {
+      "id": "C03",
+      "obligation": "single linkage owner and read-only verifier conformance",
+      "requires": [
+        "C02"
+      ],
+      "status": "OPEN",
+      "receipt": null
+    },
+    {
+      "id": "C04",
+      "obligation": "CHRONICLE-CI-001 failure propagation",
+      "requires": [
+        "C01"
+      ],
+      "status": "OPEN",
+      "receipt": null
+    },
+    {
+      "id": "C05",
+      "obligation": "protected execution and reconciliation",
+      "requires": [
+        "C02",
+        "C03"
+      ],
+      "status": "OPEN",
+      "receipt": null
+    },
+    {
+      "id": "C06",
+      "obligation": "CHRONICLE-WORM-001 retention and external checkpoint",
+      "requires": [
+        "C03",
+        "C04"
+      ],
+      "status": "OPEN",
+      "receipt": null
+    },
+    {
+      "id": "C07",
+      "obligation": "end-to-end allow, deny, hold, unknown and crash controls",
+      "requires": [
+        "C04",
+        "C05",
+        "C06"
+      ],
+      "status": "OPEN",
+      "receipt": null
+    },
+    {
+      "id": "C08",
+      "obligation": "non-origin reproduction",
+      "requires": [
+        "C07"
+      ],
+      "status": "OPEN",
+      "receipt": null
+    },
+    {
+      "id": "C09",
+      "obligation": "explicit steward review",
+      "requires": [
+        "C08"
+      ],
+      "status": "OPEN",
+      "receipt": null
+    }
+  ]
+}
