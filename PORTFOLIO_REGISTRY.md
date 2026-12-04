@@ -118,3 +118,7 @@ NO PORTFOLIO REPO INHERITS UPSTREAM AUTHORSHIP.
 ## 2026-10-06 reconciliation note
 
 The current connector inventory contains 73 repositories. The previous 15/56 fork split is retained only as a historical 2026-10-04 observation until the two newly visible repositories are re-audited. `introspection-twin` is treated as a portfolio research artifact for status purposes, but that does not by itself establish original authorship, independence, or external witness status. `Alpha-OmegaLeanTeam` remains provenance-pending.
+
+## CMA consolidation candidate
+
+See [CMA-CONSOLIDATION-001 — WC-4R crosswalk](governance/consolidation-v0.1/CMA_CROSSWALK.md). Math_Build1994/CMA is a candidate qualification coordinator under the existing portfolio anchor; no owner, provenance or authority assignment changes by this cross-reference.
