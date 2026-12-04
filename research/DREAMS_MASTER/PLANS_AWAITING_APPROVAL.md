@@ -1,4 +1,4 @@
-# Plans awaiting owner approval (none started)
+# Plans awaiting owner approval (plan 2 executed; plans 1 and 3 not started)
 
 Each plan below needs an explicit "approved" from the owner before anything is executed.
 Until then: no builds of reconstructed code, no repairs, no new branches with fixes.
@@ -39,6 +39,13 @@ outside the sandbox is listed and **not run** until approved separately.
 **Output.** Map, logs and a findings table in `DREAMS_MASTER/sentinel_reconstruction/`.
 
 ## 2. Chronicle hardening candidate (separate branch, never merged to canonical)
+
+**Status (2026-12-04): executed** under the owner's "You may choose … full permission". It lives
+in `cathedral-verified/chronicle_candidate/` on branch `ccr-b6e6f462-qgsw9r` (the session's only
+pushable branch, used instead of `dreams/chronicle-hardening-candidate`). Draft PR #19 is
+titled "CANDIDATE, NOT FOR MERGE". Results: COUNTEREXAMPLES §11, TEST_LEDGER §L. Not done:
+atomic authorization consumption, distributed recovery, and the choice of a single canonical
+encoding (the owner's decision).
 
 **Target.** A copy of `cathedral-verified/chronicle/chronicle.py`, kept on a new branch
 `dreams/chronicle-hardening-candidate`. The canonical file stays as is.

@@ -117,3 +117,20 @@ supplies those values.
 | D1–D3 | Exact retries skip all authentication and return the stored result (forged signature, other principal, revoked epoch) | Medium (disclosure; no second effect) | PO-03, PO-12 |
 | A1 | No principal admission list at the owner | Medium (the issuer is the sole trust root) | PO-01 |
 | N1 | Nonce present in the signed grant but never checked for reuse | Low | PO-05 |
+
+## 11. Chronicle: before / after the hardening candidate, and the new C7
+
+Source: `cathedral-verified/chronicle_candidate/probe_before_after.tsv` (copy in
+`test_results/chronicle_candidate_before_after.tsv`).
+
+| ID | Canonical | Candidate | Note |
+|---|---|---|---|
+| C1 | `verify()` accepts truncation | still accepts with `verify()` alone; `verify(expected_count=…)` rejects | The docstring no longer overclaims. Truncation is undetectable without outside knowledge, so this is a limit, not a fix |
+| C2 | rejected | rejected | |
+| C3 | rollback to the last anchor accepted | rejected by a `Witness` holding a later signed anchor (monotonic `seq`) | A model: real protection needs a witness independent of the operator. Entries after the latest anchor stay exposed |
+| C4 | honest growth rejected | accepted (prefix head plus v2 Merkle root of the prefix) | Liveness defect closed in the candidate |
+| C5 | equal-length forks indistinguishable | the witness refuses the second fork | |
+| C6 | Merkle duplicate-last ambiguity | v2 RFC 6962-style root distinguishes | v1 `merkle_root` kept for compatibility |
+| **C7 (new)** | `chronicle/test_chronicle.py` prints `FAILED: 2` and **exits 0** for a mutant with the hash check disabled, also under `-O` | the candidate suite exits 1 | CI `verify` in cathedral-verified **cannot go red**. Same class as §6/§7. Severity **medium-high** for assurance use. Recorded, **not fixed** in the canonical file |
+
+The candidate remains E2-scoped, AI-authored and unreviewed. Nothing is promoted.

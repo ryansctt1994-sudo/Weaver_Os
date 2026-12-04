@@ -45,6 +45,18 @@ Received 2026-12-04, ordered easiest → most technically demanding. Status key:
 Plans written, awaiting approval: `PLANS_AWAITING_APPROVAL.md`. Protected-commit and external-effect demos inspected and run (TEST_LEDGER §G). Section 5's "Resolve Chronicle rollback and replay vulnerabilities" now has
 concrete inputs: COUNTEREXAMPLES.md C1, C3, C4.
 
+**Pass 3 (2026-12-04):**
+- **S2 CGIR originals:** recovered and run (TEST_LEDGER §J, COUNTEREXAMPLES §9). NaN fails open
+  through the full bridge.
+- **S4 protected_commit campaign:** run (TEST_LEDGER §K, COUNTEREXAMPLES §10). Gaps found: T1, R1/R2,
+  W1, D1–D3, A1, N1.
+- **S5 Chronicle hardening candidate:** built in cathedral-verified draft PR #19, **not for merge**
+  (TEST_LEDGER §L, COUNTEREXAMPLES §11). New finding C7: the canonical Chronicle suite exits 0 on
+  failure.
+
+Not done this pass, needing data that isn't available in this session: the 120-entry master
+index, Passes 1–5, RES-001 and the 18 registered research gaps.
+
 ## Operating rules (as given)
 
 Start with the easiest available task. Execute rather than repeatedly plan. If blocked,

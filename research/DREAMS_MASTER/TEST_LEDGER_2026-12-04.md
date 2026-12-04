@@ -257,3 +257,22 @@ row. Every case uses a fresh SQLite file in scratch, and the checkout is not wri
 
 Not yet covered here: crash recovery beyond the repo's own `_crash_at` tests (which pass), RES-001
 (no source for it found in this session), and the historical negative controls.
+
+## L. Section 5: Chronicle hardening candidate (cathedral-verified `483cc6a`, draft PR #19, NOT FOR MERGE)
+
+A derived copy lives in `cathedral-verified/chronicle_candidate/`. Canonical `chronicle/` is unchanged,
+which `run_checks.sh` step 4 checks against `origin/main`.
+
+Environment: Python 3.13.18, cryptography 50.0.2, rfc8785 (site-packages).
+
+Commands:
+- `./run_checks.sh`: PASS.
+- `python3 test_chronicle_hardened.py`: 37/0, exit 0.
+- `python3 -O test_chronicle_hardened.py`: 37/0, exit 0.
+
+Must-fail controls:
+- A content-hash-disabled mutant of the candidate exits 1, also under `-O`.
+- A corrupted expectation table makes `run_checks.sh` exit 1.
+
+Before/after table: `test_results/chronicle_candidate_before_after.tsv`. Log:
+`test_results/chronicle_candidate_run.log`. Interpretation: COUNTEREXAMPLES §11.
