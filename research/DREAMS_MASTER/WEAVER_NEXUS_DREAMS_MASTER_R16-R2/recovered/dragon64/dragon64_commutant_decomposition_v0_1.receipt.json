@@ -1,0 +1,123 @@
+{
+  "artifact": "Dragon-64 commutant and Wedderburn decomposition v0.1",
+  "date": "2026-09-10",
+  "epistemic_status": "reproducible numerical linear algebra; decomposition inferred from numerical ranks and should be confirmed symbolically for Level 3",
+  "random_seed": 20260910,
+  "result": {
+    "allowed_variables_after_XT_eq_TX": 736,
+    "block_type_multiplicities": {
+      "m=1,n=3": 2,
+      "m=1,n=6": 5,
+      "m=2,n=3": 3,
+      "m=3,n=2": 1,
+      "m=4,n=1": 1
+    },
+    "blocks": [
+      {
+        "central_eigenvalue": -0.45036078312275335,
+        "commutant_block_dim": 1,
+        "hilbert_rank": 3,
+        "m_j": 1,
+        "n_j": 3
+      },
+      {
+        "central_eigenvalue": -0.0018393962284151525,
+        "commutant_block_dim": 1,
+        "hilbert_rank": 3,
+        "m_j": 1,
+        "n_j": 3
+      },
+      {
+        "central_eigenvalue": -0.26407888161107834,
+        "commutant_block_dim": 1,
+        "hilbert_rank": 6,
+        "m_j": 1,
+        "n_j": 6
+      },
+      {
+        "central_eigenvalue": -0.0022343179705096596,
+        "commutant_block_dim": 1,
+        "hilbert_rank": 6,
+        "m_j": 1,
+        "n_j": 6
+      },
+      {
+        "central_eigenvalue": 0.08638540393510086,
+        "commutant_block_dim": 1,
+        "hilbert_rank": 6,
+        "m_j": 1,
+        "n_j": 6
+      },
+      {
+        "central_eigenvalue": 0.1587706718612545,
+        "commutant_block_dim": 1,
+        "hilbert_rank": 6,
+        "m_j": 1,
+        "n_j": 6
+      },
+      {
+        "central_eigenvalue": 0.4953309341511649,
+        "commutant_block_dim": 1,
+        "hilbert_rank": 6,
+        "m_j": 1,
+        "n_j": 6
+      },
+      {
+        "central_eigenvalue": -0.21586921629449626,
+        "commutant_block_dim": 4,
+        "hilbert_rank": 6,
+        "m_j": 2,
+        "n_j": 3
+      },
+      {
+        "central_eigenvalue": -0.09288887397264371,
+        "commutant_block_dim": 4,
+        "hilbert_rank": 6,
+        "m_j": 2,
+        "n_j": 3
+      },
+      {
+        "central_eigenvalue": 0.03169052371070264,
+        "commutant_block_dim": 4,
+        "hilbert_rank": 6,
+        "m_j": 2,
+        "n_j": 3
+      },
+      {
+        "central_eigenvalue": 0.020482866848287203,
+        "commutant_block_dim": 9,
+        "hilbert_rank": 6,
+        "m_j": 3,
+        "n_j": 2
+      },
+      {
+        "central_eigenvalue": -0.08464534377948835,
+        "commutant_block_dim": 16,
+        "hilbert_rank": 4,
+        "m_j": 4,
+        "n_j": 1
+      }
+    ],
+    "center_complex_dimension": 12,
+    "checks": {
+      "expected_commutant_dim": 44,
+      "expected_hilbert_dim": 64,
+      "sum_mj_squared": 44,
+      "sum_nj_mj": 64
+    },
+    "commutant_complex_dimension": 44,
+    "max_basis_commutator_residual_fro": 3.212563034582838e-15,
+    "model": "Dragon-64 D(Z_8) modular commutant",
+    "rank_XS_eq_SX_system": 692
+  },
+  "sha256": {
+    "data": "f9bc6920819de66c9d075a279d6a4c915372bb1026d3603df2684a222009921b",
+    "results": "29c1fdab8b4e71a4ec0bb6a6652ff8b05cccef8cc776e34d13ef744e1d348fb2"
+  },
+  "tolerances": {
+    "block_rank": 1e-08,
+    "center_svd": 1e-09,
+    "commutant_svd": 1e-10,
+    "eigen_cluster": 1e-07
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "arithmetic": "integer arithmetic modulo 8 only",
+  "artifact": "Dragon-64 exact permutation/commutant certificate v0.1",
+  "date": "2026-09-10",
+  "epistemic_status": "exact finite exhaustive computation; not proof-assistant checked",
+  "result": {
+    "SL2_Z8_order_by_direct_enumeration": 384,
+    "X_orbit_sizes": [
+      1,
+      3,
+      12,
+      48
+    ],
+    "burnside_orbits_on_XxX": 44,
+    "commutant_dimension_exact_from_orbitals": 44,
+    "direct_orbits_on_XxX": 44,
+    "fixed_point_distribution": {
+      "1": 128,
+      "2": 96,
+      "4": 80,
+      "8": 60,
+      "16": 16,
+      "32": 3,
+      "64": 1
+    },
+    "generated_group_equals_SL2_Z8": true,
+    "group_generated_order": 384,
+    "orbital_size_distribution": {
+      "1": 1,
+      "3": 3,
+      "6": 1,
+      "12": 6,
+      "24": 3,
+      "48": 14,
+      "96": 6,
+      "192": 6,
+      "384": 4
+    }
+  },
+  "sha256": {
+    "results": "10939a95857117eb2706c4eab0024bfff21bd8549c361e26e169cfc693c25dcc",
+    "script": "240ca91af865dc111c1c3126405b031fa485d05dad95ca22ce581b671acc79ca"
+  }
+}

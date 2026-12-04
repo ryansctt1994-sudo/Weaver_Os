@@ -1,0 +1,8 @@
+[package]
+name = "chronicle_mmr_rs"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+blake3 = "1"
+[profile.release]
+opt-level = 3

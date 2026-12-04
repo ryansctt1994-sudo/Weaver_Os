@@ -1,0 +1,12 @@
+[PASS] leaf_position exact vs oracle
+[PASS] height exact vs oracle
+[PASS] peaks exact vs oracle (1..2000)
+[PASS] parent closed form vs oracle
+[PASS] sibling closed form vs oracle
+[PASS] spec formula confirmed wrong (regression guard)
+[PASS] full-MMR root == streaming root (1..400)
+[PASS] inclusion proofs verify (11-leaf tree)
+[PASS] tampered payload fails verification
+
+hash algorithm: BLAKE3
+SELFTEST COMPLETE

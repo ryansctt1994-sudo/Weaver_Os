@@ -1,0 +1,44 @@
+{
+  "Z_T3": 64,
+  "anyon_count": 64,
+  "checks": {
+    "C_commutes_S_fro": 0.0,
+    "C_commutes_T_fro": 0.0,
+    "H0_hermitian_fro": 0.0,
+    "H1_hermitian_fro": 0.0,
+    "S2_equals_C_fro": 6.580794324216178e-15,
+    "S4_equals_I_fro": 1.304701562322401e-14,
+    "ST_cubed_equals_C_fro": 1.6319710011750533e-14,
+    "S_unitarity_fro": 2.957542007908827e-15,
+    "T_unitarity_fro": 0.0,
+    "U0_modular_drift": 1.8545351194956934e-31,
+    "U0_unitarity_fro": 6.821324464969807e-16,
+    "U1_modular_drift": 73.24458105037023,
+    "U1_unitarity_fro": 5.438959822042073e-16
+  },
+  "chi_T3": 0,
+  "convention": {
+    "S": "S[(s,t),(s',t')] = (1/8) exp(-2\u03c0i(st'+ts')/8)",
+    "T": "T[(s,t)] = exp(2\u03c0ist/8)"
+  },
+  "dimension": 64,
+  "model": "Dragon-64 / D(Z_8)",
+  "overall": "PASS",
+  "parameters": {
+    "a": 0.37,
+    "b": 0.91,
+    "tau": 1.234
+  },
+  "pass": {
+    "S2_equals_C": true,
+    "S4_equals_I": true,
+    "ST_cubed_equals_C": true,
+    "S_unitary": true,
+    "T_unitary": true,
+    "breaking_U1_positive_drift": true,
+    "preserving_U0_unitary": true,
+    "preserving_U0_zero_drift": true
+  },
+  "tolerance": 1e-10,
+  "total_quantum_dimension": 8
+}

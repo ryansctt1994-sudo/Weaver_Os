@@ -1,0 +1,10 @@
+invoking: python3 impl_python_reference.py
+feeding 8,197 leaf counts on stdin
+
+[PASS] hash algorithm matches canonical (8197 counts)
+[PASS] peak positions reproduce
+[PASS] root hashes reproduce
+
+covered 8,197 of 8,197 canonical leaf counts
+
+CONFORMANCE: PASS

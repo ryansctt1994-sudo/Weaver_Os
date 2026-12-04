@@ -1,0 +1,46 @@
+======================================================================
+COUNCIL RESOLVER v2 — Cathedral-OS Δ717
+6 audit fixes applied
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_category_nominal_clean
+  ✓ _test_category_temporal_drift
+  ✓ _test_clean_gives_info_nominal
+  ✓ _test_determinism_hash_present_stable
+  ✓ _test_different_logical_time_different_hash
+  ✓ _test_different_outcomes_different_hashes
+  ✓ _test_different_valid_for_different_hash
+  ✓ _test_dual_warn_error_amplifies
+  ✓ _test_empty_findings_zero_confidence
+  ✓ _test_error_finding_gives_critical_consistency
+  ✓ _test_escalation_code_in_string
+  ✓ _test_fail_finding_gives_error_invariant
+  ✓ _test_full_pipeline_integration
+  ✓ _test_i4_always_council
+  ✓ _test_null_a_critical_missing
+  ✓ _test_null_b_critical_missing
+  ✓ _test_same_id_different_time_different_hash
+  ✓ _test_sensor_does_not_downgrade
+  ✓ _test_sensor_escalates_code
+  ✓ _test_single_warn_warning
+  ✓ _test_split_brain_critical
+
+  Results: 21 passed, 0 failed, 21 total
+
+── DEMO ──
+
+  escalation_code:  NOMINAL
+  category:         NOMINAL
+  severity:         INFO
+  confidence:       1.000
+  determinism_hash: 3da6004fdb2a9bfd7dad19dd…
+  escalation:       INFO [NOMINAL]: both watchers all-clear
+
+── RECEIPT ──
+  SHA-256: c4ee791c62994dafdb7a8b6758e60b542289c1247cc0bae0b56c38c454fe86fe
+
+======================================================================
+  COUNCIL RESOLVER v2 — COMPLETE
+======================================================================

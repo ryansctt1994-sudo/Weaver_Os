@@ -1,0 +1,38 @@
+======================================================================
+CGIR TYPES — Cathedral-OS Δ717 Phase 1
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_edge_construction
+  ✓ _test_gate_decision_enum_values
+  ✓ _test_gate_result_allow
+  ✓ _test_gate_result_block_requires_reason
+  ✓ _test_invariant_binding_defaults
+  ✓ _test_invariant_status_values
+  ✓ _test_node_construction
+  ✓ _test_node_metadata_isolated
+  ✓ _test_node_type_enum_values
+  ✓ _test_severity_enum_values
+  ✓ _test_signal_node_confidence_default
+  ✓ _test_signal_node_evidence_refs_isolated
+  ✓ _test_signal_node_sets_type
+  ✓ _test_state_node_sets_type
+  ✓ _test_time_range_contains_inclusive
+  ✓ _test_time_range_is_frozen
+  ✓ _test_timed_edge_inherits_edge
+  ✓ _test_validation_error_to_dict_full
+  ✓ _test_validation_error_to_dict_minimal
+  ✓ _test_validation_result_invalid
+  ✓ _test_validation_result_valid
+
+  Results: 21 passed, 0 failed, 21 total
+
+── RECEIPT ──
+  SHA-256: 1496003c4114eccc54c6757d23f54de66951602f9d20d42cc58a731cd95e8d82
+  File:    cgir_types.py
+  Tests:   21/21
+
+======================================================================
+  Phase 1 Step 1: cgir_types.py — COMPLETE
+======================================================================

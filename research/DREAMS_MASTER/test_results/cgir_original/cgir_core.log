@@ -1,0 +1,41 @@
+======================================================================
+CGIR CORE — Cathedral-OS Δ717 Phase 1
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_add_edge_stores_it
+  ✓ _test_add_node_overwrites_duplicate_id
+  ✓ _test_add_node_stores_it
+  ✓ _test_add_signal_stores_it
+  ✓ _test_duplicate_edge_id_not_deduplicated
+  ✓ _test_edges_returns_list
+  ✓ _test_empty_graph_is_empty
+  ✓ _test_get_edge_by_id_missing_returns_none
+  ✓ _test_get_node_missing_returns_none
+  ✓ _test_get_signal_missing_returns_none
+  ✓ _test_has_node_false_for_missing
+  ✓ _test_incoming_edges_empty_for_unknown_node
+  ✓ _test_incoming_edges_filters_correctly
+  ✓ _test_iter_edges_covers_all
+  ✓ _test_iter_nodes_covers_all
+  ✓ _test_multiple_edges_same_from_id_all_stored
+  ✓ _test_node_ids_returns_all_ids
+  ✓ _test_nodes_returns_list
+  ✓ _test_outgoing_edges_empty_for_unknown_node
+  ✓ _test_outgoing_edges_filters_correctly
+  ✓ _test_set_root_and_tip
+  ✓ _test_set_root_does_not_validate_existence
+  ✓ _test_signal_ids_returns_all_signal_ids
+  ✓ _test_signals_list_is_copy
+
+  Results: 24 passed, 0 failed, 24 total
+
+── RECEIPT ──
+  SHA-256: bbbac5ed177feaa0c536c33e1fe8651a04a9322bd8df01fe30955853e59afd90
+  File:    cgir_core.py
+  Tests:   24/24
+
+======================================================================
+  Phase 1 Step 2: cgir_core.py — COMPLETE
+======================================================================

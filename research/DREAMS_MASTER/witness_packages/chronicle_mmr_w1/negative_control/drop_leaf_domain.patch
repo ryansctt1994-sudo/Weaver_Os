@@ -1,0 +1,11 @@
+--- a/src/main.rs	2026-12-04 21:09:03.987435063 +0000
++++ b/src/main.rs	2026-12-04 21:09:19.443351252 +0000
+@@ -42,7 +42,7 @@
+         let i = leaves;
+         size += 1;
+         assert_eq!(size, spec_leaf_pos(i), "leaf_position formula disagrees at leaf {}", i);
+-        stack.push(Node { hash: h(&[&[0x00], &i.to_be_bytes()]), height: 0, pos: size });
++        stack.push(Node { hash: h(&[&i.to_be_bytes()]), height: 0, pos: size });
+         leaves += 1;
+         while stack.len() >= 2 && stack[stack.len() - 1].height == stack[stack.len() - 2].height {
+             let r = stack.pop().unwrap(); let l = stack.pop().unwrap();

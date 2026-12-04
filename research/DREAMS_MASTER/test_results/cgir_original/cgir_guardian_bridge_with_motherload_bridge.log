@@ -1,0 +1,33 @@
+======================================================================
+CGIR GUARDIAN BRIDGE — Labyrinths Laboratory L10→L12
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_bridge_hash_is_64_hex
+  ✓ _test_cgir_block_clips_confidence
+  ✓ _test_critical_kills
+  ✓ _test_cycle_result_present
+  ✓ _test_guardian_signal_present
+  ✓ _test_human_kill_overrides
+  ✓ _test_is_safe_false_for_critical
+  ✓ _test_is_safe_true_for_nominal
+  ✓ _test_nominal_executes
+  ✓ _test_same_readings_same_result
+  ✓ _test_to_dict_has_keys
+  ✓ _test_translate_static
+
+  Results: 12 passed, 0 failed, 12 total
+
+── DEMO: Sensor → CGIR → Guardian ──
+
+  NOMINAL      CGIR=ALLOW  GATE=EXECUTE  safe=True
+  CRITICAL     CGIR=BLOCK  GATE=KILL     safe=False
+  HUMAN_KILL   CGIR=ALLOW  GATE=KILL     safe=False
+
+── RECEIPT ──
+  SHA-256: 1b27335bae026a43b92d8f2d5efc3c2e3532e3958f8118d3b1b95418ad70ca73
+
+======================================================================
+  CGIR GUARDIAN BRIDGE — COMPLETE
+======================================================================

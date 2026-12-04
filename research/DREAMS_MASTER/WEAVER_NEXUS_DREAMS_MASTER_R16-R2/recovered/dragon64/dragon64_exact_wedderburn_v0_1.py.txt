@@ -1,0 +1,57 @@
+# Exact Dragon-64 Wedderburn certificate.
+# Requires Python 3 + sympy. Integer/rational arithmetic only.
+from collections import deque, Counter
+import sympy as sp, math
+MOD=8
+X=[(a,b) for a in range(8) for b in range(8)]
+def mmul(A,B):
+ return ((A[0]*B[0]+A[1]*B[2])%8,(A[0]*B[1]+A[1]*B[3])%8,
+         (A[2]*B[0]+A[3]*B[2])%8,(A[2]*B[1]+A[3]*B[3])%8)
+def act(A,v):
+ a,b,c,d=A; x,y=v
+ return ((a*x+b*y)%8,(c*x+d*y)%8)
+S=(0,7,1,0); T=(1,0,7,1); I=(1,0,0,1)
+G={I}; q=deque([I])
+while q:
+ A=q.popleft()
+ for g in (S,T):
+  B=mmul(g,A)
+  if B not in G: G.add(B); q.append(B)
+G=list(G)
+unseen={(u,v) for u in X for v in X}; O=[]; oid={}
+while unseen:
+ seed=next(iter(unseen)); orb={(act(g,seed[0]),act(g,seed[1])) for g in G}
+ k=len(O); O.append(orb)
+ for p in orb: oid[p]=k
+ unseen-=orb
+d=len(O); reps=[next(iter(o)) for o in O]
+P=[[[0]*d for _ in range(d)] for __ in range(d)]
+for i in range(d):
+ for j in range(d):
+  for k,(a,b) in enumerate(reps):
+   P[i][j][k]=sum(oid[(a,z)]==i and oid[(z,b)]==j for z in X)
+Ls=[sp.Matrix(d,d,lambda k,j,i=i:P[i][j][k]) for i in range(d)]
+rows=[[P[i][j][k]-P[j][i][k] for i in range(d)] for j in range(d) for k in range(d)]
+Z=sp.Matrix(rows).nullspace()
+Zb=[]
+for v in Z:
+ l=sp.ilcm(*[sp.denom(a) for a in v]); w=[int(a*l) for a in v]
+ g=0
+ for a in w:g=math.gcd(g,abs(a))
+ Zb.append(sp.Matrix([a//g for a in w]))
+x=sp.symbols('x')
+for trial in range(1,8):
+ c=[(i+1)**trial for i in range(len(Zb))]
+ z=sum((c[i]*Zb[i] for i in range(len(Zb))),sp.zeros(d,1))
+ L=sum((int(z[i])*Ls[i] for i in range(d) if z[i]),sp.zeros(d))
+ cp=L.charpoly(x).as_expr()
+ if sp.degree(sp.sqf_part(cp,x),x)==12: break
+fac=sp.factor_list(cp,x)[1]
+bc=Counter()
+for f,e in fac:
+ m=math.isqrt(e); assert m*m==e
+ bc[m]+=sp.degree(f,x)
+print("|G|",len(G),"dim A'",d,"dim Z(A')",len(Z))
+print("factorization",fac)
+print("blocks",dict(sorted(bc.items())))
+print("dimension",sum(c*m*m for m,c in bc.items()))

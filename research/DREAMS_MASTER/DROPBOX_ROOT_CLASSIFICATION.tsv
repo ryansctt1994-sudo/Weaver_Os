@@ -1,0 +1,92 @@
+name	size_bytes	class	duplicate_or_variant	open_priority
+handoff.pdf	60804	B. Governance / project control doc		MED: identify subject
+scaffold_interactive_v0.2.html	102099	F. Off-project (civic, creative, personal)	NOT a dup of v0.2-1/-2 (102,099 vs 102,113 B)	
+witness_kit.py	20563	A. Engineering / verification artifact	= /motherload/03_GOVERNANCE_KERNEL copy	
+GitHub Repo Tooling & CI Audit (1) (1).pdf	198674	B. Governance / project control doc		
+scaffold_interactive_v0.2-1.html	102113	F. Off-project (civic, creative, personal)		
+THEORY_AND_METAPHOR.md	64715	C. Research & theory (own)		
+Notes on TalkToAI Positioning and Credibility (1).pdf	99151	E. Portfolio / status report		
+ARISTOTLE_SUMMARY (1).md	49580	C. Research & theory (own)	variant of ARISTOTLE_SUMMARY.md (sizes differ)	
+arch_graph_reference.py	79129	A. Engineering / verification artifact		
+WITNESS_RECORD-1.md	2783	A. Engineering / verification artifact	= WITNESS_RECORD.md (content_hash)	
+forge_graph.py	126666	A. Engineering / verification artifact		
+ARISTOTLE_SUMMARY.md	46365	C. Research & theory (own)		
+ChartTheMoment The Group as Prototype (v2).docx	253693	F. Off-project (civic, creative, personal)		
+Wikipedia_corpus_synthesis.md	19951	C. Research & theory (own)		
+blind_ablation_confirmatory_results.csv	242101	A. Engineering / verification artifact		
+round_three_v3_to_v4 (1).patch	59714	F. Off-project (civic, creative, personal)		OPENED: byte-identical to the patch inside closure_v4.zip
+earth_one_living_process_companion.pdf	2489629	F. Off-project (civic, creative, personal)		
+Stored_Computation_And_OCPI_Theorem.pdf	399989	C. Research & theory (own)		
+The Crucible (2) (1).html	50659	F. Off-project (civic, creative, personal)		
+The Repair Room (1) (1).html	51243	F. Off-project (civic, creative, personal)		
+Portfolio Status — 2026-10-07.pdf	266544	E. Portfolio / status report		
+THE_ORION_CHRONICLES__Master_Document_.pdf	303251	F. Off-project (civic, creative, personal)		
+GNOSIS Portfolio — Updated October 2026.pdf	411395	E. Portfolio / status report		
+WITNESS_RECORD.md	2783	A. Engineering / verification artifact		
+REFORM_WORLD_USA_PORTFOLIO_STATUS_2026-09-03.md	58109	E. Portfolio / status report		
+REPOSITORY_INTEGRITY_CONSTITUTION_AND_BUILD_STANDARD.md	105885	B. Governance / project control doc		MED: constitutional predecessor candidate (PO compare)
+DOCUMENT_INTELLIGENCE.md	46138	C. Research & theory (own)		
+CR1_FAMILY_DEFINITIONS_DRAFT.md	54077	B. Governance / project control doc		MED
+ASI Academy v2.0_ An Integrity-Driven Synthesis of AI Safety and.pdf	185460	C. Research & theory (own)		
+worm_ledger.py	16142	A. Engineering / verification artifact		OPENED: robot-deployment WORM hash chain; self-test 13/13; verify() accepts tail truncation (COUNTEREXAMPLES §8)
+portfolio-ci-hardening-kit-v1.zip	49886	A. Engineering / verification artifact		
+Singularity-1 (1).pdf	324174	C. Research & theory (own)		
+FFF_Hive_House_Field_Manual_America250.pdf	5395669	F. Off-project (civic, creative, personal)		
+divine_knowledge_substrate_v1_6.zip	134658	A. Engineering / verification artifact		
+raw-typescript-en-v4.09.08.2026.pdf	4724749	D. Third-party / external source		
+KNOWN_GAPS (1).md	85748	B. Governance / project control doc		MED: gap register
+round_three_correspondence_closure_v4.zip	65762	F. Off-project (civic, creative, personal)		OPENED: game-rules reference model (Round Three); not a DREAMS campaign; Lean files are game-rule vectors
+Distributed_Intelligence_Compact_v0.1.pdf	207363	C. Research & theory (own)		
+window_results.csv	4931	A. Engineering / verification artifact		
+Fighting_Back_Against_Sinkholes_Deep_Research_Report.docx	58416	F. Off-project (civic, creative, personal)		
+WORKSPACE_INTEGRATION.md	6460	B. Governance / project control doc		
+CHANGELOG (1).md	52622	B. Governance / project control doc	variant of CHANGELOG.md (sizes differ)	
+Ryan's Portfolio — Consolidated Update (Oct 2026).pdf	555602	E. Portfolio / status report		
+The Crucible (3) (1).html	68008	F. Off-project (civic, creative, personal)		
+MATHSCI-CODEX-v2.0.md	67546	C. Research & theory (own)		
+Wikipedia_corpus_synthesis-1.md	19951	C. Research & theory (own)	= Wikipedia_corpus_synthesis.md	
+witness_kit_v0.5.1.py	24313	A. Engineering / verification artifact	= motherload copy	
+Education_Reform_Portfolio_Ryan_Scott.docx	60212	E. Portfolio / status report		
+scaffold_interactive_v0.2-2.html	102113	F. Off-project (civic, creative, personal)	= scaffold_interactive_v0.2-1.html	
+Fighting_Back_Against_Sinkholes_Deep_Research_Report-1.docx	58416	F. Off-project (civic, creative, personal)	= …Report.docx	
+why_it_matters (1).md	325	B. Governance / project control doc	variant of why_it_matters.md (325 vs 335 B)	
+Distributed_Intelligence_Compact_v0.1.docx	51835	C. Research & theory (own)	format variant of the .pdf	
+ignition.py	75675	A. Engineering / verification artifact		
+workspace_offloading.py	17660	A. Engineering / verification artifact		
+conformance-run-3.zip	469338	A. Engineering / verification artifact		OPENED: run 3 report: 610,827 cases, 9 mismatches (D1, axis_guard); SHA256SUMS OK; crosswalk v0.3.1 tests 107 passed
+GOFB_WGA_MACHINE.pdf	193139	C. Research & theory (own)		
+witness_kit_v0.5.py	22427	A. Engineering / verification artifact	= motherload copy	
+P4_consciousness_wisdom-1.md	48247	C. Research & theory (own)		
+XLINK-PIN-001-execution-trace-20261006.txt	2257	A. Engineering / verification artifact		OPENED: trace records its own host-manifest FAIL (receipt.json) alongside native PASS
+ChartTheMoment The Group as Prototype (v2) (1).pdf	130274	F. Off-project (civic, creative, personal)	format variant of the .docx	
+RYAN_SCOTT_END_TO_END_PORTFOLIO_ANALYSIS_2026-08-09-3.md	121133	E. Portfolio / status report		
+AGENT_TIDE_IDENTITY.md	89763	C. Research & theory (own)		
+WHY_THIS_EXISTS.md	8683	B. Governance / project control doc		
+world_model_registry.py	24342	A. Engineering / verification artifact		MED: registry code
+EXTERNAL_CONVERGENCES_2026.md	106392	C. Research & theory (own)		
+Texas_Cannabis_Reform_Working_Packet_2026-09-13.docx	49002	F. Off-project (civic, creative, personal)		
+ANCIENT_ESOTERIC_TECH_RESEARCH_LAYER_v0_2.md	56270	C. Research & theory (own)		
+why_it_matters.md	335	B. Governance / project control doc		
+Reasoning_Control_Under_PostTraining_Three_Model_Paper_20260914_140354.pdf	479424	C. Research & theory (own)		
+Final_Build_Systems_Architecture_Blueprint.docx	49987	B. Governance / project control doc		
+Cadence Night Booth + Gold Miner — Handoff.pdf	303449	F. Off-project (civic, creative, personal)		
+Optical_Carrier_Projection_Inference.pdf	397452	C. Research & theory (own)		
+scaffold_interactive-1.html	58669	F. Off-project (civic, creative, personal)	= scaffold_interactive.html	
+IEA Data-Centre Electricity Claims_ Evidence Ledger and Forecast.pdf	233844	D. Third-party / external source		
+The Hollow Earth Initiative_ A Master-Salvager's Program for the.pdf	252914	F. Off-project (civic, creative, personal)		
+Amy_et_al_quantum_cost_SHA2_SHA3.pdf	372158	D. Third-party / external source		
+The Book of Errors (1).pdf	123588	C. Research & theory (own)		
+conformance-run-1.zip	176369	A. Engineering / verification artifact		OPENED: conformance runs 1 (crosswalk v0.2.0, axis_guard, nms-engine vs lattice-core v0.3); SHA256SUMS OK; crosswalk tests 81 passed
+WKE002_threat_model.md	3262	A. Engineering / verification artifact		MED
+Final_Build_Systems_Architecture_Blueprint_UPGRADED.pdf	60151	B. Governance / project control doc	later variant of the .docx (name)	
+CHANGELOG.md	312202	B. Governance / project control doc		
+Belleville_Cannabis_Tax_Council_Working_Packet_2026-09-13.docx	47446	F. Off-project (civic, creative, personal)		
+scaffold_interactive.html	58669	F. Off-project (civic, creative, personal)		
+protocol-uiwhr-v0-1.md	53092	A. Engineering / verification artifact		
+reference_impl-1.py	65017	A. Engineering / verification artifact		MED: identify which spec
+WKE001_LOCAL_REPRODUCTION_AND_HARDENING_2026-10-09.md	5644	A. Engineering / verification artifact		OPENED: Go kernel-experiment local reproduction record (source archive not in root)
+1786649374960.pdf	411409	G. Unidentified		MED: unidentified by name
+WHAT_THIS_IS.md	344	B. Governance / project control doc		
+run_all.py	49134	A. Engineering / verification artifact		MED
+Spectral_Selection_Full_Analysis.txt	50474	C. Research & theory (own)		
+GitHub Repo Tooling & CI Audit (2).pdf	198688	B. Governance / project control doc	variant of (1) (1) (198,688 vs 198,674 B)	

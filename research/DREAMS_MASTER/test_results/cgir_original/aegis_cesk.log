@@ -1,0 +1,51 @@
+======================================================================
+AEGIS KERNEL — Cathedral-OS Δ717 Phase 2
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_all_five_phases_run
+  ✓ _test_allowed_property
+  ✓ _test_bad_proposal_blocks_at_load
+  ✓ _test_blocked_property
+  ✓ _test_check_blocked_has_no_gate_result
+  ✓ _test_compiler_handles_empty_nodes
+  ✓ _test_critical_signal_blocks
+  ✓ _test_cycle_result_is_cycle_result
+  ✓ _test_invalid_graph_blocks_at_check
+  ✓ _test_kernel_counts_cycles
+  ✓ _test_ledger_has_correct_entry_count
+  ✓ _test_ledger_sealed_after_cycle
+  ✓ _test_missing_node_field_blocks_at_load
+  ✓ _test_result_graph_hash_empty_on_compile_fail
+  ✓ _test_result_has_graph_hash
+  ✓ _test_same_proposal_same_hash
+  ✓ _test_signal_node_type_state_compiles
+  ✓ _test_to_dict_has_required_keys
+  ✓ _test_valid_proposal_allows
+  ✓ _test_wall_clock_ms_positive
+
+  Results: 20 passed, 0 failed, 20 total
+
+── DEMO: Three cycles ──
+
+  ALLOW  — clean graph
+    decision=ALLOW  phases=['LOAD', 'PROPOSE', 'CHECK', 'COMMIT', 'PROVE']
+    blocked_at=None  chain_valid=True
+
+  BLOCK  — critical signal
+    decision=BLOCK  phases=['LOAD', 'PROPOSE', 'CHECK', 'COMMIT', 'PROVE']
+    blocked_at=COMMIT  chain_valid=True
+
+  BLOCK  — validation failure
+    decision=BLOCK  phases=['LOAD', 'PROPOSE', 'CHECK']
+    blocked_at=CHECK  chain_valid=True
+
+── RECEIPT ──
+  SHA-256: cc240e33c52b0c9cd616fd359513cb2b3242ad46cd633e68e4a9f96ce0f97162
+  File:    aegis_cesk.py
+  Tests:   20/20
+
+======================================================================
+  Phase 2 Step 3: aegis_cesk.py — COMPLETE
+======================================================================

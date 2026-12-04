@@ -1,0 +1,21 @@
+
+== 1. integrity of canonical files
+OK   manifest (exit 0)
+OK   package-digests (exit 0)
+
+== 2. reference selftest
+OK   selftest (exit 0)
+
+== 3. reference verify (8,197 roots + 16 inclusion proofs + tamper case)
+CHRONICLE-VERIFY: PASS — PR-002 (navigation) & PR-004 (bagging) reproduced
+OK   verify (exit 0)
+
+== 4. Rust implementation (written from CONFORMANCE_SPEC.md) through the harness
+CONFORMANCE: PASS
+OK   rust-conformance (exit 0)
+
+== 5. negative control: Rust impl without the 0x00 leaf domain MUST fail
+CONFORMANCE: FAIL
+BAD  negative-control (exit 0, expected 1)
+
+WITNESS RUN: MISMATCH (see BAD lines)

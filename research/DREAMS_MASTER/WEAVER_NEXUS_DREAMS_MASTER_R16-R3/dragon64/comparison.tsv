@@ -1,0 +1,18 @@
+MATCH	perm |<S,T>|	receipt=384	fresh=384
+MATCH	perm |SL2(Z8)|	receipt=384	fresh=384
+MATCH	perm generated==SL2	receipt=True	fresh=True
+MATCH	perm fixed-point distribution	receipt={1: 128, 2: 96, 4: 80, 8: 60, 16: 16, 32: 3, 64: 1}	fresh={1: 128, 2: 96, 4: 80, 8: 60, 16: 16, 32: 3, 64: 1}
+MATCH	perm Burnside orbitals	receipt=44	fresh=44
+MATCH	wedd dim A'	receipt=44	fresh=44
+MATCH	wedd dim Z(A')	receipt=12	fresh=12
+MATCH	wedd charpoly factorization	receipt=[('x + 8', 1), ('x - 16', 4), ('x - 100', 9), ('x - 88', 16), ('x**2 - 96*x + 2560', 1), ('x**2 + 8*x + 1368', 1), ('x**2 + 80*x + 1208', 1), ('x**2 - 80*x + 3536', 4)]	fresh=[('x + 8', 1), ('x - 16', 4), ('x - 100', 9), ('x - 88', 16), ('x**2 - 96*x + 2560', 1), ('x**2 + 8*x + 1368', 1), ('x**2 + 80*x + 1208', 1), ('x**2 - 80*x + 3536', 4)]
+MATCH	wedd dimension	receipt=44	fresh=44
+MATCH	v0.2 S_unitarity_fro	receipt=2.957542007908827e-15	fresh=2.957542007908827e-15
+MATCH	v0.2 T_unitarity_fro	receipt=0.0	fresh=0.0
+MATCH	v0.2 S2_equals_C_fro	receipt=6.580794324216178e-15	fresh=6.580794324216178e-15
+MATCH	v0.2 ST_cubed_equals_C_fro	receipt=1.6319710011750533e-14	fresh=1.6319710011750533e-14
+MATCH	v0.2 S4_equals_I_fro	receipt=1.304701562322401e-14	fresh=1.304701562322401e-14
+MATCH	v0.2 U0_modular_drift	receipt=1.8545351194956934e-31	fresh=1.8545351194956934e-31
+MATCH	v0.2 U1_modular_drift	receipt=73.24458105037023	fresh=73.24458105037023
+MATCH	v0.2 Z(T^3)	receipt=64	fresh=64.0
+compared=17 mismatches=0

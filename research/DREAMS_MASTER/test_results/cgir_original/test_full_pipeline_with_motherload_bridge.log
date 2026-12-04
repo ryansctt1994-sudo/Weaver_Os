@@ -1,0 +1,36 @@
+======================================================================
+CATHEDRAL-OS INTEGRATION TESTS — End-to-End Pipeline
+======================================================================
+
+  Tests run with REAL modules — no mocks, no stubs.
+  Covers: L3 sensors → CGIR → Guardian Slot → WORM ledger
+
+── TEST SUITE ──
+
+  ✓ INT_01_signal_algebra_nominal
+  ✓ INT_02_signal_algebra_critical_tau
+  ✓ INT_03_watcher_a_nominal
+  ✓ INT_04_watcher_b_nominal
+  ✓ INT_05_council_resolver_nominal
+  ✓ INT_06_council_hash_agreement
+  ✓ INT_07_aegis_nominal_allow
+  ✓ INT_08_aegis_critical_blocks
+  ✓ INT_09_ledger_seals_correctly
+  ✓ INT_10_bridge_nominal_executes
+  ✓ INT_11_bridge_critical_blocks
+  ✓ INT_12_bridge_human_kill_irrevocable
+  ✓ INT_13_stability_same_input_same_output
+  ✓ INT_14_receipt_chain_valid_nominal
+  ✓ INT_15_graph_hash_stable_across_runs
+  ✓ INT_16_error_drift_pipeline
+  ✓ INT_17_betti_breach_pipeline
+  ✓ INT_18_chi_collapse_pipeline
+  ✓ INT_19_z3_sovereignty_receipt_loadable
+  ✗ INT_20_acbf_itv_vectors_still_pass
+      ✗ No module named 'acbf_vm'
+  ✓ INT_21_worm_receipt_chain_for_full_run
+  ✓ INT_22_marginal_sensors_pipeline
+
+  Results: 21 passed, 1 failed, 22 total
+
+  ✗ INTEGRATION TESTS FAILED

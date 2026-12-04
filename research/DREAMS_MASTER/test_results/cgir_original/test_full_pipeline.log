@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/648005374598/scratchpad/work/cgir_orig_run/test_full_pipeline/test_full_pipeline.py", line 59, in <module>
+    from cgir_guardian_bridge import (
+    ...<2 lines>...
+    )
+ModuleNotFoundError: No module named 'cgir_guardian_bridge'

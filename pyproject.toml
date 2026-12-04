@@ -47,7 +47,11 @@ pythonpath = [".", "src", "packages/contracts", "packages/runtime", "packages/ve
 [tool.ruff]
 line-length = 100
 target-version = "py310"
-exclude = ["releases/weaver-witness-signed-rc1"]
+exclude = [
+    "releases/weaver-witness-signed-rc1",
+    # Recovered originals, byte-identical to their source manifest (MANIFEST.sha256); not reformatted.
+    "research/DREAMS_MASTER/witness_packages/chronicle_mmr_w1/canonical",
+]
 
 [tool.ruff.lint.per-file-ignores]
 # Moved verbatim from Lumen-Nexus; byte identity with its source manifest is tested.
@@ -64,3 +68,9 @@ ignore = []
 python_version = "3.10"
 warn_unused_configs = true
 ignore_missing_imports = true
+
+# Recovered originals under research/DREAMS_MASTER/witness_packages/*/canonical: byte identity
+# is checked by MANIFEST.sha256, so they are type-checked but their errors are not ours to fix.
+[[tool.mypy.overrides]]
+module = ["chronicle_mmr_reference", "chronicle_conformance", "impl_python_reference"]
+ignore_errors = true

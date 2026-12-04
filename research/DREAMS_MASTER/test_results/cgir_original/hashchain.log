@@ -1,0 +1,61 @@
+======================================================================
+HASH CHAIN — Cathedral-OS Δ717 v6.0
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_append_chain
+  ✓ _test_append_genesis
+  ✓ _test_append_rejects_bad_linkage
+  ✓ _test_append_rejects_duplicate_id
+  ✓ _test_build_chain_helper
+  ✓ _test_empty_chain
+  ✓ _test_filter_by_action
+  ✓ _test_filter_by_module
+  ✓ _test_filter_by_verdict
+  ✓ _test_from_json_detects_tamper
+  ✓ _test_get_by_id
+  ✓ _test_get_by_id_missing
+  ✓ _test_get_by_index
+  ✓ _test_head
+  ✓ _test_head_empty
+  ✓ _test_index_out_of_range
+  ✓ _test_iteration
+  ✓ _test_json_roundtrip
+  ✓ _test_len
+  ✓ _test_list_roundtrip
+  ✓ _test_merkle_root_changes
+  ✓ _test_merkle_root_deterministic
+  ✓ _test_merkle_root_empty
+  ✓ _test_merkle_root_single
+  ✓ _test_repr
+  ✓ _test_tail
+  ✓ _test_ten_receipt_chain
+  ✓ _test_verify_empty_chain
+  ✓ _test_verify_valid_chain
+
+  Results: 29 passed, 0 failed, 29 total
+
+── DEMO: FORGING A LEDGER ──
+
+  [0] Receipt(id='cathedral:genesis', module='cathedral', action='GENESIS', verdict='NOMINAL', hash=53318bde88d7fc63...)
+  [1] Receipt(id='guardian_slot:eval:1', module='guardian_slot', action='EVALUATE', verdict='EXECUTE', hash=2c91de6a660d5492...)
+  [2] Receipt(id='tau_baseline:verify:1', module='tau_baseline', action='VERIFY', verdict='PASS', hash=885259ff93909fb2...)
+  [3] Receipt(id='guardian_slot:eval:2', module='guardian_slot', action='EVALUATE', verdict='BLOCK', hash=3bb1468997b7c15e...)
+  [4] Receipt(id='guardian_slot:verify:2', module='guardian_slot', action='VERIFY', verdict='PASS', hash=d68b63d11d67c0ee...)
+
+  Chain length:  5
+  Head hash:     d68b63d11d67c0eece2321388b65eae7...
+  Merkle root:   dc60dd11e2886a0f219e663777834c2b...
+  Integrity:     VALID
+  EXECUTE count: 1
+  BLOCK count:   1
+  JSON roundtrip: PASS
+
+── RECEIPT ──
+  SHA-256: b02dfdf1be03f97be63512aa58ab2f9995c6739a2ea86f46c68705b9a3f6efb6
+  Tests:   29/29
+
+======================================================================
+  Section C gap: ledger/hashchain.py — CLOSED
+======================================================================

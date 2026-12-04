@@ -1,0 +1,10 @@
+invoking: node impl_chronicle_mmr.cjs
+feeding 4 leaf counts on stdin
+
+[PASS] hash algorithm matches canonical (4 counts)
+[PASS] peak positions reproduce
+[PASS] root hashes reproduce
+
+covered 4 of 4 canonical leaf counts
+
+CONFORMANCE: PASS
