@@ -102,3 +102,18 @@ Probe output: `counterexamples/cgir_original_probe.tsv`. Context: TEST_LEDGER §
 | H1 | `hashchain.HashChain.verify()` accepts a chain truncated 10→6. This is the third lineage with this defect (Chronicle C1, worm_ledger §8). | High for audit use |
 | S1/S2 | The Dropbox `cgir_guardian_bridge.py` **stub** returns EXECUTE when `confidence` is missing (defaults to 1.0) or NaN, with the reason text "No CRITICAL or ERROR signals" although it inspects no signals. | High if the stub is ever wired in |
 | G1 (update) | The BLOCK-path `AttributeError` of §5 is **specific to the salvage reconstruction**. The original gate blocks ERROR and CRITICAL correctly on the original types (21/21). | Resolved as provenance |
+
+## 10. Protected commit: what the owner trusts its caller for
+
+Details: TEST_LEDGER §K. The owner verifies the grant signature, digest binding, expiry window,
+epochs and single use **correctly against the values it is given**. The gaps are about who
+supplies those values.
+
+| ID | Gap | Severity | DREAMS PO |
+|---|---|---|---|
+| T1 | `now` is a caller argument, so an expired grant is accepted by passing an old time | **High** | PO-07 |
+| R1/R2 | `current_revocation_epoch` and `current_policy_epoch` are caller arguments: no authenticated revoker, no owner-held epoch | **High** | PO-01, PO-02, PO-07 |
+| W1 | Restoring the DB file re-enables a consumed grant | **High** | PO-07, PO-08 |
+| D1–D3 | Exact retries skip all authentication and return the stored result (forged signature, other principal, revoked epoch) | Medium (disclosure; no second effect) | PO-03, PO-12 |
+| A1 | No principal admission list at the owner | Medium (the issuer is the sole trust root) | PO-01 |
+| N1 | Nonce present in the signed grant but never checked for reuse | Low | PO-05 |

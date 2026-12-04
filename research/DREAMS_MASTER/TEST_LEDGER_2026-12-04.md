@@ -234,3 +234,26 @@ explicitly withholds "automatic injection or drift detection" and does not menti
 
 Adversarial probe on the originals: `counterexamples/cgir_original_probe.py` → `.tsv`. See
 COUNTEREXAMPLES §9.
+
+## K. Section 4 campaign: protected commit (Weaver--Cathedral- `core/authority`, @ `c78b90b`)
+
+Probe: `counterexamples/protected_commit_probe.py`, output in `protected_commit_probe.tsv`. The
+same probe under `python3 -O` gives `protected_commit_probe_O.tsv`, identical except the flag
+row. Every case uses a fresh SQLite file in scratch, and the checkout is not written.
+
+| ID | Campaign item | Observed | Verdict |
+|---|---|---|---|
+| A1 | Unauthorized principal admission | COMMITTED for `principal:mallory-unregistered` | **gap**: the owner keeps no principal registry; any principal an issuer names is admitted |
+| R1 | Revocation authority | COMMITTED when the caller passes the stale epoch 0 | **gap**: the revocation epoch is a caller argument, not owner state |
+| R2 | Unauthenticated revocation | REJECTED when any caller passes epoch 1 | the check works, but whoever calls decides the epoch (anyone can revoke or un-revoke) |
+| T1 | Caller-controlled time | expired grant COMMITTED when the caller passes an old `now` | **gap**: no trusted clock at the owner (T1b, true `now`: rejected ✔) |
+| N1 | Duplicate nonces | two grants with the same nonce both COMMITTED | nonce is not tracked; single use rests on `grant_id` (PRIMARY KEY), which holds |
+| G1 | Authorization replay on another operation | REJECTED `proposal_digest_mismatch` | ✔ |
+| D1–D3 | Stored-result disclosure through retries | ALREADY_COMMITTED with the stored result for an **all-zero signature**, a **different principal**, and a revoked epoch | **gap**: exact retries return pre/post values, journal_seq, issuer and external status **before** any authentication |
+| W1 | Whole-database rollback | after restoring the pre-commit DB file, the same grant COMMITS again | **gap**: single use is only as durable as the local file; needs an external consumption witness (PO-07) |
+| C1 | Concurrent admission (8 threads, same grant) | 1 COMMITTED, 7 ALREADY_COMMITTED, counter = 1 | ✔ |
+| E1 | External-effect duplication | second `dispatch_id` for the same outbox REJECTED `dispatch_id_conflict` | ✔ |
+| O1 | Verification under `python -O` | owner behaviour identical; `core/authority/tests` 237 passed under both | ✔ for the owner. pytest still enforces asserts in test modules under `-O`: a must-fail control fails both ways. The demo `verify.py` scripts remain affected (§7) |
+
+Not yet covered here: crash recovery beyond the repo's own `_crash_at` tests (which pass), RES-001
+(no source for it found in this session), and the historical negative controls.
