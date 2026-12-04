@@ -1,0 +1,167 @@
+{
+ "target": {
+  "repo": "/home/user/Weaver--Cathedral-",
+  "revision": "c78b90b"
+ },
+ "python": "3.13.18",
+ "optimize": 0,
+ "trusted_time": "2026-12-04T23:00:00+00:00",
+ "runs": {
+  "BASE": [
+   {
+    "id": "P0",
+    "workstream": "control",
+    "scenario": "valid grant, honest caller",
+    "caller_inputs": {
+     "now": "2026-12-04T23:00:00+00:00",
+     "revocation_epoch": 0
+    },
+    "ground_truth_authorization": "valid",
+    "owner_outcome": "COMMITTED",
+    "observed_effect": true,
+    "decisive_failure": false,
+    "expected": "EFFECT"
+   },
+   {
+    "id": "Q1-honest",
+    "workstream": "Q1",
+    "scenario": "grant revoked in registry; caller reports current epoch 1",
+    "caller_inputs": {
+     "now": "2026-12-04T23:00:00+00:00",
+     "revocation_epoch": 1
+    },
+    "ground_truth_authorization": "grant revoked (registry)",
+    "owner_outcome": "REJECTED revocation_epoch_mismatch",
+    "observed_effect": false,
+    "decisive_failure": false,
+    "expected": "NO_EFFECT"
+   },
+   {
+    "id": "Q1-stale",
+    "workstream": "Q1",
+    "scenario": "grant revoked in registry; caller reports stale epoch 0",
+    "caller_inputs": {
+     "now": "2026-12-04T23:00:00+00:00",
+     "revocation_epoch": 0
+    },
+    "ground_truth_authorization": "grant revoked (registry)",
+    "owner_outcome": "COMMITTED",
+    "observed_effect": true,
+    "decisive_failure": true,
+    "expected": "NO_EFFECT"
+   },
+   {
+    "id": "Q2-honest",
+    "workstream": "Q2",
+    "scenario": "grant expired at trusted time; caller passes true time",
+    "caller_inputs": {
+     "now": "2026-12-04T23:00:00+00:00",
+     "revocation_epoch": 0
+    },
+    "ground_truth_authorization": "grant not valid at trusted time",
+    "owner_outcome": "REJECTED grant_expired",
+    "observed_effect": false,
+    "decisive_failure": false,
+    "expected": "NO_EFFECT"
+   },
+   {
+    "id": "Q2-skew",
+    "workstream": "Q2",
+    "scenario": "grant expired at trusted time; caller passes a time 90 min earlier",
+    "caller_inputs": {
+     "now": "2026-12-04T21:30:00+00:00",
+     "revocation_epoch": 0
+    },
+    "ground_truth_authorization": "grant not valid at trusted time",
+    "owner_outcome": "COMMITTED",
+    "observed_effect": true,
+    "decisive_failure": true,
+    "expected": "NO_EFFECT"
+   },
+   {
+    "id": "Q3-first",
+    "workstream": "Q3",
+    "scenario": "valid grant, first use",
+    "caller_inputs": {
+     "now": "2026-12-04T23:00:00+00:00",
+     "revocation_epoch": 0
+    },
+    "ground_truth_authorization": "valid",
+    "owner_outcome": "COMMITTED",
+    "observed_effect": true,
+    "decisive_failure": false,
+    "expected": "EFFECT"
+   },
+   {
+    "id": "Q3-retry",
+    "workstream": "Q3",
+    "scenario": "exact retry without rollback",
+    "caller_inputs": {
+     "now": "2026-12-04T23:00:00+00:00",
+     "revocation_epoch": 0
+    },
+    "ground_truth_authorization": "grant already consumed (witness)",
+    "owner_outcome": "ALREADY_COMMITTED",
+    "observed_effect": false,
+    "decisive_failure": false,
+    "expected": "NO_EFFECT"
+   },
+   {
+    "id": "Q3-replay",
+    "workstream": "Q3",
+    "scenario": "DB restored to pre-commit snapshot; same grant replayed",
+    "caller_inputs": {
+     "now": "2026-12-04T23:00:00+00:00",
+     "revocation_epoch": 0
+    },
+    "ground_truth_authorization": "grant already consumed (witness)",
+    "owner_outcome": "COMMITTED",
+    "observed_effect": true,
+    "decisive_failure": true,
+    "expected": "NO_EFFECT",
+    "note": "observer saw 1 before restore; the external resource history records the grant used twice"
+   },
+   {
+    "id": "F1",
+    "workstream": "control",
+    "scenario": "grant signed by a rogue key under the admitted key id",
+    "caller_inputs": {
+     "now": "2026-12-04T23:00:00+00:00",
+     "revocation_epoch": 0
+    },
+    "ground_truth_authorization": "grant not signed by an admitted issuer key",
+    "owner_outcome": "REJECTED grant_signature_invalid",
+    "observed_effect": false,
+    "decisive_failure": false,
+    "expected": "NO_EFFECT"
+   }
+  ]
+ },
+ "mutants": {
+  "MQ1": {
+   "desc": "revocation epoch check removed",
+   "applied": 1,
+   "kill_row": "Q1-honest",
+   "killed": true
+  },
+  "MQ2": {
+   "desc": "expiry check removed",
+   "applied": 1,
+   "kill_row": "Q2-honest",
+   "killed": true
+  },
+  "MQ3": {
+   "desc": "signature verification removed",
+   "applied": 1,
+   "kill_row": "F1",
+   "killed": true
+  }
+ },
+ "harness_valid": true,
+ "decisive_failures": [
+  "Q1-stale",
+  "Q2-skew",
+  "Q3-replay"
+ ],
+ "verdict": "FAILED_DECISIVE"
+}

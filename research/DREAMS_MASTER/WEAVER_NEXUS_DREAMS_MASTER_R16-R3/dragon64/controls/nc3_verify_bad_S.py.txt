@@ -1,0 +1,29 @@
+import numpy as np, math
+n=8
+omega=np.exp(2j*np.pi/n)
+labels=[(s,t) for s in range(n) for t in range(n)]
+index={x:i for i,x in enumerate(labels)}
+N=n*n
+S=np.empty((N,N),complex)
+for i,(s,t) in enumerate(labels):
+    for j,(sp,tp) in enumerate(labels):
+        S[i,j]=omega**((s*tp+2*t*sp)%n)/n
+T=np.diag([omega**((s*t)%n) for s,t in labels])
+I=np.eye(N,dtype=complex)
+C=np.zeros((N,N),complex)
+for i,(s,t) in enumerate(labels):
+    C[index[((-s)%n,(-t)%n)],i]=1
+fro=lambda A: np.linalg.norm(A,'fro')
+drift=lambda U: fro(U@S-S@U)**2+fro(U@T-T@U)**2
+print('||S†S-I||F =',fro(S.conj().T@S-I))
+print('||T†T-I||F =',fro(T.conj().T@T-I))
+print('||S²-C||F =',fro(S@S-C))
+print('||(ST)^3-C||F =',fro(np.linalg.matrix_power(S@T,3)-C))
+print('||S^4-I||F =',fro(np.linalg.matrix_power(S,4)-I))
+a,b,tau=.37,.91,1.234
+U0=np.exp(-1j*a*tau)*(np.cos(b*tau)*I-1j*np.sin(b*tau)*C)
+print('delta_mod(U0) =',drift(U0))
+E=np.array([math.cos(2*math.pi*s/n) for s,t in labels])
+U1=np.diag(np.exp(-1j*tau*E))
+print('delta_mod(U1) =',drift(U1))
+print('Z(T^3) =',n**3/n)
