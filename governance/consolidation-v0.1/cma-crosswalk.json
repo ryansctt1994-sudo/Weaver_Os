@@ -1,74 +1,58 @@
 {
-  "schema": "weaver-cma-crosswalk/0.1",
-  "status": "PROPOSAL_ONLY",
-  "portfolio_anchor": "ryansctt1994-sudo/Weaver_Os",
-  "authority": "O0_WITHHELD",
-  "authorization": "HOLD",
-  "production": "PROHIBITED",
-  "source_pins": {
-    "ryansctt1994-sudo/Weaver_Os": "08161b29285a2731558ac146a7ce99a200401ff4",
-    "ryansctt1994-sudo/Assurance-Lab": "01ccc917e6fe9184e06ea1488983b4a0092d5812",
-    "ryansctt1994-sudo/Alpha-OmegaLeanTeam": "561b8da52d8d97950d7406246ab7a60663cb7432",
-    "ryansctt1994-sudo/Weaver--Cathedral-": "c78b90b098085b97baeecdb2cf5058b67d5836b5",
-    "ryansctt1994-sudo/Math_Build1994": "766e8b3690b9a5f83313e9b9f8a302d3941fabda"
+  "schema": "weaver-cma-crosswalk/0.2",
+  "role": "NON_AUTHORITATIVE_MAPPING",
+  "canonical_source": {
+    "repository": "ryansctt1994-sudo/Weaver_Os",
+    "commit": "08161b29285a2731558ac146a7ce99a200401ff4",
+    "catalog": "governance/consolidation-v0.1/catalog.json",
+    "standing": "PORTFOLIO_STATUS.md"
   },
-  "cma": {
+  "cma_source": {
     "repository": "ryansctt1994-sudo/Math_Build1994",
+    "commit": "766e8b3690b9a5f83313e9b9f8a302d3941fabda",
     "path": "CMA",
-    "disposition": "DRAFT_INTEGRATION",
-    "pull_request": 10,
-    "role": "Qualification orchestration and adapters; not authority, canonical serialization, model-checking engine or theorem registry"
+    "pull_request": 10
   },
   "mappings": [
     {
       "family": "WX-CJSON-STRICT",
-      "cma_work": "CMA contract compatibility; retain v1 encoding until tested",
-      "disposition": "NOT_RUN"
+      "work_id": "CMA-CANON-001"
     },
     {
       "family": "AUTH-REPLAY",
-      "cma_work": "ADV-001 and ADV-004; historical Triad fixture is not the canonical runtime",
-      "disposition": "CANDIDATE"
+      "work_id": "CMA-ADV-001"
     },
     {
       "family": "RECEIPT-LEDGER",
-      "cma_work": "ADV-002; use existing WX-CHECKPOINT-1 before considering MMR extension",
-      "disposition": "CANDIDATE"
+      "work_id": "CMA-ANCHOR-001"
     },
     {
       "family": "PG001R-CONFORMANCE",
-      "cma_work": "Reuse canonical read-only verifier, no grants",
-      "disposition": "NOT_RUN"
+      "work_id": "CMA-QUAL-001"
     },
     {
       "family": "AL-MODEL",
-      "cma_work": "Pinned upstream quick snapshot campaign",
-      "disposition": "CANDIDATE"
+      "work_id": "CMA-QUAL-001"
     },
     {
       "family": "AL-MUTANTS",
-      "cma_work": "Reuse upstream finite-domain mutation oracles; no copied implementation",
-      "disposition": "CANDIDATE"
+      "work_id": "CMA-ADV-001"
     },
     {
       "family": "AL-SNAPSHOT",
-      "cma_work": "Reuse Git-aware upstream snapshot launcher and report provenance",
-      "disposition": "CANDIDATE"
+      "work_id": "CMA-QUAL-001"
     },
     {
       "family": "AO-ROOT",
-      "cma_work": "Coordinate K22 and other theorem adapters with formal owner",
-      "disposition": "NOT_RUN"
+      "work_id": "CMA-PROOF"
     },
     {
       "family": "MATH-ISOLATED",
-      "cma_work": "MathBuild clean-checkout build and locked Lake dependency graph",
-      "disposition": "CANDIDATE"
+      "work_id": "CMA-PROOF"
     },
     {
       "family": "CATHEDRAL-GATE",
-      "cma_work": "Candidate bounded integration, maintain existing staging owner",
-      "disposition": "NOT_RUN"
+      "work_id": "VGI-M1"
     }
   ]
 }

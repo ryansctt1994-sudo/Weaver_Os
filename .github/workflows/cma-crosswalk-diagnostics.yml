@@ -1,0 +1,56 @@
+name: CMA crosswalk diagnostics (non-authoritative)
+on:
+  pull_request:
+    paths:
+      - "governance/consolidation-v0.1/cma-crosswalk.json"
+      - "governance/consolidation-v0.1/catalog.json"
+      - "governance/consolidation-v0.1/CMA_CROSSWALK.md"
+      - "PORTFOLIO_STATUS.md"
+      - "research/cma_crosswalk/**"
+      - ".github/workflows/cma-crosswalk-diagnostics.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mapping-diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Negative and benign controls
+        run: python3 -B research/cma_crosswalk/test_validate.py -v
+      - name: Resolve catalog coverage from committed objects
+        run: python3 -I -B research/cma_crosswalk/validate.py
+  ledger-noninterference-sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Compare existing ledger diagnostics before and after deletion and corruption
+        shell: bash
+        run: |
+          set -euo pipefail
+          dir=governance/consolidation-v0.1
+          sample() {
+            python3 -I -B "$dir/ledger.py" --self-test
+            python3 -I -B "$dir/ledger.py"
+            python3 -I -B "$dir/ledger_v02.py" --self-test
+            python3 -I -B "$dir/ledger_v02.py"
+          }
+          sample > "$RUNNER_TEMP/baseline.txt"
+          rm "$dir/cma-crosswalk.json"
+          rm -r research/cma_crosswalk
+          sample > "$RUNNER_TEMP/deleted.txt"
+          cmp "$RUNNER_TEMP/baseline.txt" "$RUNNER_TEMP/deleted.txt"
+          printf '%s\n' '{"authority":"GRANTED","coverage":{"total":0}}' > "$dir/cma-crosswalk.json"
+          mkdir research/cma_crosswalk
+          printf '%s\n' 'raise RuntimeError("poisoned diagnostic")' > research/cma_crosswalk/validate.py
+          sample > "$RUNNER_TEMP/corrupted.txt"
+          cmp "$RUNNER_TEMP/baseline.txt" "$RUNNER_TEMP/corrupted.txt"
+          git diff --exit-code HEAD -- "$dir/catalog.json" "$dir/events.jsonl" \
+            "$dir/events-v02.jsonl" "$dir/defect-events-v02.jsonl" PORTFOLIO_STATUS.md
