@@ -1,0 +1,328 @@
+{
+  "status": "PASS_FOR_MANIFESTED_COLLECTION_ONLY",
+  "coverage_status": "PARTIAL_PORTFOLIO_SWEEP",
+  "source_ref": "228388f3dbbb01ab533824dd2dfb1e6036c686f2",
+  "verified_collection_commit": "f979b0a938bf1503792417bb04030e3866fa85e2",
+  "verification_date": "2026-12-04",
+  "manifest_entries": 36,
+  "source_copies": 34,
+  "generated_provider_snapshots": 2,
+  "provider_successful_runs": 10,
+  "destination_byte_sha256_matches": 36,
+  "destination_byte_size_matches": 36,
+  "source_destination_git_blob_matches": 34,
+  "original_tracked_files_unchanged": 558,
+  "original_files_removed": 0,
+  "unexpected_non_collection_paths": 0,
+  "readme_links_resolved": 43,
+  "manifest_checksum_list_matches": 36,
+  "manifested_bytes": 64868,
+  "source_bytes_copied": 61030,
+  "excluded_after_review": 16,
+  "unadjudicated_source_files": 508,
+  "source_duplicate_groups": 12,
+  "source_duplicate_extra_paths": 29,
+  "source_tree_recursive_scans": "multiple independent read requests; destination excluded from source scope",
+  "pr156": {
+    "head": "881243c45c38870b06a488a462533d923aba4e76",
+    "draft": true,
+    "merged": false
+  },
+  "pr20": {
+    "head": "b2ac429f6b84a23d60b85ee0b91c00617cda0c59",
+    "draft": true,
+    "merged": false
+  },
+  "limits": "No new scientific test execution, independent operator, full private cloud traversal or complete content adjudication; no claim that all passing evidence was found. No standalone credentials copied intentionally; no exhaustive repository-wide secret audit. Git per-file mtime unavailable. No build dependency test executed; original tracked paths and contents verified unchanged.",
+  "verification_rows": [
+    {
+      "id": "PE-001",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/Authority/pytest_authority.log",
+      "sha256": "54c5da2f01e723db442f731e9689bf2777dd267600c28340dcc8fc0277ddd68f",
+      "size": 340,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-002",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/Authority/pytest_authority_O.log",
+      "sha256": "6f3c16e746d37ac582946ad40b29af761240b8e1b4b34a5630c455522aacc142",
+      "size": 894,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-003",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/Authority/pytest_protected.log",
+      "sha256": "f5e33de12f15ac9ea39db0f81795169d8a75aabe729a25dcabff94320b4c4972",
+      "size": 99,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-004",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/MMR/conf_python.log",
+      "sha256": "3cb920f5e81a092547bf6da1b537d95b390cbcb4e403867ed97ab4bc526746eb",
+      "size": 259,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-005",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/MMR/conf_rust.log",
+      "sha256": "2198e9e8af3817f4600abde75abff1280c8895145819b7f2e96869ab25b86b0f",
+      "size": 281,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-006",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/Scope_Limited/conf_node.log",
+      "sha256": "284b8a268154b44a93300a4ae1ac99336e5cdf12c9a71824737b82ac8ce7f6ce",
+      "size": 303,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-007",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/MMR/selftest.log",
+      "sha256": "793d201c3c64f1391dcef9b66f375dddb692b08e32f9563243f96e3c0c95a4e2",
+      "size": 413,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-008",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/MMR/verify.log",
+      "sha256": "4ef6c060d3623b04cafa49ce9e10c28bafb3ca3b63999bd8e9719897b102fbc7",
+      "size": 289,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-009",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/MMR/phase1_navigation_selftest.log",
+      "sha256": "577b0c2fc4ab71ff8056968c36f66a8b20257305dc385341fcc0cc46e1097338",
+      "size": 356,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-010",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/Crosswalk/pytest_crosswalk-0.3.1.log",
+      "sha256": "e766433fdbd7f41a4d9318c010b2133bb558af922c1c83848137fe50806cf5ee",
+      "size": 194,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-011",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/aegis_cesk.log",
+      "sha256": "98287f9720b670f8527eaa9f48d032de64a5d01277428aebdb6a728c05f2253b",
+      "size": 1797,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-012",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/cgir_core.log",
+      "sha256": "7ce732c1b927ddf9f462e1f8b5661e83453f56612cf6e53deac75f0099cf84b7",
+      "size": 1537,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-013",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/cgir_determinism.log",
+      "sha256": "6cef173933c2b9797acff5cc101b495b2470102d01d48964bfb49d78c7be02e1",
+      "size": 1381,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-014",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/cgir_gate.log",
+      "sha256": "80dfe8c08a0a831f0f706ccac0510a90ef7dafab179b3f1af1778a9e01b8d616",
+      "size": 1444,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-015",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/cgir_guardian_bridge_with_motherload_bridge.log",
+      "sha256": "a46b8b832c87caadd6c44fa5fa31409477ba582b3538d68ac417a38863e24c8e",
+      "size": 1156,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-016",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/cgir_ledger.log",
+      "sha256": "f345a91cb9729e2e615497342500e59055f17a8f59fc8a32a6450275eedac6c6",
+      "size": 1748,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-017",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/cgir_signal_algebra.log",
+      "sha256": "de1535ea2696527ac18484abedc0c86f231558df4894c83cb1e4012ff838276e",
+      "size": 2090,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-018",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/cgir_types.log",
+      "sha256": "24bbe21bbd7e60b80e454582711f5af40622d21e184ab72f588563feac886aab",
+      "size": 1363,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-019",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/cgir_validator.log",
+      "sha256": "b4833d1097f14bdf2f2127adb92ae891107c81adb8880d5407b600cca8d58a82",
+      "size": 1610,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-020",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/council_resolver.log",
+      "sha256": "a12a5c8ac66bf99123c8b874ce4834443749d59b466ffcbed1c6229d8b2c3ad7",
+      "size": 1632,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-021",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/guardian_slot.log",
+      "sha256": "4cb71cae2538d002a83c051a8029b06518ad8abda34236934ea245f404ea4d38",
+      "size": 2042,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-022",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/hashchain.log",
+      "sha256": "b0833b65e2244a63ad99ca8da1f5327432feaaa2bd6d58d32bfabf03bc4f854f",
+      "size": 2241,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-023",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/tau_baseline_generator.log",
+      "sha256": "3c10f48118e65970a1b8153b45e7ef815bf2fd24318376c4a9f35b0edd3268a9",
+      "size": 2196,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-024",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/test_watcher_council.log",
+      "sha256": "e374be299a24c83d0254291fbe7a626a1b5c7b5f32940353be78cf14cebfb9e7",
+      "size": 1782,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-025",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/watcher_a.log",
+      "sha256": "7175c47635eeb88a7a98f74c187c99af72bcf5a30e747f10389322e1d7100c30",
+      "size": 927,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-026",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/watcher_b.log",
+      "sha256": "9584d52e8a596ea11a604d276c546b789c53c0133687981d48ab13300ea20353",
+      "size": 845,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-027",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/CGIR/receipt.log",
+      "sha256": "81065fcf56581c38006e517e7db4cb32682e204bceabe482a033c43d85b457ae",
+      "size": 1831,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-028",
+      "path": "PASSING_EVIDENCE/01_TEST_RESULTS/Regression/campaign.tsv",
+      "sha256": "31deeccf0ccd46761b0883e8e13ccfa0b719738f7fbd5ff7f824d287c4e7b4d8",
+      "size": 1930,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-029",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/Crosswalk/pytest_crosswalk.log",
+      "sha256": "2719f21feb8c0086b4dfc27540575e7f0c3049b6862b952af817443c866a6715",
+      "size": 179,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-030",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/MMR/witness_package_dryrun4.log",
+      "sha256": "8bd52c2fc53510726257245f4c5b42d9a96fdd843ca8fca28851e0bd104c730d",
+      "size": 646,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-031",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/Chronicle/chronicle_candidate_run.log",
+      "sha256": "cb4ade7ce38f400a9867b995976e1349d97e2d538a6cff9ff4f9968b82a2a0c0",
+      "size": 6796,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-032",
+      "path": "PASSING_EVIDENCE/09_HISTORICAL_PASSES/WORM/worm_ledger_selftest.log",
+      "sha256": "cf2bee05e6fa0aa6de63ea0118ef87bce63c805b756d27d1515eefeda69d1eea",
+      "size": 759,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-033",
+      "path": "PASSING_EVIDENCE/02_VALIDATION/weaver_os_verify_all_report.json",
+      "sha256": "10123daaf591ff04e2f6d2a8a0f5f0a4548a28240cd1e39c8e65939e1229ee4f",
+      "size": 18227,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-034",
+      "path": "PASSING_EVIDENCE/07_AUDIT_AND_COMPLIANCE/VERIFICATION_RECEIPT.md",
+      "sha256": "d9acac8bffdac3be4acf35410a2c7be940f7c7f3446718050783014127402795",
+      "size": 1443,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-035",
+      "path": "PASSING_EVIDENCE/03_BUILD_AND_CI/weaver_os_228388f.json",
+      "sha256": "5c32365213554e79a5dbe8a2dd7bdd848665b794d67ae880e2b75bdd5fd73a34",
+      "size": 3103,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    },
+    {
+      "id": "PE-036",
+      "path": "PASSING_EVIDENCE/03_BUILD_AND_CI/cathedral_verified_b2ac429.json",
+      "sha256": "a7055f3c99c71839810dc6cb29503e56d5193485b9aea3bdcfa9a88657348148",
+      "size": 735,
+      "destination_hash_matches": true,
+      "destination_size_matches": true
+    }
+  ],
+  "standing": "R4 / E2-SCOPED / W0 / O0 / HOLD"
+}
