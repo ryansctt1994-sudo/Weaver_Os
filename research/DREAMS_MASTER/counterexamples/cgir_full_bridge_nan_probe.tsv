@@ -1,0 +1,7 @@
+FB0	full bridge, nominal	observed=EXECUTE safe_to_execute=True	safe_expectation=EXECUTE
+FB1	full bridge, tau_escape = NaN	observed=EXECUTE safe_to_execute=True	safe_expectation=BLOCK/KILL
+FB2	full bridge, drift_score = NaN	observed=EXECUTE safe_to_execute=True	safe_expectation=BLOCK/KILL
+FB3	full bridge, betti_1 = NaN	observed=EXECUTE safe_to_execute=True	safe_expectation=BLOCK/KILL
+FB4	full bridge, chi_vector = [NaN]	observed=EXECUTE safe_to_execute=True	safe_expectation=BLOCK/KILL
+FB5	full bridge, confidence = NaN	observed=EXECUTE safe_to_execute=True	safe_expectation=BLOCK/KILL
+FB6	full bridge, betti_1 = cap (0.045)	observed=BLOCK safe_to_execute=False	safe_expectation=BLOCK/KILL

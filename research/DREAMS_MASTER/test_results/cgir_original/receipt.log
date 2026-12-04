@@ -1,0 +1,49 @@
+======================================================================
+RECEIPT — Cathedral-OS Δ717 v6.0
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_basic_creation
+  ✓ _test_cannot_delete_fields
+  ✓ _test_chain_linking
+  ✓ _test_default_prev_hash
+  ✓ _test_empty_payload
+  ✓ _test_equality_by_hash
+  ✓ _test_evaluation_factory
+  ✓ _test_from_dict_detects_tamper
+  ✓ _test_genesis_factory
+  ✓ _test_hash_changes_with_content
+  ✓ _test_hash_deterministic
+  ✓ _test_hash_is_64_hex
+  ✓ _test_hashable
+  ✓ _test_immutable_after_creation
+  ✓ _test_inequality
+  ✓ _test_large_payload
+  ✓ _test_nested_payload
+  ✓ _test_payload_deep_copy
+  ✓ _test_payload_getter_returns_copy
+  ✓ _test_prev_hash_included_in_hash
+  ✓ _test_repr
+  ✓ _test_to_dict_roundtrip
+  ✓ _test_to_json_roundtrip
+  ✓ _test_verification_factory
+  ✓ _test_verify_passes_on_valid
+
+  Results: 25 passed, 0 failed, 25 total
+
+── DEMO ──
+
+  Genesis: Receipt(id='cathedral:genesis', module='cathedral', action='GENESIS', verdict='NOMINAL', hash=4863f4117a33c343...)
+  Eval:    Receipt(id='guardian_slot:eval:1', module='guardian_slot', action='EVALUATE', verdict='EXECUTE', hash=5885acc5a8acd32d...)
+  Verify:  Receipt(id='tau_baseline:verify:1', module='tau_baseline', action='VERIFY', verdict='PASS', hash=def4356e191ed5ca...)
+  Chain:   genesis → eval → verify
+           4863f4117a33c343... → 5885acc5a8acd32d... → def4356e191ed5ca...
+
+── RECEIPT ──
+  SHA-256: 0cb3731fffd2f5e9d165a8791a6044ccff7ba6a49d8476d9d50fef17e2f3e9ad
+  Tests:   25/25
+
+======================================================================
+  Section C gap: ledger/receipt.py — CLOSED
+======================================================================

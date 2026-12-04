@@ -87,3 +87,18 @@ output in `.tsv`). This is the same class as Chronicle C1, in a separate lineage
 pattern rather than a one-off. Every hash chain here needs an external head/count witness to
 meet DREAMS PO-07. Severity: **high** for its stated use (post-incident audit), since the most
 recent decisions are exactly the ones that can be removed.
+
+## 9. Original CGIR package (Drive): fail-open on NaN, boundary disagreement, vacuous INT tests
+
+Probe output: `counterexamples/cgir_original_probe.tsv`. Context: TEST_LEDGER §J.
+
+| ID | Finding | Severity |
+|---|---|---|
+| N1–N4 | `cgir_signal_algebra.evaluate` rates a reading with **NaN** τ, drift, β₁ or confidence as **INFO**. Every threshold check is a `<`/`>=` comparison, and every comparison with NaN is false. | **Critical** for a safety gate: a failed sensor produces the "all clear" signal |
+| N5–N7 | `guardian_slot` returns **EXECUTE** for NaN τ, β₁ or CBF margin. Its hard KILL checks have the same comparison pattern. | **Critical** (same cause) |
+| **FB1–FB5** | **End to end.** Through the full original pipeline (signal algebra → watchers → council → AEGIS → CGIR gate → guardian slot, via the full `cgir_guardian_bridge`), a NaN in τ, drift, β₁, χ or confidence returns **EXECUTE with `is_safe_to_execute=True`**. A boundary β₁ = cap correctly returns BLOCK (FB6). Probe: `cgir_full_bridge_nan_probe.py` → `.tsv`. | **Critical**: no layer of the stack validates its numeric inputs, so one failed sensor produces authorized execution |
+| B1/B2 | At exactly β₁ = 0.045 the signal algebra says **ERROR** (`>=`) but `guardian_slot` says **EXECUTE** (`>`). The two layers disagree on the boundary. | Medium |
+| I16/I17 | INT-16 and INT-17 assert only that *some* `SlotDecision` is returned ("Either outcome is valid"). They would pass if a drift or β₁ breach produced EXECUTE. INT-16's docstring ("passes if ERROR") also contradicts the gate, which blocks ERROR. | Medium (vacuous tests) |
+| H1 | `hashchain.HashChain.verify()` accepts a chain truncated 10→6. This is the third lineage with this defect (Chronicle C1, worm_ledger §8). | High for audit use |
+| S1/S2 | The Dropbox `cgir_guardian_bridge.py` **stub** returns EXECUTE when `confidence` is missing (defaults to 1.0) or NaN, with the reason text "No CRITICAL or ERROR signals" although it inspects no signals. | High if the stub is ever wired in |
+| G1 (update) | The BLOCK-path `AttributeError` of §5 is **specific to the salvage reconstruction**. The original gate blocks ERROR and CRITICAL correctly on the original types (21/21). | Resolved as provenance |

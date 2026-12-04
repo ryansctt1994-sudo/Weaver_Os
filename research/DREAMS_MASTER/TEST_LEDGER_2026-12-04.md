@@ -193,3 +193,44 @@ not from mypy, and my local check ran the CI mypy target list rather than `make 
 Fix: a `[[tool.mypy.overrides]]` `ignore_errors` entry for the three recovered module names, with
 no byte change to the originals. Local `make verify` on the clean committed tree: **exit 0, 7/7 PASS, dirty=false**.
 Lesson recorded: run `make verify` (the full gate), not a subset, before pushing.
+
+## J. Original CGIR package recovered from Drive (Section 2), run module by module
+
+Source: Google Drive folder `1r0yQrIHmVouDASWE-dV9cJ8PxuZVmQpT`, unsuffixed copies. Each file's
+size equals its Drive `fileSize`. IDs and SHA-256: `hashes/drive_cgir_originals.sha256.tsv`.
+The Drive `cgir_gate.py` is **byte-identical** to the Dropbox copy (`7f88abeb…`) that failed in §D.
+Each module ran in its own fresh copy of the folder, using the owner's 2026-12-04 permission to
+execute recovered code. Logs: `test_results/cgir_original/`.
+
+| Module | Self-test |
+|---|---|
+| cgir_types | 21/21 |
+| cgir_core | 24/24 |
+| cgir_validator | 25/25 |
+| cgir_determinism | 18/18 |
+| cgir_ledger | 24/24 |
+| **cgir_gate** | **21/21** (was 1/21 on the salvage reconstruction, §D) |
+| cgir_signal_algebra | 29/29 |
+| guardian_slot | 28/28 |
+| hashchain | 29/29 |
+| receipt | 25/25 |
+| watcher_a / watcher_b | 12/12, 9/9 |
+| council_resolver | 21/21 |
+| aegis_cesk | 20/20 |
+| tau_baseline_generator | 26/26 |
+| test_watcher_council | 30/30 |
+| **test_full_pipeline** (INT-01…22) | as found: **cannot run** (needs the full `cgir_guardian_bridge`, not in the Drive folder). With the full bridge from Dropbox `/motherload/03_GOVERNANCE_KERNEL/cgir_guardian_bridge.py` (22,494 B, content_hash `5b3cb066…`, SOTERION header): **21/22**. INT-20 fails: `No module named 'acbf_vm'` (not located; custody gap, not a code defect) |
+| cgir_guardian_bridge (full, motherload) | 12/12 |
+
+Total without the pipeline: 375 checks, 0 failures, in 17 modules; plus bridge 12/12 and pipeline 21/22. Each module was run separately; none ran with another's state.
+
+**Located:** INT-16 and INT-17 are in `test_full_pipeline.py`. The β₁ cap is `BETA_1_CAP = 0.045`
+in `cgir_signal_algebra.py` and `BETTI_1_CAP = 0.045` in `guardian_slot.py`. The drift detector:
+`drift_detector.py` has 4 identical 5,840 B copies (Dropbox content_hash `59eae779…`) plus a
+SOTERION-header variant (`/motherload/04_SAFETY_DETECTORS_EVALS`, 8,842 B). Neither contains a
+β₁ cap; drift thresholds live in the signal algebra (`DRIFT_TH = 0.12`).
+`SALVAGE_RECEIPT.md` (`/Cathedral/from_cathedral_2`, 6,486 B) describes `cathedral-dual-2`. It
+explicitly withholds "automatic injection or drift detection" and does not mention INT-16/17.
+
+Adversarial probe on the originals: `counterexamples/cgir_original_probe.py` → `.tsv`. See
+COUNTEREXAMPLES §9.
