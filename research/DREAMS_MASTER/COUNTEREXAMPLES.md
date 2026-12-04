@@ -134,3 +134,22 @@ Source: `cathedral-verified/chronicle_candidate/probe_before_after.tsv` (copy in
 | **C7 (new)** | `chronicle/test_chronicle.py` prints `FAILED: 2` and **exits 0** for a mutant with the hash check disabled, also under `-O` | the candidate suite exits 1 | CI `verify` in cathedral-verified **cannot go red**. Same class as §6/§7. Severity **medium-high** for assurance use. Recorded, **not fixed** in the canonical file |
 
 The candidate remains E2-scoped, AI-authored and unreviewed. Nothing is promoted.
+
+## 12. C7 remediation prepared; C8 coverage gap
+
+See `remediation/c7_chronicle_exit/README.md`. A two-line patch makes the canonical Chronicle
+suite exit 1 on any failure, or when no check ran. Results with the patch:
+- The unmodified implementation still exits 0.
+- The M1, M2 and M4 mutants now exit 1, also under `-O`.
+
+The patch is **not applied** to cathedral-verified.
+
+**C8 (new):** the index-check mutant M3 survives the suite, and it is not equivalent. A
+tampered last-entry index with its hash recomputed is rejected by the canonical code and
+accepted by the mutant. Severity: low. The gap is in coverage; the check itself works.
+Recorded, not fixed.
+
+The forwarded Pass 6 assessment also mentions folders `dreams-p6-engineering_2026-12-04/` and
+`dreams-p6-recovery_2026-12-04/`. Neither is present in this session's environment, so their
+contents are **unverified here**. Weaver--Cathedral- PR #21 @ `a8b1b1b3` ("TX-AUTH-001 live
+authority revocation race") does exist.

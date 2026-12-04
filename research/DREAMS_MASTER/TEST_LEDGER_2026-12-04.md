@@ -276,3 +276,11 @@ Must-fail controls:
 
 Before/after table: `test_results/chronicle_candidate_before_after.tsv`. Log:
 `test_results/chronicle_candidate_run.log`. Interpretation: COUNTEREXAMPLES §11.
+
+## M. C7 remediation evidence (sandbox; canonical not modified)
+
+Command: `python3 -I remediation/c7_chronicle_exit/c7_evidence.py /home/user/cathedral-verified/chronicle remediation/c7_chronicle_exit`
+Environment: Python 3.13.18.
+- The original and patched harnesses were each run on 6 mutants, with and without `-O`. Output: `c7_evidence.tsv`.
+- `git apply --check` on cathedral-verified @ `483cc6a`: clean. Not applied.
+- The M3 non-equivalence probe is in `m3_nonequivalence.tsv`.
