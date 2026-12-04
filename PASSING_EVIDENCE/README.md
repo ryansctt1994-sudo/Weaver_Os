@@ -50,3 +50,7 @@ From this directory run `sha256sum -c 10_MANIFESTS_AND_SUMMARIES/SHA256SUMS`. Co
 - [PE-034 — VERIFICATION_RECEIPT.md](07_AUDIT_AND_COMPLIANCE/VERIFICATION_RECEIPT.md) — Reported successful integrity checks only; no recovered code executed
 - [PE-035 — weaver_os_228388f.json](03_BUILD_AND_CI/weaver_os_228388f.json) — 9 provider run records explicitly completed with success; no job-level verification
 - [PE-036 — cathedral_verified_b2ac429.json](03_BUILD_AND_CI/cathedral_verified_b2ac429.json) — 1 provider run records explicitly completed with success; no job-level verification
+
+## Reconciliation result
+
+[Final reconciliation receipt](10_MANIFESTS_AND_SUMMARIES/RECONCILIATION.json): 36/36 destination SHA-256 and size checks matched, 34/34 original/destination blob identities matched, and all 558 tracked original files were unchanged. This is an integrity pass for the manifested collection only. PR #156 was observed at a newer head `881243c45c38870b06a488a462533d923aba4e76` during reconciliation; it was not incorporated in this pinned-source sweep. Both PR #156 and PR #20 were still draft and unmerged at observation. No independent assurance promotion.
