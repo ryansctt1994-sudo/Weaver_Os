@@ -1,0 +1,58 @@
+{
+  "schema": "weaver-cma-crosswalk/0.2",
+  "role": "NON_AUTHORITATIVE_MAPPING",
+  "canonical_source": {
+    "repository": "ryansctt1994-sudo/Weaver_Os",
+    "commit": "08161b29285a2731558ac146a7ce99a200401ff4",
+    "catalog": "governance/consolidation-v0.1/catalog.json",
+    "standing": "PORTFOLIO_STATUS.md"
+  },
+  "cma_source": {
+    "repository": "ryansctt1994-sudo/Math_Build1994",
+    "commit": "766e8b3690b9a5f83313e9b9f8a302d3941fabda",
+    "path": "CMA",
+    "pull_request": 10
+  },
+  "mappings": [
+    {
+      "family": "WX-CJSON-STRICT",
+      "work_id": "CMA-CANON-001"
+    },
+    {
+      "family": "AUTH-REPLAY",
+      "work_id": "CMA-ADV-001"
+    },
+    {
+      "family": "RECEIPT-LEDGER",
+      "work_id": "CMA-ANCHOR-001"
+    },
+    {
+      "family": "PG001R-CONFORMANCE",
+      "work_id": "CMA-QUAL-001"
+    },
+    {
+      "family": "AL-MODEL",
+      "work_id": "CMA-QUAL-001"
+    },
+    {
+      "family": "AL-MUTANTS",
+      "work_id": "CMA-ADV-001"
+    },
+    {
+      "family": "AL-SNAPSHOT",
+      "work_id": "CMA-QUAL-001"
+    },
+    {
+      "family": "AO-ROOT",
+      "work_id": "CMA-PROOF"
+    },
+    {
+      "family": "MATH-ISOLATED",
+      "work_id": "CMA-PROOF"
+    },
+    {
+      "family": "CATHEDRAL-GATE",
+      "work_id": "VGI-M1"
+    }
+  ]
+}
