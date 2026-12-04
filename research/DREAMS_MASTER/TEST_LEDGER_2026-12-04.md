@@ -49,7 +49,8 @@ target); not applied, so the original remains as found.
 | `chronicle_mmr_reference.py selftest` | **9/9 PASS** (BLAKE3) |
 | `chronicle_mmr_reference.py verify` | **PASS**: 8,197 golden roots + peak positions; 16 inclusion proofs; tamper case rejected |
 | Mutation: one hex digit of the root at CSV row 5000 changed | verify exits **1** (rejected) ✔ |
-| Mutation: fixture sibling / sibling direction / other peak / payload / claimed root (5 separate runs) | each exits **1** ✔ |
+| Mutation: fixture sibling / sibling direction / other peak / payload / claimed root (5 separate runs, `mutation_fixture_*.log`) | each exits **1** ✔ |
+| *Void run, kept for the record:* `mutation_sibling.log` | My first mutation script failed to find the field (it guessed the JSON shape), so verify ran on the **unmodified** fixture and passed. It is **not** a result; the 5 runs above replace it. |
 | Conformance harness, Python adapter, full corpus | **PASS**, 8,197/8,197 |
 | Conformance harness, Node impl (`impl_chronicle_mmr.cjs` + `@noble/hashes`), ≤2¹⁷ | **PASS**, 8,193/8,193 |
 | **New:** Rust impl written here from `CONFORMANCE_SPEC.md` only | **PASS**, 8,197/8,197 incl. checkpoints to 2²⁰ |
