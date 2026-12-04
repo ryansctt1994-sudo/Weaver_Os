@@ -15,7 +15,7 @@ Received 2026-12-04, ordered easiest → most technically demanding. Status key:
 - ⬜ Create a master research index (SOURCE_INVENTORY.md is the seed)
 
 ## 2. Inspect existing research
-- ⬜ Examine the 91 loose Dropbox root files (listed; not yet opened)
+- 🟡 Examine the 91 loose Dropbox root files: all 91 classified by name (`DROPBOX_ROOT_CLASSIFICATION.md`); 7 high-priority opened and run
 - ⬜ Extract the October Weaver Nexus archives
 - ⬜ Recover Omega Provenance Phase 5
 - ⬜ Inspect A717 Verification and disk-replay research (Drive zip located)
@@ -27,7 +27,7 @@ Received 2026-12-04, ordered easiest → most technically demanding. Status key:
 ## 3. Run existing tests
 - ✅ Reproduce Chronicle tests: 5 implementations × 2 test files + rollback probe
 - ✅ Reproduce MMR golden vectors and inclusion proofs: all pass; 6/6 corruptions rejected; 3 implementations conform
-- ⬜ Test Axis Guard
+- ⛔ Test Axis Guard: source found and digest-matched; `registry-6.json` missing (B8)
 - 🟡 Test CGIR implementations: both gate variants run separately (fail as found; 1/21 on reconstruction; BLOCK path raises). Originals' types still missing: B6
 - 🟡 Run available Rust test suites: new Rust MMR impl passes; Sentinel-Substrate ⛔ B5
 - ⬜ Reproduce historical cognitive experiments

@@ -1,0 +1,2 @@
+W0	intact 10-entry chain verify()	observed=True	safe_expectation=True
+W1	chain truncated 10->6, verify()	observed=True	safe_expectation=False

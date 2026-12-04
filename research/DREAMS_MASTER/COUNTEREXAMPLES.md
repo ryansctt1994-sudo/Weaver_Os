@@ -77,3 +77,13 @@ Chronicle-hardening item "false-green test exit codes". Fix (not applied): expli
 `if not cond: fail(...)` checks with a non-zero exit, plus a must-fail control run under
 `-O`. The only `assert` in a Weaver_Os verifier path (`weaver_verifier/state.py:189`) follows
 an explicit `if not verdict.ok: return _refused(...)`, so it only narrows types and is not affected.
+
+## 8. `worm_ledger.py` (Dropbox root): tail truncation passes `verify()`
+
+The docstring says "Nothing can be unlogged" and "Modifying any entry breaks all subsequent
+hashes". The second statement holds; the first does not. Dropping the last 4 of 10 entries
+leaves a chain that `HashChain.verify()` accepts (`counterexamples/worm_ledger_truncation_probe.py`,
+output in `.tsv`). This is the same class as Chronicle C1, in a separate lineage, so it is a
+pattern rather than a one-off. Every hash chain here needs an external head/count witness to
+meet DREAMS PO-07. Severity: **high** for its stated use (post-incident audit), since the most
+recent decisions are exactly the ones that can be removed.

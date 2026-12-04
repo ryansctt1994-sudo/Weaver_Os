@@ -18,6 +18,7 @@ any original artifact. Discovery ≠ verification ≠ authorization.
 | `DREAMS_CANONICAL_BASELINE.md` | Owner-supplied portable baseline and PO-01…12, verbatim |
 | `OBLIGATIONS_COMPARISON.md` | DREAMS PO-01…12 vs CCS PO-001…012, compared on meaning |
 | `CLAIM_AUDIT_BASELINE_main.md` | 32 claim-audit errors already present on `main` (not from this folder) |
+| `DROPBOX_ROOT_CLASSIFICATION.md` / `.tsv` | The 91 loose Dropbox root files, classified; 7 opened |
 | `PLANS_AWAITING_APPROVAL.md` | Sandbox and change plans that need owner approval before any execution |
 | `witness_packages/chronicle_mmr_w1/` | Self-contained MMR package for an **outside** party to run (route to scoped W1) |
 | `harness/` | Derived CGIR shims and probe (labelled; not originals) |

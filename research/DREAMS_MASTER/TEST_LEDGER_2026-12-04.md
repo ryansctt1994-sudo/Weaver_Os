@@ -166,3 +166,19 @@ protected-state effects with authorization consumption). Its tests include crash
 already-committed `operation_id` returns the stored result **before** grant expiry or
 revocation is re-checked. That is consistent with idempotency (no second effect), but means
 "ALREADY_COMMITTED" can be returned for a grant that is now revoked.
+
+## H. Dropbox root files opened (see DROPBOX_ROOT_CLASSIFICATION.md)
+
+Every file was downloaded, verified against its Dropbox `content_hash`
+(`hashes/dropbox_recovered_files.sha256.tsv`) and extracted into its own scratch directory.
+
+| Check | Result | Log |
+|---|---|---|
+| `conformance-run-1.zip`, crosswalk v0.2.0 `sha256sum -c SHA256SUMS` | OK | `test_results/root_files/cr1_sha256sums.log` |
+| `conformance-run-3.zip`, crosswalk v0.3.1 `sha256sum -c SHA256SUMS` | OK | `cr3_sha256sums.log` |
+| crosswalk v0.2.0 `pytest tests` | **81 passed** | `pytest_crosswalk.log` |
+| crosswalk v0.3.1 `pytest tests` | **107 passed**, 5 subtests | `pytest_crosswalk-0.3.1.log` |
+| conformance harness vs lattice-core v0.3 | **not run**: lattice-core v0.3 not present | — |
+| `worm_ledger.py` self-test (`python3 -I`, from a copy) | **13/13** | `worm_ledger_selftest.log` |
+| `worm_ledger.py` truncation probe | intact chain verifies; **10→6 truncation also verifies** | `counterexamples/worm_ledger_truncation_probe.tsv` |
+| axis_guard v0.1.0 (`/motherload/09_CODE_AND_TESTS/`) | sources match the recorded digests; **not run**: `registry.json` (registry-6) missing (B8) | — |
