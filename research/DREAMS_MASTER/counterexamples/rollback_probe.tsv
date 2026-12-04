@@ -1,0 +1,7 @@
+C1	verify() on chain truncated 10->6	observed=True	safe_expectation=False
+C2	verify_against_anchor after truncation 10->6	observed=False	safe_expectation=False
+C3	rollback to last anchor (entries after anchor silently dropped)	observed=True	safe_expectation=False (needs post-anchor witness)
+C4	honest chain grown 6->10 vs anchor@6 (liveness)	observed=False	safe_expectation=True (prefix-consistent)
+C5	two divergent 5-entry forks both verify() alone	observed=True	safe_expectation=detectable only with witness
+C6	merkle_root ambiguous: 3 entries vs 3+duplicate-last	observed=True	safe_expectation=False
+C6b	...but chain verify() rejects the duplicated chain	observed=False	safe_expectation=False

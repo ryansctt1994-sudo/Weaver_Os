@@ -1,0 +1,538 @@
+{
+  "adversarial_results": [
+    {
+      "case_id": "ADV-001",
+      "case_name": "byte-tamper",
+      "exit_code": 1,
+      "expected_verdict": "REJECT",
+      "failure_code": "event_hash mismatch",
+      "fixture": "tampered.jsonl",
+      "fixture_sha256": "987a96a06d9dd25a09a80804eaae00d4df31e9d59f3dde6419033fe9d30e8ee6",
+      "observed_verdict": "REJECT",
+      "status": "PASS"
+    },
+    {
+      "case_id": "ADV-002",
+      "case_name": "ledger-truncation",
+      "exit_code": 1,
+      "expected_verdict": "REJECT",
+      "failure_code": "head mismatch",
+      "fixture": "truncated.jsonl",
+      "fixture_sha256": "6c64e46784940aff71d8e1b996aa251818e23f9f98c0b11829d90887bb5f19e9",
+      "observed_verdict": "REJECT",
+      "status": "PASS"
+    },
+    {
+      "case_id": "ADV-003",
+      "case_name": "key-substitution",
+      "exit_code": 1,
+      "expected_verdict": "REJECT",
+      "failure_code": "untrusted key",
+      "fixture": "key-substitution.jsonl",
+      "fixture_sha256": "c0b91c6dc071b93b33c89916774b33d55072f24142cc1c47d4fdb8cfcf50c4f2",
+      "observed_verdict": "REJECT",
+      "status": "PASS"
+    },
+    {
+      "case_id": "ADV-004",
+      "case_name": "empty-ledger",
+      "exit_code": 1,
+      "expected_verdict": "REJECT",
+      "failure_code": "ledger is empty",
+      "fixture": "empty.jsonl",
+      "fixture_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observed_verdict": "REJECT",
+      "status": "PASS"
+    },
+    {
+      "case_id": "ADV-005",
+      "case_name": "duplicate-json-key",
+      "exit_code": 1,
+      "expected_verdict": "REJECT",
+      "failure_code": "duplicate JSON key",
+      "fixture": "duplicate-key.jsonl",
+      "fixture_sha256": "13e33d08e930880b116bfd9c26759f17b1032d3a3c73a8992e911cf54a6deb11",
+      "observed_verdict": "REJECT",
+      "status": "PASS"
+    },
+    {
+      "case_id": "ADV-006",
+      "case_name": "malformed-receipt",
+      "exit_code": 1,
+      "expected_verdict": "REJECT",
+      "failure_code": "'receipt_hash' is a required property",
+      "fixture": "malformed-receipt.json",
+      "fixture_sha256": "1e0f62e22ee14d5de1c5e730fb68cb0c530127b27309ca95cff36a704d39fa6a",
+      "observed_verdict": "REJECT",
+      "status": "PASS"
+    }
+  ],
+  "artifact_hashes": {
+    "dist/weaver_os-0.5.0-py3-none-any.whl": "ac74bece05f02abcb4ce8d6c331e43f86068589943cee921c74930b833f02044",
+    "pyproject.toml": "5e0675eea4fbebaeea3da7056718a4cec50c264bcb19ea011d6480e483b98e4a",
+    "releases/weaver-witness-signed-rc1/WEAVER_WITNESS_SIGNED_RC1.zip": "9d77db86e83482ee208c645c7db48ae43daf592f147e28b9d6fc5d3a3237d6f0",
+    "requirements-verification.lock": "7435c9ede1daddd8d2f295043f6a4ece9f45e9bf30bb4cf0ad9ad472c4102591",
+    "schemas/triad_receipt.schema.json": "ffcd44c1561cc245d096add18ffb17944fdcbb8a76ed243b6361e011d8d27883",
+    "schemas/verification_run.schema.json": "e3a2b08991b20b9ddfa233bc769e11592993210c65a3db574077be62f09335d8",
+    "tests/fixtures/verification/README.md": "50a18c92fc36f9903b7c5615a938ec759ef9d379fbba5793cebccdd7af3462b4",
+    "tests/fixtures/verification/duplicate-key.jsonl": "13e33d08e930880b116bfd9c26759f17b1032d3a3c73a8992e911cf54a6deb11",
+    "tests/fixtures/verification/empty.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/fixtures/verification/key-substitution.jsonl": "c0b91c6dc071b93b33c89916774b33d55072f24142cc1c47d4fdb8cfcf50c4f2",
+    "tests/fixtures/verification/malformed-receipt.json": "1e0f62e22ee14d5de1c5e730fb68cb0c530127b27309ca95cff36a704d39fa6a",
+    "tests/fixtures/verification/manifest.json": "a0f118d8961b0892f9c5fb9bff16d924be9a511f1538c3743895775219566274",
+    "tests/fixtures/verification/report-duplicate-check.json": "8320c1f3e77b59e4e5b725f92d7a964dcbc50f92da7a151e6d7af6b9fd28f171",
+    "tests/fixtures/verification/report-failed-check.json": "05d428d475f8546433c0b1a81964281c77069ba5b345f55edea958b4e12ef9b7",
+    "tests/fixtures/verification/report-missing-check.json": "67c91640f1734ee4ff8e83c62342b5b513abffec434b576211925c40b0de289b",
+    "tests/fixtures/verification/report-unknown-field.json": "950a75e8177a23bdd1d1269bf93fc62257a097896e55af75c4451ca066d5ea6a",
+    "tests/fixtures/verification/report-valid.json": "ac4055c2ab4c49a98704878f64b43d55d4e3fb2c73f1b269b55e71c48470c14e",
+    "tests/fixtures/verification/tampered.jsonl": "987a96a06d9dd25a09a80804eaae00d4df31e9d59f3dde6419033fe9d30e8ee6",
+    "tests/fixtures/verification/truncated.jsonl": "6c64e46784940aff71d8e1b996aa251818e23f9f98c0b11829d90887bb5f19e9",
+    "tests/fixtures/verification/valid.jsonl": "93b08500eb2f0e39fc45e056a5973263d518370d88b536bffc879e5776891fb6",
+    "verification-output/adversarial-results.json": "0ce86dabf58041a2af122c7a2320eba022dc1a05826fdb785b85a6612fdb7a16",
+    "verification-output/adversarial_corpus--run.log": "4844eb9b2e83ed8cb90b8d22a83536a5e262afea82037a953fe135c60a9262e7",
+    "verification-output/bound_witness--run.log": "2ae31eb263ad4869e831db75755873b8bf07c5a0804e29c4cc4c48f247a912b3",
+    "verification-output/formal_tlc--acquire-pinned-tlc.log": "421a8f7f46671ae082c46598a057869557ded9a0258d38c8151cc668c2d22213",
+    "verification-output/formal_tlc--bounded-invariants.log": "f1b80d60eb1b15596a8a92b05458c6ed443558aedbcddd605ef15136c17b42d7",
+    "verification-output/installed_wheel--build.log": "eaad266956491bba5a95501d028d7c6656c4c65ac05d3d8210b759019fb129bb",
+    "verification-output/installed_wheel--create-venv.log": "dad4597304c267052af39bd8879082b1d8934dedb53194488bd2725c2ca4e1b9",
+    "verification-output/installed_wheel--install-locked-dependencies.log": "1536713409cca436349dd46783e75fa3e95c51e1526c807bb6fa9e3e0454c7f8",
+    "verification-output/installed_wheel--install-wheel.log": "57bcf6b8cbf558b66a0f454e20f489a0e032c88c8bb507eab8470f0962975109",
+    "verification-output/installed_wheel--smoke.log": "2d123db55bf3db1071f1edf19ef7e00dbc05482cf269ef57ec8b9ad47c542d5e",
+    "verification-output/mutation_suite--run.log": "1a50d5620fae0184b5ebfec12af771b79fa7832e36e71009206e07a627f8b65d",
+    "verification-output/static_analysis_strict--mypy.log": "e70fa2ba22c2eab73651cca6471569ba063c094aa552866f38da798c5904c54e",
+    "verification-output/static_analysis_strict--ruff.log": "0c18f65025d5ab880fc014eebabdfd5d82fc581893e1a21a7ed46e1de22cb354",
+    "verification-output/unit_and_integration--run.log": "92856433b204404702bb4792204fe9e73224231a93d64902b2cb689da958ccf2"
+  },
+  "base_sha": "7c945d1f6df922c7a0b5fd4235d2689b6ea929d8",
+  "commands": [
+    {
+      "command": [
+        "/usr/local/bin/python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "step": "run",
+      "verifier": "unit_and_integration"
+    },
+    {
+      "command": [
+        "/usr/local/bin/python",
+        "-m",
+        "tools.run_verified_witness",
+        "releases/weaver-witness-signed-rc1/WEAVER_WITNESS_SIGNED_RC1.zip",
+        "--expected-key-sha256",
+        "5ac8e9d25de8d37cd9165d4a7458c34634aeded53c1709573ddf4cc122bcefb9"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "step": "run",
+      "verifier": "bound_witness"
+    },
+    {
+      "command": [
+        "/usr/local/bin/python",
+        "-m",
+        "tools.check_verifier_mutations"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "step": "run",
+      "verifier": "mutation_suite"
+    },
+    {
+      "command": [
+        "/usr/local/bin/python",
+        "-m",
+        "tools.run_adversarial_corpus",
+        "--output",
+        "/home/user/Weaver_Os/verification-output/adversarial-results.json"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "step": "run",
+      "verifier": "adversarial_corpus"
+    },
+    {
+      "command": [
+        "/usr/local/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        "."
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "step": "ruff",
+      "verifier": "static_analysis_strict"
+    },
+    {
+      "command": [
+        "/usr/local/bin/python",
+        "-m",
+        "mypy",
+        ".",
+        "--no-incremental",
+        "--cache-dir=/dev/null",
+        "--exclude=^build/"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "step": "mypy",
+      "verifier": "static_analysis_strict"
+    },
+    {
+      "command": [
+        "/usr/local/bin/python",
+        "-m",
+        "build",
+        "--no-isolation",
+        "--wheel"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "step": "build",
+      "verifier": "installed_wheel"
+    },
+    {
+      "command": [
+        "/usr/local/bin/python",
+        "-m",
+        "venv",
+        "/tmp/weaver-wheel-tbtd6d6l/venv"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "step": "create-venv",
+      "verifier": "installed_wheel"
+    },
+    {
+      "command": [
+        "/tmp/weaver-wheel-tbtd6d6l/venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "-r",
+        "/home/user/Weaver_Os/requirements-verification.lock"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "step": "install-locked-dependencies",
+      "verifier": "installed_wheel"
+    },
+    {
+      "command": [
+        "/tmp/weaver-wheel-tbtd6d6l/venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--no-deps",
+        "/home/user/Weaver_Os/dist/weaver_os-0.5.0-py3-none-any.whl"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "step": "install-wheel",
+      "verifier": "installed_wheel"
+    },
+    {
+      "command": [
+        "/tmp/weaver-wheel-tbtd6d6l/venv/bin/python",
+        "-I",
+        "/tmp/weaver-wheel-tbtd6d6l/wheel_smoke.py",
+        "/tmp/weaver-wheel-tbtd6d6l/valid.jsonl"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "step": "smoke",
+      "verifier": "installed_wheel"
+    },
+    {
+      "command": [
+        "/usr/local/bin/python",
+        "-m",
+        "tools.fetch_tlc",
+        "/tmp/weaver-tlc-1bf6dp_q/tla2tools.jar"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "step": "acquire-pinned-tlc",
+      "verifier": "formal_tlc"
+    },
+    {
+      "command": [
+        "java",
+        "-cp",
+        "/tmp/weaver-tlc-1bf6dp_q/tla2tools.jar",
+        "tlc2.TLC",
+        "-deadlock",
+        "-config",
+        "WitnessBoundary.cfg",
+        "WitnessBoundary.tla"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "step": "bounded-invariants",
+      "verifier": "formal_tlc"
+    }
+  ],
+  "created_at": "2026-12-04T21:08:06.620224+00:00",
+  "dirty": false,
+  "environment": {
+    "os": "posix",
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+    "python_version": "3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]",
+    "runner": "local"
+  },
+  "evidence_manifest_sha256": "9c3d7d0c7327426f03e90ae057671c2312f61cdd3eb0ded423ea608b10491629",
+  "github_run_id": "local",
+  "implementation_status": {
+    "chronicle": "DEFERRED_TO_BOUND_WITNESS",
+    "kernel": "DEFERRED_TO_BOUND_WITNESS",
+    "receipt": "DEFERRED_TO_BOUND_WITNESS"
+  },
+  "lockfile_sha256": "7435c9ede1daddd8d2f295043f6a4ece9f45e9bf30bb4cf0ad9ad472c4102591",
+  "overall_verdict": "PASS",
+  "repository": "ryansctt1994-sudo/Weaver_Os",
+  "schema_version": "1.0",
+  "scope": "local-checks-not-independent-reproduction",
+  "source_head_sha": "08161b29285a2731558ac146a7ce99a200401ff4",
+  "verified_commit_sha": "08161b29285a2731558ac146a7ce99a200401ff4",
+  "verifiers": [
+    {
+      "exit_code": 0,
+      "name": "unit_and_integration",
+      "status": "PASS",
+      "steps": [
+        {
+          "command": [
+            "/usr/local/bin/python",
+            "-m",
+            "pytest",
+            "-q"
+          ],
+          "exit_code": 0,
+          "log": "unit_and_integration--run.log",
+          "log_sha256": "92856433b204404702bb4792204fe9e73224231a93d64902b2cb689da958ccf2",
+          "status": "PASS",
+          "step": "run"
+        }
+      ]
+    },
+    {
+      "exit_code": 0,
+      "name": "bound_witness",
+      "status": "PASS",
+      "steps": [
+        {
+          "command": [
+            "/usr/local/bin/python",
+            "-m",
+            "tools.run_verified_witness",
+            "releases/weaver-witness-signed-rc1/WEAVER_WITNESS_SIGNED_RC1.zip",
+            "--expected-key-sha256",
+            "5ac8e9d25de8d37cd9165d4a7458c34634aeded53c1709573ddf4cc122bcefb9"
+          ],
+          "exit_code": 0,
+          "log": "bound_witness--run.log",
+          "log_sha256": "2ae31eb263ad4869e831db75755873b8bf07c5a0804e29c4cc4c48f247a912b3",
+          "status": "PASS",
+          "step": "run"
+        }
+      ]
+    },
+    {
+      "exit_code": 0,
+      "name": "mutation_suite",
+      "status": "PASS",
+      "steps": [
+        {
+          "command": [
+            "/usr/local/bin/python",
+            "-m",
+            "tools.check_verifier_mutations"
+          ],
+          "exit_code": 0,
+          "log": "mutation_suite--run.log",
+          "log_sha256": "1a50d5620fae0184b5ebfec12af771b79fa7832e36e71009206e07a627f8b65d",
+          "status": "PASS",
+          "step": "run"
+        }
+      ]
+    },
+    {
+      "exit_code": 0,
+      "name": "adversarial_corpus",
+      "status": "PASS",
+      "steps": [
+        {
+          "command": [
+            "/usr/local/bin/python",
+            "-m",
+            "tools.run_adversarial_corpus",
+            "--output",
+            "/home/user/Weaver_Os/verification-output/adversarial-results.json"
+          ],
+          "exit_code": 0,
+          "log": "adversarial_corpus--run.log",
+          "log_sha256": "4844eb9b2e83ed8cb90b8d22a83536a5e262afea82037a953fe135c60a9262e7",
+          "status": "PASS",
+          "step": "run"
+        }
+      ]
+    },
+    {
+      "exit_code": 0,
+      "name": "static_analysis_strict",
+      "status": "PASS",
+      "steps": [
+        {
+          "command": [
+            "/usr/local/bin/python",
+            "-m",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "log": "static_analysis_strict--ruff.log",
+          "log_sha256": "0c18f65025d5ab880fc014eebabdfd5d82fc581893e1a21a7ed46e1de22cb354",
+          "status": "PASS",
+          "step": "ruff"
+        },
+        {
+          "command": [
+            "/usr/local/bin/python",
+            "-m",
+            "mypy",
+            ".",
+            "--no-incremental",
+            "--cache-dir=/dev/null",
+            "--exclude=^build/"
+          ],
+          "exit_code": 0,
+          "log": "static_analysis_strict--mypy.log",
+          "log_sha256": "e70fa2ba22c2eab73651cca6471569ba063c094aa552866f38da798c5904c54e",
+          "status": "PASS",
+          "step": "mypy"
+        }
+      ]
+    },
+    {
+      "exit_code": 0,
+      "name": "installed_wheel",
+      "status": "PASS",
+      "steps": [
+        {
+          "command": [
+            "/usr/local/bin/python",
+            "-m",
+            "build",
+            "--no-isolation",
+            "--wheel"
+          ],
+          "exit_code": 0,
+          "log": "installed_wheel--build.log",
+          "log_sha256": "eaad266956491bba5a95501d028d7c6656c4c65ac05d3d8210b759019fb129bb",
+          "status": "PASS",
+          "step": "build"
+        },
+        {
+          "command": [
+            "/usr/local/bin/python",
+            "-m",
+            "venv",
+            "/tmp/weaver-wheel-tbtd6d6l/venv"
+          ],
+          "exit_code": 0,
+          "log": "installed_wheel--create-venv.log",
+          "log_sha256": "dad4597304c267052af39bd8879082b1d8934dedb53194488bd2725c2ca4e1b9",
+          "status": "PASS",
+          "step": "create-venv"
+        },
+        {
+          "command": [
+            "/tmp/weaver-wheel-tbtd6d6l/venv/bin/python",
+            "-m",
+            "pip",
+            "install",
+            "-r",
+            "/home/user/Weaver_Os/requirements-verification.lock"
+          ],
+          "exit_code": 0,
+          "log": "installed_wheel--install-locked-dependencies.log",
+          "log_sha256": "1536713409cca436349dd46783e75fa3e95c51e1526c807bb6fa9e3e0454c7f8",
+          "status": "PASS",
+          "step": "install-locked-dependencies"
+        },
+        {
+          "command": [
+            "/tmp/weaver-wheel-tbtd6d6l/venv/bin/python",
+            "-m",
+            "pip",
+            "install",
+            "--no-deps",
+            "/home/user/Weaver_Os/dist/weaver_os-0.5.0-py3-none-any.whl"
+          ],
+          "exit_code": 0,
+          "log": "installed_wheel--install-wheel.log",
+          "log_sha256": "57bcf6b8cbf558b66a0f454e20f489a0e032c88c8bb507eab8470f0962975109",
+          "status": "PASS",
+          "step": "install-wheel"
+        },
+        {
+          "command": [
+            "/tmp/weaver-wheel-tbtd6d6l/venv/bin/python",
+            "-I",
+            "/tmp/weaver-wheel-tbtd6d6l/wheel_smoke.py",
+            "/tmp/weaver-wheel-tbtd6d6l/valid.jsonl"
+          ],
+          "exit_code": 0,
+          "log": "installed_wheel--smoke.log",
+          "log_sha256": "2d123db55bf3db1071f1edf19ef7e00dbc05482cf269ef57ec8b9ad47c542d5e",
+          "status": "PASS",
+          "step": "smoke"
+        }
+      ]
+    },
+    {
+      "exit_code": 0,
+      "name": "formal_tlc",
+      "status": "PASS",
+      "steps": [
+        {
+          "command": [
+            "/usr/local/bin/python",
+            "-m",
+            "tools.fetch_tlc",
+            "/tmp/weaver-tlc-1bf6dp_q/tla2tools.jar"
+          ],
+          "exit_code": 0,
+          "log": "formal_tlc--acquire-pinned-tlc.log",
+          "log_sha256": "421a8f7f46671ae082c46598a057869557ded9a0258d38c8151cc668c2d22213",
+          "status": "PASS",
+          "step": "acquire-pinned-tlc"
+        },
+        {
+          "command": [
+            "java",
+            "-cp",
+            "/tmp/weaver-tlc-1bf6dp_q/tla2tools.jar",
+            "tlc2.TLC",
+            "-deadlock",
+            "-config",
+            "WitnessBoundary.cfg",
+            "WitnessBoundary.tla"
+          ],
+          "exit_code": 0,
+          "log": "formal_tlc--bounded-invariants.log",
+          "log_sha256": "f1b80d60eb1b15596a8a92b05458c6ed443558aedbcddd605ef15136c17b42d7",
+          "status": "PASS",
+          "step": "bounded-invariants"
+        }
+      ]
+    }
+  ],
+  "wheel_sha256": "ac74bece05f02abcb4ce8d6c331e43f86068589943cee921c74930b833f02044"
+}
