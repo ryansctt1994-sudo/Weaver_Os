@@ -1,0 +1,14 @@
+obligation,name,coverage_in_ccs_comparison,runtime_evidence,integrated_status
+PO-01,Human authorization,PARTIAL,Principal admission absent (C-010/A1),PROPOSED
+PO-02,Authority non-escalation,STRONG-PARTIAL,Caller-controlled epochs (C-010),UNRESOLVED remediation
+PO-03,Epistemic separation,PARTIAL,"Passing CI does not establish correctness (C-002, C-018)",PROPOSED
+PO-04,Independent evidence promotion,WEAK,Independent witnessing outstanding (W0),UNRESOLVED
+PO-05,Canonical encoding,GAP,Three profiles coexist; choice is owner decision,UNRESOLVED
+PO-06,Ledger integrity,STRONG at model level,Runtime tail truncation (C-014),CONTRADICTED at runtime (C-014)
+PO-07,Freshness and rollback resistance,WEAK-PARTIAL,Expired grant accepted (C-010); DB rollback replay (C-011),CONTRADICTED at runtime
+PO-08,Atomic protected-state effects,PARTIAL,Local single-transaction holds (C-012); recovery unresolved,VERIFIED_LOCAL partial
+PO-09,Effect completeness,WEAK,Partial dispatch evidence (E1 holds locally),UNRESOLVED
+PO-10,Protected adaptive memory,PARTIAL,Integrated assurance outstanding,UNRESOLVED
+PO-11,Formal-to-runtime refinement,GAP,"Model and runtime differ (C-014, C-018)",UNRESOLVED
+PO-12,Fail-closed integration,PARTIAL,CGIR fail-open on NaN (C-005),CONTRADICTED at runtime (C-005)
+DCT-001..012,Namespace not located,n/a,n/a,UNRESOLVED: must not be declared equivalent to PO-01..12
