@@ -1,0 +1,5 @@
+case	python_flags	tamper	exit	last_line
+external_effect_001	(none)	result.json remote_apply_count 1->2	1	AssertionError
+external_effect_001	-O	result.json remote_apply_count 1->2	0	external_effect_001 verified
+protected_effect_001	(none)	grant.json +1 byte (digest mismatch)	1	AssertionError
+protected_effect_001	-O	grant.json +1 byte (digest mismatch)	0	protected_effect_001 verified

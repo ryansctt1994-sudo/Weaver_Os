@@ -1,0 +1,25 @@
+
+== 1. integrity of canonical files
+chronicle_golden_vectors.csv: FAILED
+sha256sum: WARNING: 1 computed checksum did NOT match
+BAD  manifest (exit 1, expected 0)
+canonical/chronicle_golden_vectors.csv: FAILED
+sha256sum: WARNING: 1 computed checksum did NOT match
+BAD  package-digests (exit 1, expected 0)
+
+== 2. reference selftest
+OK   selftest (exit 0)
+
+== 3. reference verify (8,197 roots + 16 inclusion proofs + tamper case)
+CHRONICLE-VERIFY: FAIL
+BAD  verify (exit 1, expected 0)
+
+== 4. Rust implementation (written from CONFORMANCE_SPEC.md) through the harness
+CONFORMANCE: FAIL
+BAD  rust-conformance (exit 1, expected 0)
+
+== 5. negative control: Rust impl without the 0x00 leaf domain MUST fail
+CONFORMANCE: FAIL
+OK   negative-control (exit 1)
+
+WITNESS RUN: MISMATCH (see BAD lines)

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/648005374598/scratchpad/work/cgir_asfound_motherload/cgir_gate.py", line 45, in <module>
+    from cgir_types import GateDecision, GateResult, Severity, ValidationResult
+ImportError: cannot import name 'GateDecision' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_asfound_motherload/cgir_types.py)

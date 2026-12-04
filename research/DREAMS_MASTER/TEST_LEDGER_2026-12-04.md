@@ -88,8 +88,81 @@ separate branches. `chronicle_sqlite.py` has no tests of its own; not exercised.
 
 Adversarial probe results: see `COUNTEREXAMPLES.md` §1.
 
-## D. Recovered: CGIR (Dropbox `/PROJECTS/CGIR_RECOVERY/`)
+## D. Recovered: CGIR (second pass)
 
-Not run. `cgir.py` is a self-described *salvage reconstruction* that imports `.canonical`
-(present at Dropbox `/Cathedral/from_cathedral_2/canonical.py`, not yet fetched) and
-supports a `cgir_gate.py` not in the recovery folder. See `BLOCKERS.md`.
+Sources (Dropbox, hashes in `hashes/dropbox_recovered_files.sha256.tsv`):
+
+| File | Size | Dropbox content_hash | Note |
+|---|---|---|---|
+| `/PROJECTS/CGIR_RECOVERY/cgir.py` | — | see hashes | self-described *salvage reconstruction* |
+| `/Cathedral/from_cathedral_2/canonical.py` | 2,879 B | `bde817c3…` | the `.canonical` that `cgir.py` imports (`cathedral-cjson-2`) |
+| `/WEAVER_NEXUS/02_ENGINEERING/Cathedral/cgir_gate.py` | 14,094 B | `c0bff156…` | identical (content_hash) to `cgir_gate (1).py` and `/Labyrinth/from_cathedral_2/cgir_gate.py` |
+| `/motherload/03_GOVERNANCE_KERNEL/cgir_gate.py` | 14,462 B | `1e164ae6…` | same code; differs only in SOTERION header and banner strings |
+
+Each gate variant was run **separately**, as found and then on the reconstruction. Originals
+were not edited; the reconstruction run used a derived harness (`harness/cgir_shims/`, every
+file labelled `DERIVED SHIM`).
+
+| Run | Result | Log |
+|---|---|---|
+| WEAVER_NEXUS gate, as found next to the recovered stub `cgir_types.py` | **ImportError** `GateDecision` (the stub defines only `Severity`, `SignalNode`) | `test_results/cgir/gate_asfound_WEAVER_NEXUS.log` |
+| motherload gate, as found | **ImportError** (same) | `test_results/cgir/gate_asfound_motherload.log` |
+| gate self-tests on `cgir.py` reconstruction + shims | **1 passed, 20 failed** of 21. All 20 failures: `cannot import name 'NodeType'` | `test_results/cgir/gate_on_reconstruction.log` |
+| direct `gate.evaluate()` on reconstruction graphs (`harness/cgir_gate_on_reconstruction_probe.py`) | none/INFO/WARNING → ALLOW; **ERROR/CRITICAL → `AttributeError: 'Signal' object has no attribute 'id'`** | `test_results/cgir/gate_evaluate_probe.tsv` |
+
+Reading: the reconstruction is **not** the API the gate was written against. The gate's tests
+expect `NodeType`, `SignalNode(id, node_type, …)`, `Edge(id, from_id, to_id, event_type)` and
+`add_signal()`; the reconstruction has `raise_signal()`, `Edge(src, dst, relation)` and
+`Signal(signal_id, …)`. The original `cgir_types` / `cgir_core` / `cgir_validator` modules
+remain **unrecovered** (blocker B6 narrowed, not closed). Defects found: COUNTEREXAMPLES §5.
+
+## E. Recovered: loose `chronicle_mmr_reference.py` (Phase 1)
+
+`/PROJECTS/CHRONICLE_MMR_RECOVERY/chronicle_mmr_reference.py` (3,969 B, sha256 `21bb7ce9…`) is a
+**Phase-1 navigation-only module** (no hashing). Its own self-test: `leaf_position` 0
+divergences over 200,000 leaves; the *original spec formula* is wrong on 199,845 / 200,000;
+`height(7) == 2`. **PASS**. Log: `test_results/mmr/phase1_navigation_selftest.log`.
+
+Corrected engine map: Phase-1 navigation (`chronicle_mmr_reference.py`) → Phase-2 v1.0.1 BLAKE3
+engine (`chronicle_mmr_reference-1.py` = zipped reference) → separate lineage: SHA-256 linear
+hash-chain Chronicle (`cathedral-verified/chronicle/chronicle.py`). The MMR and the hash chain
+are different engines; neither replaces the other.
+
+## F. MMR witness package dry runs (`witness_packages/chronicle_mmr_w1/`)
+
+| Run | Result | Log |
+|---|---|---|
+| Dry run 1 | **Void: false green.** My script read `${PIPESTATUS[0]}` after a `( … \| tail -1 )` subshell, so it recorded `tail`'s exit code and the negative control "passed" with 0. Kept as evidence of a harness bug. | `test_results/mmr/witness_package_dryrun1_FALSE_GREEN_harness_bug.log` |
+| Dry run 2 (fixed: `set -u -o pipefail`, `$?` per step), fresh copy | all expected outcomes observed: digests OK, selftest 0, verify 0, Rust conformance 0, negative control **1** | `test_results/mmr/witness_package_dryrun2.log` |
+| Dry run 3, one CSV root corrupted | script exits **1**; BAD at manifest, package digests, verify, Rust conformance | `test_results/mmr/witness_package_corrupted_csv.log` |
+
+| Review found a 2nd hazard: if the negative control fails to **build**, the missing binary also exits 1 and would read as the expected rejection. Added step 5a (control must build) | — | — |
+| Dry run 4, fresh copy, after the 5a guard | all 7 checks as expected; `ALL EXPECTED OUTCOMES OBSERVED`, exit 0 | `test_results/mmr/witness_package_dryrun4.log` |
+| Dry run 5, control patch made uncompilable | `negative-control-build` **BAD** (cargo exit 101); run exits **1**. (`package-digests` also BAD, since the patch changed.) | `test_results/mmr/witness_package_broken_control_build.log` |
+
+All of these are E2-scoped self-runs. The package exists so that an **outside** party can
+run it; until that happens it is W0.
+
+## G. Weaver--Cathedral- protected commit and `external_effect_001` (read-only inspection + existing tests)
+
+Revision: `Weaver--Cathedral-` @ `c78b90b098085b97baeecdb2cf5058b67d5836b5`. Nothing in the
+repo was changed; bundles were written to scratch.
+
+| Check | Result | Log |
+|---|---|---|
+| `pytest core/authority/tests/test_protected_commit.py test_external_effects.py test_protected_schemas.py` | **35 passed** | `test_results/authority/pytest_protected.log` |
+| `forge/demos/external_effect_001/run.py` → `verify.py` | run 0, verify 0 (`external_effect_001 verified`) | `test_results/authority/external_effect_001_*.log` |
+| `forge/demos/protected_effect_001/run.py` → `verify.py` | run 0, verify 0 | `test_results/authority/pe001_verify.log` |
+| Tampered bundles, `python3 verify.py` | both rejected (exit 1, `AssertionError`) ✔ | `ee001_verify_tampered.log`, `pe001_verify_tampered.log` |
+| Tampered bundles, **`python3 -O verify.py`** | both **accepted**: exit 0, "verified" ✘ | `ee001_verify_tampered_O.log`, `pe001_verify_tampered_O.log`, `assert_false_green.tsv` |
+
+Reading of `core/authority/protected_commit.py` (design, not proof): one `BEGIN IMMEDIATE`
+SQLite transaction (`isolation_level=None`) covers protected state, the `grants_consumed`
+insert (primary key on `grant_id`), journal, outbox and the stored idempotent result.
+Grants are Ed25519, issuer-separated, expiring, single-use and bound to the JCS digest of the
+proposal. This is the closest runtime evidence found so far for DREAMS **PO-08** (atomic
+protected-state effects with authorization consumption). Its tests include crash injection
+(`_crash_at`, `process_crash_worker.py`). Observation, not a defect: an exact retry of an
+already-committed `operation_id` returns the stored result **before** grant expiry or
+revocation is re-checked. That is consistent with idempotency (no second effect), but means
+"ALREADY_COMMITTED" can be returned for a grant that is now revoked.

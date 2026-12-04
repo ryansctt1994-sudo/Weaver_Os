@@ -1,0 +1,20 @@
+{
+  "manifest_version": 1,
+  "protocol_version": "chronicle/1.0.1",
+  "hash_alg": "BLAKE3",
+  "artifact_hashes": {
+    "golden_vectors": {
+      "alg": "BLAKE3",
+      "digest": "726c2fb24b32d8579ad9ece7a739fe8ace0138eec64345851881b05d8c33de60"
+    },
+    "inclusion_fixtures": {
+      "alg": "BLAKE3",
+      "digest": "998f6ef705afd80504b98d6f831630cc9fb4dbd17e69f600dc89c04ef0fc7b0b"
+    },
+    "reference_engine": {
+      "alg": "BLAKE3",
+      "digest": "9eeb93e5e030a57545dd73a06717cdccf0b9dd7679ea13ee40ef2eb757f8944b"
+    }
+  },
+  "previous_manifest": null
+}

@@ -1,0 +1,31 @@
+======================================================================
+CGIR GATE — Cathedral-OS Δ717 Phase 1
+======================================================================
+
+── TEST SUITE ──
+
+  ✗ _test_allow_reason_mentions_guardianslot  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_allow_result_has_guardianslot_in_reason  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_block_reason_denies_guardianslot_override  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_block_result_has_reason  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_clean_graph_allows  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_critical_among_many_blocks  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_critical_signal_blocks  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_empty_signals_list_allows  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_error_signal_blocks  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_error_signal_blocks_at_gate  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_evaluate_with_validation_critical_blocks  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✓ _test_evaluate_with_validation_invalid_graph
+  ✗ _test_evaluate_with_validation_valid_graph  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_gate_result_decision_is_enum  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_gate_result_is_gateresult  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_gate_result_serializes  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_info_signal_allows  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_multiple_critical_signals_block_on_first  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_same_input_same_output  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_same_input_same_output_block  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+  ✗ _test_warning_signal_allows  → cannot import name 'NodeType' from 'cgir_types' (/tmp/claude-0/s/648005374598/scratchpad/work/cgir_recon/cgir_types.py)
+
+  Results: 1 passed, 20 failed, 21 total
+
+  ✗ TESTS FAILED

@@ -1,0 +1,5 @@
+no signals	valid=True	ALLOW
+INFO	valid=True	ALLOW
+WARNING	valid=True	ALLOW
+ERROR	valid=True	EXCEPTION AttributeError: 'Signal' object has no attribute 'id'
+CRITICAL	valid=True	EXCEPTION AttributeError: 'Signal' object has no attribute 'id'

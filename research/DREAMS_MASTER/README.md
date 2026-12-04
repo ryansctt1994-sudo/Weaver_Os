@@ -15,6 +15,12 @@ any original artifact. Discovery ≠ verification ≠ authorization.
 | `COUNTEREXAMPLES.md` | Failures and counterexamples found (preserved, not fixed) |
 | `SOURCE_INVENTORY.md` | Where the research lives (Dropbox, Drive, GitHub); duplicates; latest versions |
 | `BLOCKERS.md` | What could not be done and why |
+| `DREAMS_CANONICAL_BASELINE.md` | Owner-supplied portable baseline and PO-01…12, verbatim |
+| `OBLIGATIONS_COMPARISON.md` | DREAMS PO-01…12 vs CCS PO-001…012, compared on meaning |
+| `CLAIM_AUDIT_BASELINE_main.md` | 32 claim-audit errors already present on `main` (not from this folder) |
+| `PLANS_AWAITING_APPROVAL.md` | Sandbox and change plans that need owner approval before any execution |
+| `witness_packages/chronicle_mmr_w1/` | Self-contained MMR package for an **outside** party to run (route to scoped W1) |
+| `harness/` | Derived CGIR shims and probe (labelled; not originals) |
 | `hashes/` | SHA-256 + Dropbox content_hash of every file downloaded this session |
 | `test_results/` | Raw logs and reports |
 | `counterexamples/` | Probe scripts and their outputs |

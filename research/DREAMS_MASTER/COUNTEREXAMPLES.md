@@ -28,7 +28,8 @@ See TEST_LEDGER Note 1. Severity: low (developer ergonomics; CI does not run tha
 
 `/PROJECTS/CHRONICLE_MMR_RECOVERY/chronicle_mmr_reference-1.py` (17,110 B) is **byte-identical
 to the canonical reference inside both zips**. The unsuffixed `chronicle_mmr_reference.py`
-(3,969 B) is a different, smaller file. A reader choosing "the one without `-1`" would pick
+(3,969 B) is a different file: the **Phase-1 navigation module** (no hashing), whose self-test
+passes (TEST_LEDGER §E). A reader choosing "the one without `-1`" as "the engine" would pick
 the wrong one. Recorded, not renamed.
 
 ## 4. Negative results that confirm the verifiers have teeth
@@ -37,3 +38,42 @@ These are kept as evidence that the checks can fail:
 - MMR `verify` rejected all 6 single-point corruptions (1 CSV root, 5 fixture fields).
 - The conformance harness rejected a Rust build with the `0x00` leaf domain removed.
 - Weaver_Os adversarial corpus: all 6 adversarial fixtures rejected with the expected failure code.
+
+## 5. CGIR gate (`cgir_gate.py`, 14,094 B and 14,462 B variants)
+
+Details and logs: TEST_LEDGER §D. Nothing was fixed.
+
+| ID | Finding | Severity |
+|---|---|---|
+| G1 | On the `cgir.py` reconstruction, `evaluate()` **raises `AttributeError`** on every path that should return BLOCK (ERROR and CRITICAL signals). ALLOW paths work. The result is fail-closed **only if** every caller treats an exception as a denial; a caller that catches broadly and defaults to proceed would fail open. Relevant to DREAMS PO-12 (fail-closed integration). | **High** for any integration built on the reconstruction |
+| G2 | The reconstruction claims to supply the gate's types but lacks `Signal.id`, `NodeType`, `add_signal()` and the gate's `Edge` shape. It is a different API, not a recovery of the original. | Provenance |
+| G3 | `_test_warning_signal_allows` is defined twice (lines 159 and 323); the first is shadowed, so 22 tests are written and 21 run. | Low (test hygiene) |
+| G4 | Module docstring says "CRITICAL → BLOCK, otherwise ALLOW"; the code also blocks ERROR. The code is the stricter of the two. | Low (doc defect) |
+| G5 | As found, neither gate variant imports: the recovered stub `cgir_types.py` (680 B) has no `GateDecision`. | Custody: originals unrecovered |
+
+## 6. Witness-package harness: false green (my own bug, kept)
+
+My first `run_witness.sh` reported the negative control as exit 0. Cause: `${PIPESTATUS[0]}`
+read after a `( … | tail -1 )` subshell returns `tail`'s status. Fixed with `pipefail` and
+per-step `$?`; the corrupted-CSV run then exits 1 as required. Log kept:
+`test_results/mmr/witness_package_dryrun1_FALSE_GREEN_harness_bug.log`. Relevant to the
+Chronicle-hardening item "false-green test exit codes": the same failure shape can hide in
+any shell harness, so each harness needs a must-fail control.
+
+## 7. Demo verifiers that pass under `python -O` (false green)
+
+`Weaver--Cathedral-/forge/demos/external_effect_001/verify.py` (13 checks) and
+`protected_effect_001/verify.py` (15 checks) do **every** check with `assert`, including the
+manifest SHA-256 comparison. `python -O` strips asserts. Observed (TEST_LEDGER §G):
+
+| Bundle | Tamper | `python3` | `python3 -O` |
+|---|---|---|---|
+| external_effect_001 | `remote_apply_count` 1→2 | exit 1 ✔ | **exit 0, "verified"** |
+| protected_effect_001 | `grant.json` +1 byte (digest mismatch) | exit 1 ✔ | **exit 0, "verified"** |
+
+Severity: **medium**. The default invocation is safe; any runner that sets
+`PYTHONOPTIMIZE` or `-O` turns the verifier into a constant "verified". Same class as the
+Chronicle-hardening item "false-green test exit codes". Fix (not applied): explicit
+`if not cond: fail(...)` checks with a non-zero exit, plus a must-fail control run under
+`-O`. The only `assert` in a Weaver_Os verifier path (`weaver_verifier/state.py:189`) follows
+an explicit `if not verdict.ok: return _refused(...)`, so it only narrows types and is not affected.
