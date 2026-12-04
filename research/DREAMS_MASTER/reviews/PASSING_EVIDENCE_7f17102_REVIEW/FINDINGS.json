@@ -1,0 +1,69 @@
+{
+ "subject": {
+  "branch": "evidence/passing-evidence-2026-12-04",
+  "commit": "7f17102463c6d5ae969c0b3d668956f263ef2b20",
+  "pinned_source": "228388f3dbbb01ab533824dd2dfb1e6036c686f2",
+  "author": "ChatGPT (reported)"
+ },
+ "subject_modified": false,
+ "confirmed": {
+  "files_changed_outside_collection": 0,
+  "files_added": 45,
+  "copies_byte_identical_to_source": "34/34",
+  "generated_entries": 2,
+  "sha256sums": "36/36 PASS (run from PASSING_EVIDENCE/)",
+  "identical_pairs": [
+   [
+    "test_results/authority/pe001_verify.log",
+    "test_results/authority/pe001_verify_tampered_O.log",
+    "a4d13c26030bd55a8a22ea1dadb366a8b58dad9b1e4db8d33d281632bda220b3"
+   ],
+   [
+    "test_results/mmr/verify.log",
+    "test_results/mmr/mutation_sibling.log",
+    "4ef6c060d3623b04cafa49ce9e10c28bafb3ca3b63999bd8e9719897b102fbc7"
+   ]
+  ]
+ },
+ "resolved": {
+  "237_passed": "whole core/authority pytest suite at Weaver--Cathedral- c78b90b; protected_commit is 35 of those"
+ },
+ "corrections": [
+  {
+   "id": "PER-1",
+   "item": "Node MMR 8,193 / full corpus unexecuted",
+   "status": "SUPERSEDED",
+   "by": "R16-R3 881243c: 8,197/8,197 PASS, negative control FAILS"
+  },
+  {
+   "id": "PER-2",
+   "item": "R16-R3 decisive failure absent from collection",
+   "status": "ADD_POINTER",
+   "by": "R16-R3 qualification FAILED_DECISIVE"
+  },
+  {
+   "id": "PER-3",
+   "item": "237 passed under -O",
+   "status": "SCOPE",
+   "note": "non-test-module asserts stripped; test-scope pass only"
+  },
+  {
+   "id": "PER-4",
+   "item": "Hardware simulation: Success",
+   "status": "SCOPE",
+   "note": "CI job conclusion, not the 13.2M-cycle log (ET-09)"
+  },
+  {
+   "id": "PER-5",
+   "item": "SHA256SUMS location",
+   "status": "DOC",
+   "note": "paths relative to PASSING_EVIDENCE/"
+  },
+  {
+   "id": "PER-6",
+   "item": "87 repos / 600 Dropbox / 31 Drive counts",
+   "status": "NOT_VERIFIED_HERE"
+  }
+ ],
+ "standing": "R4 / E2-SCOPED / W0 / O0 / HOLD"
+}
