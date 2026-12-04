@@ -1,0 +1,15 @@
+id	case	flags	original	c7	c7+c8	required_c7+c8
+M0	unmodified implementation	-	exit 0 [PASSED: 15   FAILED: 0]	exit 0 [PASSED: 15   FAILED: 0]	exit 0 [PASSED: 17   FAILED: 0]	exit 0
+M0	unmodified implementation	-O	exit 0 [PASSED: 15   FAILED: 0]	exit 0 [PASSED: 15   FAILED: 0]	exit 0 [PASSED: 17   FAILED: 0]	exit 0
+M1	content-hash check disabled	-	exit 0 [PASSED: 13   FAILED: 2]	exit 1 [PASSED: 13   FAILED: 2]	exit 1 [PASSED: 15   FAILED: 2]	non-zero
+M1	content-hash check disabled	-O	exit 0 [PASSED: 13   FAILED: 2]	exit 1 [PASSED: 13   FAILED: 2]	exit 1 [PASSED: 15   FAILED: 2]	non-zero
+M2	prev-link check disabled	-	exit 0 [PASSED: 14   FAILED: 1]	exit 1 [PASSED: 14   FAILED: 1]	exit 1 [PASSED: 16   FAILED: 1]	non-zero
+M2	prev-link check disabled	-O	exit 0 [PASSED: 14   FAILED: 1]	exit 1 [PASSED: 14   FAILED: 1]	exit 1 [PASSED: 16   FAILED: 1]	non-zero
+M3	index check disabled	-	exit 0 [PASSED: 15   FAILED: 0]	exit 0 [PASSED: 15   FAILED: 0]	exit 1 [PASSED: 16   FAILED: 1]	non-zero
+M3	index check disabled	-O	exit 0 [PASSED: 15   FAILED: 0]	exit 0 [PASSED: 15   FAILED: 0]	exit 1 [PASSED: 16   FAILED: 1]	non-zero
+M4	anchor count check disabled	-	exit 0 [PASSED: 14   FAILED: 1]	exit 1 [PASSED: 14   FAILED: 1]	exit 1 [PASSED: 16   FAILED: 1]	non-zero
+M4	anchor count check disabled	-O	exit 0 [PASSED: 14   FAILED: 1]	exit 1 [PASSED: 14   FAILED: 1]	exit 1 [PASSED: 16   FAILED: 1]	non-zero
+M5	implementation crashes on import	-	exit 1 [no summary]	exit 1 [no summary]	exit 1 [no summary]	non-zero
+M5	implementation crashes on import	-O	exit 1 [no summary]	exit 1 [no summary]	exit 1 [no summary]	non-zero
+Z0	harness counts no checks (zero-check condition)	-	exit 0 [PASSED: 0   FAILED: 0]	exit 1 [PASSED: 0   FAILED: 0]	exit 1 [PASSED: 0   FAILED: 0]	non-zero
+Z0	harness counts no checks (zero-check condition)	-O	exit 0 [PASSED: 0   FAILED: 0]	exit 1 [PASSED: 0   FAILED: 0]	exit 1 [PASSED: 0   FAILED: 0]	non-zero

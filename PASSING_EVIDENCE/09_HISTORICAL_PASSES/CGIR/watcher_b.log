@@ -1,0 +1,25 @@
+======================================================================
+WATCHER-B — Cathedral-OS Δ717
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_clean_graph_passes
+  ✓ _test_deterministic
+  ✓ _test_no_signals_large_graph_warns
+  ✓ _test_perfect_confidence_warns
+  ✓ _test_report_independent_of_watcher_a
+  ✓ _test_selective_invariant_strip_warns
+  ✓ _test_sequential_ids_warn
+  ✓ _test_severity_info_on_clean
+  ✓ _test_temporal_reset_warns
+
+  Results: 9 passed, 0 failed, 9 total
+
+── RECEIPT ──
+  SHA-256: 2747c002c5405545ea7b0fd02e1301680b01d4162ab21db997b4495fbf6adc6f
+  Tests: 9/9
+
+======================================================================
+  WATCHER-B — COMPLETE
+======================================================================

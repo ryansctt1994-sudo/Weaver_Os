@@ -1,0 +1,10 @@
+invoking: node $SCRATCH/work/nodeimpl/impl_chronicle_mmr.cjs
+feeding 8,193 leaf counts on stdin (capped at --max 131,072)
+
+[PASS] hash algorithm matches canonical (8193 counts)
+[PASS] peak positions reproduce
+[PASS] root hashes reproduce
+
+covered 8,193 of 8,193 canonical leaf counts
+
+CONFORMANCE: PASS

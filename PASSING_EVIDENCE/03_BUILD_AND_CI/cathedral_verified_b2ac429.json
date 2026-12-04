@@ -1,0 +1,21 @@
+{
+  "observation_date": "2026-12-04",
+  "source": "GitHub Actions exact-commit query",
+  "repository": "ryansctt1994-sudo/cathedral-verified",
+  "query_commit_sha": "b2ac429f6b84a23d60b85ee0b91c00617cda0c59",
+  "trigger": "pull_request",
+  "returned_run_count": 1,
+  "successful_run_count": 1,
+  "successful_runs": [
+    {
+      "id": 47435467657,
+      "name": "verify",
+      "run_number": 139,
+      "workflow_id": 299992119,
+      "status": "completed",
+      "conclusion": "success",
+      "jobs_url": "https://api.github.com/repos/ryansctt1994-sudo/cathedral-verified/actions/runs/47435467657/jobs"
+    }
+  ],
+  "limitations": "Provider status only; per-job logs not reviewed; no execution timestamp returned; no tests rerun."
+}

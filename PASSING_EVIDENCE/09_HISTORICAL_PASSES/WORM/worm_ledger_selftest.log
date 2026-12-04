@@ -1,0 +1,23 @@
+============================================================
+Labyrinth-OS — WORM Ledger (Robot Deployment)
+HashChain + CGIRLedger. I8, I9. Tamper-evident.
+============================================================
+
+  ✓ test_chain_starts_empty
+  ✓ test_append_creates_entry
+  ✓ test_chain_links_correctly
+  ✓ test_verify_passes_on_untampered
+  ✓ test_entry_is_immutable
+  ✓ test_entry_to_dict_serializable
+  ✓ test_ledger_log_execute
+  ✓ test_ledger_log_block
+  ✓ test_ledger_log_kill
+  ✓ test_ledger_verify_after_writes
+  ✓ test_export_chain_serializable
+  ✓ test_kill_not_overridable
+  ✓ test_thread_safety
+
+  Results: 13 passed, 0 failed
+
+  WORM Ledger — COMPLETE
+============================================================

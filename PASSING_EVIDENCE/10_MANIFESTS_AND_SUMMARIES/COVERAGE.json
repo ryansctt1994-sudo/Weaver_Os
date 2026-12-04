@@ -1,0 +1,27 @@
+{
+  "scope": "PARTIAL; not an exhaustive portfolio sweep",
+  "source_repo": "ryansctt1994-sudo/Weaver_Os",
+  "source_ref": "228388f3dbbb01ab533824dd2dfb1e6036c686f2",
+  "source_files_metadata_listed": 558,
+  "source_directories_metadata_listed": 132,
+  "source_files_content_adjudicated": 50,
+  "source_files_excluded_after_review": 16,
+  "source_files_not_content_adjudicated": 508,
+  "original_artifacts_copied": 34,
+  "files_moved": 0,
+  "historical_copies": 34,
+  "generated_CI_snapshots": 2,
+  "provider_successful_runs": 10,
+  "copied_source_bytes": 61030,
+  "duplicate_git_blob_groups_source_tree": 12,
+  "duplicate_git_blob_extra_paths": 29,
+  "additional_discovery": {
+    "accessible_GitHub_repositories_listed": 87,
+    "Dropbox_motherload_first_page_entries": 600,
+    "Dropbox_has_more": true,
+    "Drive_DREAMS_search_results": 31
+  },
+  "unreviewed": "Other repositories, other branches, remaining Dropbox and Drive inventory, archived/binary/temporary/workspace artifacts, unadjudicated repository files, CI jobs/logs. No local project mount; direct Git DNS unavailable.",
+  "standing": "R4 / E2-SCOPED / W0 / O0 / HOLD",
+  "no_new_test_execution": true
+}

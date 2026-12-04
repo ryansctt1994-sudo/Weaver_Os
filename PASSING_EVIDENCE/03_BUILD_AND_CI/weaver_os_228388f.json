@@ -1,0 +1,93 @@
+{
+  "observation_date": "2026-12-04",
+  "source": "GitHub Actions exact-commit query",
+  "repository": "ryansctt1994-sudo/Weaver_Os",
+  "query_commit_sha": "228388f3dbbb01ab533824dd2dfb1e6036c686f2",
+  "trigger": "pull_request",
+  "returned_run_count": 9,
+  "successful_run_count": 9,
+  "successful_runs": [
+    {
+      "id": 47440211360,
+      "name": "Witness TLA model",
+      "run_number": 341,
+      "workflow_id": 371716111,
+      "status": "completed",
+      "conclusion": "success",
+      "jobs_url": "https://api.github.com/repos/ryansctt1994-sudo/Weaver_Os/actions/runs/47440211360/jobs"
+    },
+    {
+      "id": 47440211346,
+      "name": "Cross-host spine receipt",
+      "run_number": 274,
+      "workflow_id": 376702415,
+      "status": "completed",
+      "conclusion": "success",
+      "jobs_url": "https://api.github.com/repos/ryansctt1994-sudo/Weaver_Os/actions/runs/47440211346/jobs"
+    },
+    {
+      "id": 47440211173,
+      "name": "triadic-controls CI",
+      "run_number": 691,
+      "workflow_id": 288158800,
+      "status": "completed",
+      "conclusion": "success",
+      "jobs_url": "https://api.github.com/repos/ryansctt1994-sudo/Weaver_Os/actions/runs/47440211173/jobs"
+    },
+    {
+      "id": 47440211362,
+      "name": "E3.5 hold gate",
+      "run_number": 258,
+      "workflow_id": 376679179,
+      "status": "completed",
+      "conclusion": "success",
+      "jobs_url": "https://api.github.com/repos/ryansctt1994-sudo/Weaver_Os/actions/runs/47440211362/jobs"
+    },
+    {
+      "id": 47440211387,
+      "name": "tests",
+      "run_number": 649,
+      "workflow_id": 288207544,
+      "status": "completed",
+      "conclusion": "success",
+      "jobs_url": "https://api.github.com/repos/ryansctt1994-sudo/Weaver_Os/actions/runs/47440211387/jobs"
+    },
+    {
+      "id": 47440211386,
+      "name": "Verification evidence",
+      "run_number": 386,
+      "workflow_id": 374389189,
+      "status": "completed",
+      "conclusion": "success",
+      "jobs_url": "https://api.github.com/repos/ryansctt1994-sudo/Weaver_Os/actions/runs/47440211386/jobs"
+    },
+    {
+      "id": 47440211481,
+      "name": "CI",
+      "run_number": 590,
+      "workflow_id": 291569568,
+      "status": "completed",
+      "conclusion": "success",
+      "jobs_url": "https://api.github.com/repos/ryansctt1994-sudo/Weaver_Os/actions/runs/47440211481/jobs"
+    },
+    {
+      "id": 47440211272,
+      "name": "Exact-commit operator rehearsal",
+      "run_number": 125,
+      "workflow_id": 379426070,
+      "status": "completed",
+      "conclusion": "success",
+      "jobs_url": "https://api.github.com/repos/ryansctt1994-sudo/Weaver_Os/actions/runs/47440211272/jobs"
+    },
+    {
+      "id": 47440211269,
+      "name": "Hardware simulation",
+      "run_number": 108,
+      "workflow_id": 410231252,
+      "status": "completed",
+      "conclusion": "success",
+      "jobs_url": "https://api.github.com/repos/ryansctt1994-sudo/Weaver_Os/actions/runs/47440211269/jobs"
+    }
+  ],
+  "limitations": "Provider status only; per-job logs not reviewed; no execution timestamp returned; no tests rerun."
+}
