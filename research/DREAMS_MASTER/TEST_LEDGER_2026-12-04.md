@@ -284,3 +284,10 @@ Environment: Python 3.13.18.
 - The original and patched harnesses were each run on 6 mutants, with and without `-O`. Output: `c7_evidence.tsv`.
 - `git apply --check` on cathedral-verified @ `483cc6a`: clean. Not applied.
 - The M3 non-equivalence probe is in `m3_nonequivalence.tsv`.
+
+## N. C7 and C8 applied: combined campaign
+
+Branch `claude/chronicle-c7-c8-tests-*`, commits `c6bbfa7` (C7) and `b2ac429` (C8). Draft PR #20.
+The campaign compares the original, C7 and C7+C8 harnesses against M0–M5 and Z0, with and
+without `-O`. All 14 rows meet the requirement. Output: `remediation/c7_c8_applied/campaign.tsv`.
+`chronicle.py` is unchanged from `main`.

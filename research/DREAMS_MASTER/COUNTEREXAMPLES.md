@@ -153,3 +153,14 @@ The forwarded Pass 6 assessment also mentions folders `dreams-p6-engineering_202
 `dreams-p6-recovery_2026-12-04/`. Neither is present in this session's environment, so their
 contents are **unverified here**. Weaver--Cathedral- PR #21 @ `a8b1b1b3` ("TX-AUTH-001 live
 authority revocation race") does exist.
+
+## 13. C7 and C8 applied (owner-approved, bounded)
+
+Both are on a dedicated branch in cathedral-verified, as separate commits, in draft PR #20 (not
+merged). Details: `remediation/c7_c8_applied/`. With both applied:
+- M1–M5 and the zero-check harness Z0 exit non-zero, with and without `-O`.
+- The unmodified implementation exits 0 (17/0).
+- M3, the mutant that survived C7 alone, is killed.
+
+Same root defect, second instance: the Dropbox recovered copy of the Chronicle tests (EC-01 in
+the owner's other track, `030f427a`). It is not touched here.
