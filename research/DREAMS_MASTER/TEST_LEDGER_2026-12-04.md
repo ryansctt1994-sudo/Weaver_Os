@@ -191,5 +191,5 @@ in the recovered `canonical/chronicle_mmr_reference.py`. That is an original kep
 for the witness package, so it was not edited. My pass-2 change had excluded it from ruff but
 not from mypy, and my local check ran the CI mypy target list rather than `make verify`.
 Fix: a `[[tool.mypy.overrides]]` `ignore_errors` entry for the three recovered module names, with
-no byte change to the originals. Local `make verify` on the committed tree: see the next commit's CI.
+no byte change to the originals. Local `make verify` on the clean committed tree: **exit 0, 7/7 PASS, dirty=false**.
 Lesson recorded: run `make verify` (the full gate), not a subset, before pushing.
