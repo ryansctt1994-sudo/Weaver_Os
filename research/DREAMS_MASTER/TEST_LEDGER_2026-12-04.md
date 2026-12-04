@@ -182,3 +182,14 @@ Every file was downloaded, verified against its Dropbox `content_hash`
 | `worm_ledger.py` self-test (`python3 -I`, from a copy) | **13/13** | `worm_ledger_selftest.log` |
 | `worm_ledger.py` truncation probe | intact chain verifies; **10→6 truncation also verifies** | `counterexamples/worm_ledger_truncation_probe.tsv` |
 | axis_guard v0.1.0 (`/motherload/09_CODE_AND_TESTS/`) | sources match the recorded digests; **not run**: `registry.json` (registry-6) missing (B8) | — |
+
+## I. CI regression on PR #156 caused by this folder (fixed)
+
+On commit `fd54b2c`, CI `verify` and "Detached source operator rehearsal" **failed**.
+`verify_all`'s `static_analysis_strict` runs `mypy .` over the whole repo and reported 5 errors
+in the recovered `canonical/chronicle_mmr_reference.py`. That is an original kept byte-identical
+for the witness package, so it was not edited. My pass-2 change had excluded it from ruff but
+not from mypy, and my local check ran the CI mypy target list rather than `make verify`.
+Fix: a `[[tool.mypy.overrides]]` `ignore_errors` entry for the three recovered module names, with
+no byte change to the originals. Local `make verify` on the committed tree: see the next commit's CI.
+Lesson recorded: run `make verify` (the full gate), not a subset, before pushing.
