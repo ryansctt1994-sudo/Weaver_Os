@@ -1,0 +1,5 @@
+|<S,T>| = 4
+|SL(2,Z/8Z)| = 384
+generated equals SL2: False
+fixed-point distribution: {2: 2, 4: 1, 64: 1}
+Burnside orbitals = 1030

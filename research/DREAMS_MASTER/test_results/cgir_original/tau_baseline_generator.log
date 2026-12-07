@@ -1,0 +1,68 @@
+======================================================================
+τ BASELINE GENERATOR — Cathedral-OS Δ717 v6.0
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_baseline_50_runs
+  ✓ _test_baseline_ci_ordering
+  ✓ _test_baseline_deterministic
+  ✓ _test_baseline_num_runs
+  ✓ _test_baseline_overall_verdict
+  ✓ _test_baseline_statistics_present
+  ✓ _test_baseline_verdict_counts
+  ✓ _test_betti_range
+  ✓ _test_betti_single_eigenvalue
+  ✓ _test_chi_vector_range
+  ✓ _test_drift_score_positive
+  ✓ _test_drift_score_zero_at_reference
+  ✓ _test_gramian_deterministic
+  ✓ _test_gramian_eigenvalues
+  ✓ _test_large_baseline
+  ✓ _test_nominal_ratio_range
+  ✓ _test_nominal_run_structure
+  ✓ _test_nominal_run_verdict_values
+  ✓ _test_receipt_changes_with_data
+  ✓ _test_receipt_deterministic
+  ✓ _test_receipt_format
+  ✓ _test_tau_above_floor_nominal
+  ✓ _test_tau_escape_identical_eigenvalues
+  ✓ _test_tau_escape_range
+  ✓ _test_tau_escape_zero_eigenvalues
+  ✓ _test_thresholds_recorded
+
+  Results: 26 passed, 0 failed, 26 total
+
+── GENERATING BASELINE (50 runs, seed=717) ──
+
+  τ-escape mean:    0.81494824
+  τ-escape median:  0.81597478
+  τ-escape stdev:   0.00783368
+  τ-escape range:   [0.79403824, 0.83077638]
+  95% CI:           [0.81272257, 0.8171739]
+  99% CI:           [0.8119792, 0.81791727]
+  τ-escape floor:   0.75
+  CI lower > floor: True
+
+  Drift scores:
+    mean: 0.00727713,  max: 0.02565806,  all < threshold: True
+
+  χ-vector:
+    mean: 0.10582571,  max: 0.18937887,  all < collapse: True
+
+  Betti-1:
+    mean: 0.0,  max: 0.0,  all < cap: True
+
+  Verdicts: {'NOMINAL': 50, 'DRIFT': 0, 'INSTABILITY': 0, 'CHI_COLLAPSE': 0, 'TOPO_BREACH': 0}
+  Nominal ratio:    1.0
+  Overall verdict:  NOMINAL
+
+── RECEIPT ──
+  SHA-256: b7b83550be17766dcef88c5a65eab5d9c7d6cf2bf046e91a04661d746efdc965
+  File:    tau_baseline_generator.py
+  Tests:   26/26
+  Report:  tau_baseline_report.json
+
+======================================================================
+  P0 #2 STATUS: CLEARED
+======================================================================

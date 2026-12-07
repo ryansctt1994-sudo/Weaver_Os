@@ -1,0 +1,28 @@
+======================================================================
+WATCHER-A — Cathedral-OS Δ717
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_backward_time_edge_warns
+  ✓ _test_clean_graph_passes
+  ✓ _test_deterministic
+  ✓ _test_missing_i1_warns
+  ✓ _test_no_path_root_to_tip_fails
+  ✓ _test_passed_false_when_fail
+  ✓ _test_report_has_graph_hash
+  ✓ _test_severity_info_on_clean_graph
+  ✓ _test_severity_warning_on_issues
+  ✓ _test_summary_string
+  ✓ _test_valid_path_passes
+  ✓ _test_wide_confidence_warns
+
+  Results: 12 passed, 0 failed, 12 total
+
+── RECEIPT ──
+  SHA-256: 5ab30e6e47cbf4fab85f1d484c9e5102b53d6eca4a6a11e6be517e0166fe011e
+  Tests: 12/12
+
+======================================================================
+  WATCHER-A — COMPLETE
+======================================================================

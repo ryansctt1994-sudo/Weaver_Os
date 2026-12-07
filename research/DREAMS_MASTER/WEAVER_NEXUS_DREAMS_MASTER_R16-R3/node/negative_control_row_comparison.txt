@@ -1,0 +1,4 @@
+rows golden=8198 negative=8198 (compared after line splitting; golden uses CRLF, the derived CSVs use LF)
+differing rows: 1
+golden  : 1048576,BLAKE3,1,2097151,71f31c78c369be997ae9bdb4932aa0757dfdb86ef5e4206beb80cec5cd7d061e
+negative: 1048576,BLAKE3,1,2097151,71f31c78c369be997ae9bdb4932aa0757dfdb86ef5e4206beb80cec5cd7d0610

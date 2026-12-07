@@ -1,0 +1,42 @@
+======================================================================
+CGIR VALIDATOR — Cathedral-OS Δ717 Phase 1
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_duplicate_edge_id_fails
+  ✓ _test_edge_with_invalid_from_fails
+  ✓ _test_edge_with_invalid_to_fails
+  ✓ _test_empty_graph_fails
+  ✓ _test_empty_invariant_mask_entry_fails
+  ✓ _test_invalid_root_fails
+  ✓ _test_invalid_signal_binding_fails
+  ✓ _test_invalid_tip_fails
+  ✓ _test_multiple_errors_all_reported
+  ✓ _test_negative_logical_time_fails
+  ✓ _test_non_monotonic_logical_time_fails
+  ✓ _test_orphan_node_detected
+  ✓ _test_same_logical_time_is_valid
+  ✓ _test_signal_confidence_above_1_fails
+  ✓ _test_signal_confidence_below_0_fails
+  ✓ _test_signal_confidence_boundary_values_valid
+  ✓ _test_signal_not_council_emitted_but_bound_fails
+  ✓ _test_signal_time_range_equal_bounds_valid
+  ✓ _test_signal_time_range_inverted_fails
+  ✓ _test_to_dict_invalid_result
+  ✓ _test_to_dict_valid_result
+  ✓ _test_unbound_signal_non_council_is_ok
+  ✓ _test_valid_graph_with_signal_passes
+  ✓ _test_valid_invariant_mask_passes
+  ✓ _test_valid_two_node_graph_passes
+
+  Results: 25 passed, 0 failed, 25 total
+
+── RECEIPT ──
+  SHA-256: 97f48fb0dac1ad86c9ea29405d8c95283f74d8c603019ea2572f9f40da1536c5
+  File:    cgir_validator.py
+  Tests:   25/25
+
+======================================================================
+  Phase 1 Step 3: cgir_validator.py — COMPLETE
+======================================================================

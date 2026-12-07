@@ -1,0 +1,35 @@
+======================================================================
+CGIR DETERMINISM — Cathedral-OS Δ717 Phase 1
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_canonical_edges_sorted
+  ✓ _test_canonical_form_null_root_tip
+  ✓ _test_canonical_form_structure
+  ✓ _test_canonical_nodes_sorted_by_time_then_id
+  ✓ _test_canonical_nodes_tiebreak_by_id
+  ✓ _test_canonical_signals_sorted_by_time_then_id
+  ✓ _test_different_graph_different_hash
+  ✓ _test_evidence_refs_order_does_not_affect_hash
+  ✓ _test_hash_is_64_hex_chars
+  ✓ _test_insertion_order_independent_hash
+  ✓ _test_invariant_mask_order_does_not_affect_hash
+  ✓ _test_metadata_key_order_does_not_affect_hash
+  ✓ _test_root_tip_included_in_hash
+  ✓ _test_same_graph_same_hash
+  ✓ _test_stable_serialize_is_valid_json
+  ✓ _test_stable_serialize_no_whitespace
+  ✓ _test_stable_serialize_returns_bytes
+  ✓ _test_stable_serialize_sorted_keys
+
+  Results: 18 passed, 0 failed, 18 total
+
+── RECEIPT ──
+  SHA-256: 85f716a3cf4d54f9b081b03d1dee66b5f787a6d3e04dc73261580280cefa19f3
+  File:    cgir_determinism.py
+  Tests:   18/18
+
+======================================================================
+  Phase 1 Step 4: cgir_determinism.py — COMPLETE
+======================================================================

@@ -1,0 +1,53 @@
+======================================================================
+CGIR LEDGER — Cathedral-OS Δ717 Phase 2
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_chain_is_valid_after_full_cycle
+  ✓ _test_critical_signal_records_block
+  ✓ _test_entries_returns_copy
+  ✓ _test_entry_to_dict_has_required_keys
+  ✓ _test_full_cycle_all_phases
+  ✓ _test_get_entry_none_for_missing_phase
+  ✓ _test_get_entry_returns_correct_phase
+  ✓ _test_last_decision_allow
+  ✓ _test_last_decision_block
+  ✓ _test_last_decision_none_when_no_commit
+  ✓ _test_ledger_creation
+  ✓ _test_ledger_rejects_empty_session_id
+  ✓ _test_new_session_factory
+  ✓ _test_record_check_invalid
+  ✓ _test_record_check_valid
+  ✓ _test_record_commit_allow
+  ✓ _test_record_commit_block
+  ✓ _test_record_load
+  ✓ _test_record_propose
+  ✓ _test_record_prove
+  ✓ _test_same_graph_same_hash_across_entries
+  ✓ _test_seal_produces_summary
+  ✓ _test_seal_summary_chain_valid
+  ✓ _test_sealed_ledger_rejects_writes
+
+  Results: 24 passed, 0 failed, 24 total
+
+── DEMO: Full AEGIS cycle ──
+
+  LOAD      hash=00be5ee1b1a5…  
+  PROPOSE   hash=00be5ee1b1a5…  
+  CHECK     hash=00be5ee1b1a5…  True
+  COMMIT    hash=00be5ee1b1a5…  ALLOW
+  PROVE     hash=00be5ee1b1a5…  
+
+  chain_length: 5
+  chain_valid:  True
+  seal_hash:    5e5981b40fd0d987…
+
+── RECEIPT ──
+  SHA-256: e62b9c73415eb12c552e8ee841c7dc3a321663aaa609c15440d0aa43b74ce1c9
+  File:    cgir_ledger.py
+  Tests:   24/24
+
+======================================================================
+  Phase 2 Step 1: cgir_ledger.py — COMPLETE
+======================================================================

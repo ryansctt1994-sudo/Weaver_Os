@@ -1,0 +1,38 @@
+======================================================================
+CGIR GATE — Cathedral-OS Δ717 Phase 1
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_allow_reason_mentions_guardianslot
+  ✓ _test_allow_result_has_guardianslot_in_reason
+  ✓ _test_block_reason_denies_guardianslot_override
+  ✓ _test_block_result_has_reason
+  ✓ _test_clean_graph_allows
+  ✓ _test_critical_among_many_blocks
+  ✓ _test_critical_signal_blocks
+  ✓ _test_empty_signals_list_allows
+  ✓ _test_error_signal_blocks
+  ✓ _test_error_signal_blocks_at_gate
+  ✓ _test_evaluate_with_validation_critical_blocks
+  ✓ _test_evaluate_with_validation_invalid_graph
+  ✓ _test_evaluate_with_validation_valid_graph
+  ✓ _test_gate_result_decision_is_enum
+  ✓ _test_gate_result_is_gateresult
+  ✓ _test_gate_result_serializes
+  ✓ _test_info_signal_allows
+  ✓ _test_multiple_critical_signals_block_on_first
+  ✓ _test_same_input_same_output
+  ✓ _test_same_input_same_output_block
+  ✓ _test_warning_signal_allows
+
+  Results: 21 passed, 0 failed, 21 total
+
+── RECEIPT ──
+  SHA-256: 7f88abeb855c4767776437797fe7e9b520929fccd69265ebfe1d90925b10ce28
+  File:    cgir_gate.py
+  Tests:   21/21
+
+======================================================================
+  Phase 1 Step 5: cgir_gate.py — COMPLETE
+======================================================================

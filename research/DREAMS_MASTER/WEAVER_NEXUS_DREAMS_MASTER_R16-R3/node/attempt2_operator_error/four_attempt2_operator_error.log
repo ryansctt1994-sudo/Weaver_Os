@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/648005374598/scratchpad/r16r3/node/canonical/chronicle_conformance.py", line 148, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/tmp/claude-0/s/648005374598/scratchpad/r16r3/node/canonical/chronicle_conformance.py", line 143, in main
+    return cmd_run(a)
+  File "/tmp/claude-0/s/648005374598/scratchpad/r16r3/node/canonical/chronicle_conformance.py", line 100, in cmd_run
+    canonical = load_csv(args.canonical)
+  File "/tmp/claude-0/s/648005374598/scratchpad/r16r3/node/canonical/chronicle_conformance.py", line 32, in load_csv
+    with open(path, newline="") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'four.csv'

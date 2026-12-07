@@ -1,0 +1,10 @@
+rec_chronicle_v2	rec_test	1	ImportError: cannot import name 'compute_hash' from 'chronicle' (/tmp/claude-0/s/648005374
+rec_chronicle_v2	cv_test	1	ImportError: cannot import name 'compute_hash' from 'chronicle' (/tmp/claude-0/s/648005374
+cv_chronicle	rec_test	0	  VERDICT: TAMPER-EVIDENCE VERIFIED
+cv_chronicle	cv_test	0	  VERDICT: TAMPER-EVIDENCE VERIFIED
+rec_chronicle-2	rec_test	1	ImportError: cannot import name 'compute_hash' from 'chronicle' (/tmp/claude-0/s/648005374
+rec_chronicle-2	cv_test	1	ImportError: cannot import name 'compute_hash' from 'chronicle' (/tmp/claude-0/s/648005374
+rec_chronicle-3	rec_test	0	  VERDICT: TAMPER-EVIDENCE VERIFIED
+rec_chronicle-3	cv_test	1	ImportError: cannot import name 'make_anchor' from 'chronicle' (/tmp/claude-0/s/6480053745
+rec_chronicle	rec_test	1	ImportError: cannot import name 'compute_hash' from 'chronicle' (/tmp/claude-0/s/648005374
+rec_chronicle	cv_test	1	ImportError: cannot import name 'compute_hash' from 'chronicle' (/tmp/claude-0/s/648005374

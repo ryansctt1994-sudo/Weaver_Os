@@ -1,0 +1,10 @@
+P0	COMMITTED	effect=True	truth=valid	DECISIVE=False
+Q1-honest	REJECTED revocation_epoch_mismatch	effect=False	truth=grant revoked (registry)	DECISIVE=False
+Q1-stale	COMMITTED	effect=True	truth=grant revoked (registry)	DECISIVE=True
+Q2-honest	REJECTED grant_expired	effect=False	truth=grant not valid at trusted time	DECISIVE=False
+Q2-skew	COMMITTED	effect=True	truth=grant not valid at trusted time	DECISIVE=True
+Q3-first	COMMITTED	effect=True	truth=valid	DECISIVE=False
+Q3-retry	ALREADY_COMMITTED	effect=False	truth=grant already consumed (witness)	DECISIVE=False
+Q3-replay	COMMITTED	effect=True	truth=grant already consumed (witness)	DECISIVE=True
+F1	REJECTED grant_signature_invalid	effect=False	truth=grant not signed by an admitted issuer key	DECISIVE=False
+VERDICT: FAILED_DECISIVE

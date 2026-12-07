@@ -1,0 +1,7 @@
+[PASS] vector hash_alg matches engine (BLAKE3)
+[PASS] all 8,197 golden roots + peak positions reproduce
+[PASS] fixture hash_alg matches
+[FAIL] all 16 inclusion proofs verify
+[PASS] tamper case fails as expected
+
+CHRONICLE-VERIFY: FAIL

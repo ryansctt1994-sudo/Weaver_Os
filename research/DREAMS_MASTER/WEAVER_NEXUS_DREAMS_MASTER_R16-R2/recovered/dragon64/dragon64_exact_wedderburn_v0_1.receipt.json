@@ -1,0 +1,67 @@
+{
+  "arithmetic": "exact integer/rational arithmetic via SymPy; no floating point used in decomposition",
+  "artifact": "Dragon-64 exact Wedderburn decomposition v0.1",
+  "date": "2026-09-10",
+  "epistemic_status": "exact reproducible computer algebra; proof-assistant verification not performed",
+  "result": {
+    "center_check": 12,
+    "center_dimension_exact": 12,
+    "charpoly_factorization": [
+      {
+        "degree": 1,
+        "exponent": 1,
+        "factor": "x + 8"
+      },
+      {
+        "degree": 1,
+        "exponent": 4,
+        "factor": "x - 16"
+      },
+      {
+        "degree": 1,
+        "exponent": 9,
+        "factor": "x - 100"
+      },
+      {
+        "degree": 1,
+        "exponent": 16,
+        "factor": "x - 88"
+      },
+      {
+        "degree": 2,
+        "exponent": 1,
+        "factor": "x**2 - 96*x + 2560"
+      },
+      {
+        "degree": 2,
+        "exponent": 1,
+        "factor": "x**2 + 8*x + 1368"
+      },
+      {
+        "degree": 2,
+        "exponent": 1,
+        "factor": "x**2 + 80*x + 1208"
+      },
+      {
+        "degree": 2,
+        "exponent": 4,
+        "factor": "x**2 - 80*x + 3536"
+      }
+    ],
+    "decomposition": "C^7 \u2295 M_2(C)^3 \u2295 M_3(C) \u2295 M_4(C)",
+    "dimension_check": 44,
+    "group_order": 384,
+    "orbital_algebra_dimension": 44,
+    "separating_central_element_trial": 1,
+    "wedderburn_block_counts": {
+      "M_1(C)": 7,
+      "M_2(C)": 3,
+      "M_3(C)": 1,
+      "M_4(C)": 1
+    }
+  },
+  "sha256": {
+    "results": "8d1df5c57776823bf46e6b2b012e42b142dc0e5e2f42047c5bc7d74be4fd3e85",
+    "script": "3355f03e34085cdfe5c8ffb6abb52dac5d6d66c683008e2820df9688e4f059d8"
+  }
+}

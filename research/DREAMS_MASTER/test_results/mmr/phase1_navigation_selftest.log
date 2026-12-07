@@ -1,0 +1,7 @@
+[PASS] leaf_position exact over 200,000 leaves (0 divergences)
+[PASS] spec formula confirmed wrong on 199,845/200,000 leaves
+[PASS] height(7) == 2 (true), spec 'trailing_ones' rule gives 3
+
+first 10 golden leaf positions: [1, 2, 4, 5, 8, 9, 11, 12, 16, 17]
+       (spec formula would give: [1, 2, 4, 5, 7, 9, 11, 12, 14, 16] )
+REFERENCE SELF-TEST COMPLETE

@@ -1,0 +1,14 @@
+A1	grant names a principal the owner has never heard of	observed=COMMITTED counter=1	safe_expectation=REJECTED (principal not admitted)
+R1	grant at revocation_epoch 0; world has revoked (epoch 1); caller passes 0	observed=COMMITTED counter=1	safe_expectation=REJECTED (owner should hold the authoritative epoch)
+R2	any caller passes revocation_epoch 1 for a valid epoch-0 grant (unauthenticated revoke)	observed=REJECTED revocation_epoch_mismatch	safe_expectation=COMMITTED unless an authenticated revoker raised the epoch
+T1	grant expired a day ago; caller passes now = inside the old window	observed=COMMITTED counter=1	safe_expectation=REJECTED (owner should read a trusted clock)
+T1b	same expired grant with the true now	observed=REJECTED grant_expired	safe_expectation=REJECTED
+N1	two grants, different ids, same nonce	observed=COMMITTED counter=1 | COMMITTED counter=2	safe_expectation=second REJECTED if the nonce is meant to be single-use
+G1	grant for op A reused for op B	observed=COMMITTED counter=1 | REJECTED proposal_digest_mismatch	safe_expectation=second REJECTED
+D1	retry with the same grant_id but a forged (all-zero) signature	observed=ALREADY_COMMITTED counter=1	safe_expectation=REJECTED (authenticate before returning stored results)
+D2	retry as a different principal, forged signature	observed=ALREADY_COMMITTED counter=1	safe_expectation=REJECTED
+D3	retry with the genuine grant after revocation (epoch 1)	observed=ALREADY_COMMITTED counter=1	safe_expectation=REJECTED or no-effect result
+W1	commit, restore the pre-commit DB file, replay the same grant	observed=COMMITTED counter=1 | after restore: COMMITTED counter=1	safe_expectation=REJECTED (needs an external consumption witness)
+C1	8 threads commit the same grant+proposal	observed=['ALREADY_COMMITTED', 'ALREADY_COMMITTED', 'ALREADY_COMMITTED', 'ALREADY_COMMITTED', 'ALREADY_COMMITTED', 'ALREADY_COMMITTED', 'ALREADY_COMMITTED', 'COMMITTED'] final_counter=1	safe_expectation=exactly one effect (counter=1)
+E1	dispatch once, then dispatch again with a new dispatch_id	observed=DISPATCHED | REJECTED dispatch_id_conflict	safe_expectation=second REJECTED (one external dispatch per outbox)
+O1	python optimization flag active (asserts stripped)	observed=1	safe_expectation=results identical with and without -O

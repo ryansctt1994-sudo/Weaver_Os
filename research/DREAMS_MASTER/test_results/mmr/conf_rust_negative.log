@@ -1,0 +1,11 @@
+invoking: $SCRATCH/work/mmr_rust_neg/target/release/chronicle_mmr_rs
+feeding 4,096 leaf counts on stdin (capped at --max 4,096)
+
+[PASS] hash algorithm matches canonical (4096 counts)
+[PASS] peak positions reproduce
+[FAIL] root hashes reproduce
+       4096 mismatch(es); first: [1, 2, 3, 4, 5]
+
+covered 4,096 of 4,096 canonical leaf counts
+
+CONFORMANCE: FAIL

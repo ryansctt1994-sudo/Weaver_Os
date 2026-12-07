@@ -1,0 +1,54 @@
+======================================================================
+CGIR SIGNAL ALGEBRA — Cathedral-OS Δ717 Phase 2
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_bad_readings_lower_confidence
+  ✓ _test_betti_at_cap_is_error
+  ✓ _test_category_chi_collapse
+  ✓ _test_category_drift
+  ✓ _test_category_nominal
+  ✓ _test_category_tau_escape_low
+  ✓ _test_chi_collapse_is_critical
+  ✓ _test_chi_just_below_collapse_not_critical
+  ✓ _test_confidence_clipped_to_unit_interval
+  ✓ _test_critical_beats_error
+  ✓ _test_critical_signal_passes_validator
+  ✓ _test_elevated_chi_mean_is_warning
+  ✓ _test_empty_chi_vector_handled
+  ✓ _test_error_beats_warning
+  ✓ _test_evaluate_preserves_logical_time
+  ✓ _test_evaluate_preserves_signal_id
+  ✓ _test_evaluate_preserves_source
+  ✓ _test_evaluate_returns_signal_node
+  ✓ _test_evaluate_sets_signal_algebra_emitter
+  ✓ _test_evaluate_valid_for_set_correctly
+  ✓ _test_high_drift_is_error
+  ✓ _test_low_confidence_is_warning
+  ✓ _test_nominal_confidence_in_range
+  ✓ _test_nominal_is_info
+  ✓ _test_same_inputs_same_output
+  ✓ _test_sensor_readings_rejects_empty_source
+  ✓ _test_sensor_readings_rejects_negative_time
+  ✓ _test_tau_below_floor_is_critical
+  ✓ _test_tau_exactly_floor_is_not_critical
+
+  Results: 29 passed, 0 failed, 29 total
+
+── DEMO: sensor readings → SignalNode ──
+
+  NOMINAL       sev=INFO      conf=0.911  cat=NOMINAL
+  LOW_TAU       sev=CRITICAL  conf=0.829  cat=TAU_ESCAPE_LOW
+  HIGH_DRIFT    sev=ERROR     conf=0.849  cat=DRIFT
+  COLLAPSE      sev=CRITICAL  conf=0.847  cat=CHI_COLLAPSE
+  WORST         sev=CRITICAL  conf=0.630  cat=TAU_ESCAPE_LOW
+
+── RECEIPT ──
+  SHA-256: f69185ec1dbe8c5bf28b9beb4cb4d74543edbcb75ec945555cd92e425cc832af
+  File:    cgir_signal_algebra.py
+  Tests:   29/29
+
+======================================================================
+  Phase 2 Step 2: cgir_signal_algebra.py — COMPLETE
+======================================================================

@@ -1,0 +1,33 @@
+
+== 1. integrity of canonical files
+OK   manifest (exit 0)
+negative_control/drop_leaf_domain.patch: FAILED
+sha256sum: WARNING: 1 computed checksum did NOT match
+BAD  package-digests (exit 1, expected 0)
+
+== 2. reference selftest
+OK   selftest (exit 0)
+
+== 3. reference verify (8,197 roots + 16 inclusion proofs + tamper case)
+CHRONICLE-VERIFY: PASS — PR-002 (navigation) & PR-004 (bagging) reproduced
+OK   verify (exit 0)
+
+== 4. Rust implementation (written from CONFORMANCE_SPEC.md) through the harness
+CONFORMANCE: PASS
+OK   rust-conformance (exit 0)
+
+== 5. negative control: Rust impl without the 0x00 leaf domain MUST fail
+error: expected one of `,`, `.`, `?`, `}`, or an operator, found `COMPILE_ERROR`
+  --> src/main.rs:45:56
+   |
+45 |         stack.push(Node { hash: h(&[&i.to_be_bytes()]) COMPILE_ERROR, height: 0, pos: size });
+   |                    ----                               -^^^^^^^^^^^^^ expected one of `,`, `.`, `?`, `}`, or an operator
+   |                    |                                  |
+   |                    while parsing this struct          help: try adding a comma: `,`
+
+error: could not compile `chronicle_mmr_rs` (bin "chronicle_mmr_rs") due to 1 previous error
+BAD  negative-control-build (exit 101, expected 0)
+CONFORMANCE: FAIL
+OK   negative-control (exit 1)
+
+WITNESS RUN: MISMATCH (see BAD lines)

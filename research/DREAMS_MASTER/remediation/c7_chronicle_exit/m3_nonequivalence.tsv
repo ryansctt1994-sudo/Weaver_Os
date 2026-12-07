@@ -1,0 +1,2 @@
+canonical	last entry index 3->99, its hash recomputed	verify()=False
+M3 mutant	last entry index 3->99, its hash recomputed	verify()=True

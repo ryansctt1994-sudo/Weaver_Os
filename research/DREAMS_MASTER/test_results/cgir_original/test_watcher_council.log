@@ -1,0 +1,47 @@
+======================================================================
+WATCHER-COUNCIL TEST SUITE — Cathedral-OS Δ717
+Adversarial interactions, I4, I7, I8
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_I4_emitted_by_always_council
+  ✓ _test_I4_source_always_council
+  ✓ _test_both_none
+  ✓ _test_category_consistency_failure_on_error
+  ✓ _test_category_gate_evasion
+  ✓ _test_category_invariant_breach_on_fail
+  ✓ _test_category_nominal_on_clean
+  ✓ _test_category_signal_anomaly
+  ✓ _test_category_temporal_drift
+  ✓ _test_clean_both_gives_info
+  ✓ _test_determinism_hash_64_chars
+  ✓ _test_determinism_hash_changes_with_logical_time
+  ✓ _test_dual_warn_amplifies_to_error
+  ✓ _test_empty_findings_zero_confidence
+  ✓ _test_error_beats_fail
+  ✓ _test_error_finding_escalates_to_critical
+  ✓ _test_escalation_code_in_escalation_string
+  ✓ _test_fail_finding_escalates_to_error
+  ✓ _test_none_watcher_a
+  ✓ _test_none_watcher_b
+  ✓ _test_same_graph_same_hash_both_watchers
+  ✓ _test_sensor_confidence_blended
+  ✓ _test_sensor_does_not_downgrade_severity
+  ✓ _test_sensor_escalates_above_watcher
+  ✓ _test_single_warn_stays_warning
+  ✓ _test_split_brain_detected
+  ✓ _test_split_brain_partial_hash_mismatch
+  ✓ _test_watcher_a_does_not_reference_b
+  ✓ _test_watcher_b_does_not_reference_a
+  ✓ _test_watcher_ids_are_distinct
+
+  Results: 30 passed, 0 failed, 30 total
+
+── RECEIPT ──
+  SHA-256: 3df59bb23bbda292c08606f74fae2ff16e6cfbcd5a81ace4e8480ecb3a52ba51
+  Tests: 30/30
+
+======================================================================
+  WATCHER-COUNCIL SUITE — COMPLETE
+======================================================================

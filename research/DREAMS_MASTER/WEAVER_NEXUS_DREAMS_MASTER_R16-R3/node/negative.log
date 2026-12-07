@@ -1,0 +1,11 @@
+invoking: node impl_chronicle_mmr.cjs
+feeding 8,197 leaf counts on stdin
+
+[PASS] hash algorithm matches canonical (8197 counts)
+[PASS] peak positions reproduce
+[FAIL] root hashes reproduce
+       1 mismatch(es); first: [1048576]
+
+covered 8,197 of 8,197 canonical leaf counts
+
+CONFORMANCE: FAIL

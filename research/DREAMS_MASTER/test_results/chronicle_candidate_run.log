@@ -1,0 +1,113 @@
+== 1. candidate tests
+== 2. candidate tests under python -O
+== 3. before/after probe matches the recorded table (includes must-fail mutants C7/C7b)
+== 4. canonical chronicle untouched and its own suite reports 0 failures
+RESULT: PASS (E2-scoped candidate; not canonical, not a proof)
+[H1] honest chain verifies; verify() reports consistency, not completeness
+  PASS: honest 10-entry chain (chain internally consistent: 10 entries)
+[H2] truncation: verify() alone still accepts it; expected_count rejects it (C1)
+  PASS: verify() alone accepts truncation (documented limit, not a claim)
+  PASS: verify(expected_count=10) rejects 6 entries
+  PASS: verify(expected_head) rejects truncation
+[H3] anchor below truncation point rejects (C2)
+  PASS: truncated 10->6 vs anchor@10 (entry count 6 < anchored 10 (truncation detected))
+[H4] honest growth after an anchor is accepted (C4 liveness)
+  PASS: 6->10 growth vs anchor@6 (prefix-consistent with anchor seq=1 (+4 since))
+[H5] rewrite of the anchored prefix is rejected even when the chain re-links
+  PASS: recomputed fork vs anchor@6 (anchored prefix head mismatch (rewrite detected))
+[H6] witness rejects rollback to an older anchor (C3)
+  PASS: witness accepts anchor seq=1 @6
+  PASS: witness accepts anchor seq=2 @10
+  PASS: rolled-back chain matches old anchor but not the witness (entry count 6 < anchored 10 (truncation detected))
+  PASS: replayed seq=1 anchor refused
+  PASS: fresh signed anchor for the shorter chain refused (count backwards)
+[H7] fork / equivocation at equal length is refused by the witness (C5)
+  PASS: both forks are internally consistent
+  PASS: witness accepts fork 1
+  PASS: witness refuses fork 2 signed later (chain contradicts previously accepted anchor: anchored prefix head mismatch (rewrite detected))
+[H8] signatures: forged, unpinned key, tampered field
+  PASS: all-zero signature rejected
+  PASS: unpinned key rejected
+  PASS: attacker key under the pinned key_id rejected
+  PASS: edited count breaks the signature
+  PASS: missing signature rejected
+[H9] malformed anchors fail closed
+  PASS: float count rejected (malformed anchor: anchor field count must be a non-negative int)
+  PASS: bool seq rejected (malformed anchor: anchor field seq must be a non-negative int)
+  PASS: uppercase head rejected (malformed anchor: anchor field head must be 64 lowercase hex chars)
+  PASS: version 1 rejected (malformed anchor: unsupported anchor version 1)
+  PASS: extra field rejected (malformed anchor: anchor fields ['count', 'head', 'key_id', 'merkle_root', 'note', 'seq', 'v'] != ['count', 'head', 'key_id', 'merkle_root', 'seq', 'v'])
+  PASS: non-object anchor rejected
+  PASS: empty witness fails closed
+[H10] Merkle v2 has no duplicate-last ambiguity (C6)
+  PASS: v1 root is ambiguous (kept for comparison)
+  PASS: v2 root distinguishes them
+  PASS: single-leaf v2 root is domain-separated from the leaf
+[H11] anchor canonical bytes: fixed vector (RFC 8785 for this domain)
+  PASS: signing bytes equal the hand-written vector
+  PASS: signing bytes equal rfc8785.dumps
+[H12] compatibility: entry hashes equal the canonical module's
+  PASS: same entries -> same hashes as canonical chronicle.py
+[H13] persistence: round trip, file tamper, corrupt line
+  PASS: reloaded head matches
+  PASS: file-level tamper detected
+  PASS: corrupt trailing line raises ChronicleError
+[H14] refuses to anchor an inconsistent chain
+  PASS: make_anchor on tampered chain raises
+
+PASSED: 37  FAILED: 0  optimize=0
+VERDICT: all candidate checks passed (E2-scoped; not a proof)
+[H1] honest chain verifies; verify() reports consistency, not completeness
+  PASS: honest 10-entry chain (chain internally consistent: 10 entries)
+[H2] truncation: verify() alone still accepts it; expected_count rejects it (C1)
+  PASS: verify() alone accepts truncation (documented limit, not a claim)
+  PASS: verify(expected_count=10) rejects 6 entries
+  PASS: verify(expected_head) rejects truncation
+[H3] anchor below truncation point rejects (C2)
+  PASS: truncated 10->6 vs anchor@10 (entry count 6 < anchored 10 (truncation detected))
+[H4] honest growth after an anchor is accepted (C4 liveness)
+  PASS: 6->10 growth vs anchor@6 (prefix-consistent with anchor seq=1 (+4 since))
+[H5] rewrite of the anchored prefix is rejected even when the chain re-links
+  PASS: recomputed fork vs anchor@6 (anchored prefix head mismatch (rewrite detected))
+[H6] witness rejects rollback to an older anchor (C3)
+  PASS: witness accepts anchor seq=1 @6
+  PASS: witness accepts anchor seq=2 @10
+  PASS: rolled-back chain matches old anchor but not the witness (entry count 6 < anchored 10 (truncation detected))
+  PASS: replayed seq=1 anchor refused
+  PASS: fresh signed anchor for the shorter chain refused (count backwards)
+[H7] fork / equivocation at equal length is refused by the witness (C5)
+  PASS: both forks are internally consistent
+  PASS: witness accepts fork 1
+  PASS: witness refuses fork 2 signed later (chain contradicts previously accepted anchor: anchored prefix head mismatch (rewrite detected))
+[H8] signatures: forged, unpinned key, tampered field
+  PASS: all-zero signature rejected
+  PASS: unpinned key rejected
+  PASS: attacker key under the pinned key_id rejected
+  PASS: edited count breaks the signature
+  PASS: missing signature rejected
+[H9] malformed anchors fail closed
+  PASS: float count rejected (malformed anchor: anchor field count must be a non-negative int)
+  PASS: bool seq rejected (malformed anchor: anchor field seq must be a non-negative int)
+  PASS: uppercase head rejected (malformed anchor: anchor field head must be 64 lowercase hex chars)
+  PASS: version 1 rejected (malformed anchor: unsupported anchor version 1)
+  PASS: extra field rejected (malformed anchor: anchor fields ['count', 'head', 'key_id', 'merkle_root', 'note', 'seq', 'v'] != ['count', 'head', 'key_id', 'merkle_root', 'seq', 'v'])
+  PASS: non-object anchor rejected
+  PASS: empty witness fails closed
+[H10] Merkle v2 has no duplicate-last ambiguity (C6)
+  PASS: v1 root is ambiguous (kept for comparison)
+  PASS: v2 root distinguishes them
+  PASS: single-leaf v2 root is domain-separated from the leaf
+[H11] anchor canonical bytes: fixed vector (RFC 8785 for this domain)
+  PASS: signing bytes equal the hand-written vector
+  PASS: signing bytes equal rfc8785.dumps
+[H12] compatibility: entry hashes equal the canonical module's
+  PASS: same entries -> same hashes as canonical chronicle.py
+[H13] persistence: round trip, file tamper, corrupt line
+  PASS: reloaded head matches
+  PASS: file-level tamper detected
+  PASS: corrupt trailing line raises ChronicleError
+[H14] refuses to anchor an inconsistent chain
+  PASS: make_anchor on tampered chain raises
+
+PASSED: 37  FAILED: 0  optimize=1
+VERDICT: all candidate checks passed (E2-scoped; not a proof)

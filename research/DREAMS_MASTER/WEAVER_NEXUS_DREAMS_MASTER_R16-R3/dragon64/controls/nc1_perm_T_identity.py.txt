@@ -1,0 +1,25 @@
+from collections import Counter, deque
+MOD=8
+X=[(a,b) for a in range(MOD) for b in range(MOD)]
+def mmul(A,B):
+    return ((A[0]*B[0]+A[1]*B[2])%MOD,(A[0]*B[1]+A[1]*B[3])%MOD,
+            (A[2]*B[0]+A[3]*B[2])%MOD,(A[2]*B[1]+A[3]*B[3])%MOD)
+def act(A,v):
+    a,b,c,d=A; x,y=v
+    return ((a*x+b*y)%MOD,(c*x+d*y)%MOD)
+S=(0,7,1,0); T=(1,0,0,1); I=(1,0,0,1)
+G={I}; q=deque([I])
+while q:
+    A=q.popleft()
+    for g in (S,T):
+        B=mmul(g,A)
+        if B not in G: G.add(B); q.append(B)
+SL2={(a,b,c,d) for a in range(8) for b in range(8) for c in range(8) for d in range(8)
+     if (a*d-b*c)%8==1}
+fixdist=Counter(sum(act(g,v)==v for v in X) for g in G)
+burnside=sum(c*f*f for f,c in fixdist.items())//len(G)
+print("|<S,T>| =",len(G))
+print("|SL(2,Z/8Z)| =",len(SL2))
+print("generated equals SL2:",G==SL2)
+print("fixed-point distribution:",dict(sorted(fixdist.items())))
+print("Burnside orbitals =",burnside)

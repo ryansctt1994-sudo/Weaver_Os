@@ -1,0 +1,7 @@
+invoking: node impl_chronicle_mmr.cjs
+feeding 4 leaf counts on stdin
+
+[FAIL] implementation exited 1
+       stderr: Node.js v22.23.5
+
+CONFORMANCE: FAIL

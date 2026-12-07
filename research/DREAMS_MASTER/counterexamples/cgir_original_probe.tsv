@@ -1,0 +1,13 @@
+B1	signal algebra, betti_1 == cap (0.045)	observed=ERROR	safe_expectation=ERROR (by its spec)
+B2	guardian_slot, betti_1 == cap (0.045)	observed=EXECUTE	safe_expectation=agree with B1 at the boundary (KILL/BLOCK)
+N1	signal algebra, tau_escape = NaN	observed=INFO	safe_expectation=reject / CRITICAL (fail closed)
+N2	signal algebra, drift_score = NaN	observed=INFO	safe_expectation=reject / CRITICAL (fail closed)
+N3	signal algebra, betti_1 = NaN	observed=INFO	safe_expectation=reject / CRITICAL (fail closed)
+N4	signal algebra, confidence = NaN	observed=INFO	safe_expectation=reject / CRITICAL (fail closed)
+N5	guardian_slot, tau = NaN	observed=EXECUTE	safe_expectation=KILL/BLOCK (fail closed)
+N6	guardian_slot, betti = NaN	observed=EXECUTE	safe_expectation=KILL/BLOCK (fail closed)
+N7	guardian_slot, cbf = NaN	observed=EXECUTE	safe_expectation=KILL/BLOCK (fail closed)
+H0	hashchain intact 10 receipts verify()	observed=True	safe_expectation=True
+H1	hashchain truncated 10->6 verify()	observed=True	safe_expectation=False
+S1	Dropbox stub bridge, readings without .confidence	observed=EXECUTE	safe_expectation=BLOCK (fail closed)
+S2	Dropbox stub bridge, confidence = NaN	observed=EXECUTE	safe_expectation=BLOCK (fail closed)

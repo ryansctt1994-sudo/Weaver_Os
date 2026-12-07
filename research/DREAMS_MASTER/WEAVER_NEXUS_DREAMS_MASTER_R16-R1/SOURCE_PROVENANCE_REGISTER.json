@@ -1,0 +1,164 @@
+{
+  "designation": "WEAVER_NEXUS_DREAMS_MASTER_R16-R1",
+  "standing": "R4 / E2-SCOPED / W0 / O0 / HOLD",
+  "hash_method": "sha256 of file bytes at time of generation (Weaver_Os working tree on ccr-b6e6f462-qgsw9r)",
+  "files": {
+    "S-MMR-PY": {
+      "path": "research/DREAMS_MASTER/test_results/mmr/conf_python.log",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "3cb920f5e81a092547bf6da1b537d95b390cbcb4e403867ed97ab4bc526746eb",
+      "bytes": 259
+    },
+    "S-MMR-NODE": {
+      "path": "research/DREAMS_MASTER/test_results/mmr/conf_node.log",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "284b8a268154b44a93300a4ae1ac99336e5cdf12c9a71824737b82ac8ce7f6ce",
+      "bytes": 303
+    },
+    "S-MMR-RUST": {
+      "path": "research/DREAMS_MASTER/test_results/mmr/conf_rust.log",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "2198e9e8af3817f4600abde75abff1280c8895145819b7f2e96869ab25b86b0f",
+      "bytes": 281
+    },
+    "S-MMR-GOLD": {
+      "path": "research/DREAMS_MASTER/witness_packages/chronicle_mmr_w1/canonical/chronicle_golden_vectors.csv",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "131936da97ed039d96138727f18e062d27ff91037a1d286a6f323255b6131608",
+      "bytes": 938916
+    },
+    "S-MMR-SPEC": {
+      "path": "research/DREAMS_MASTER/witness_packages/chronicle_mmr_w1/canonical/CONFORMANCE_SPEC.md",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "37b927d231f76e413b2b163f8255bd13936a2273a453949fbe49e323441114bb",
+      "bytes": 3603
+    },
+    "S-MMR-NAV": {
+      "path": "research/DREAMS_MASTER/test_results/mmr/phase1_navigation_selftest.log",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "577b0c2fc4ab71ff8056968c36f66a8b20257305dc385341fcc0cc46e1097338",
+      "bytes": 356
+    },
+    "S-C7-EVID": {
+      "path": "research/DREAMS_MASTER/remediation/c7_chronicle_exit/c7_evidence.tsv",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "583e9802932388dce6609e748ec20ae9fbd08b18739f59f24c6b5902441023bd",
+      "bytes": 1270
+    },
+    "S-C7C8-CAMP": {
+      "path": "research/DREAMS_MASTER/remediation/c7_c8_applied/campaign.tsv",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "31deeccf0ccd46761b0883e8e13ccfa0b719738f7fbd5ff7f824d287c4e7b4d8",
+      "bytes": 1930
+    },
+    "S-CGIR-NAN": {
+      "path": "research/DREAMS_MASTER/counterexamples/cgir_full_bridge_nan_probe.tsv",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "4d891513b54ece145b68eb7edbcd9d9c63e2bea2b833787ee8b9c324122a43a5",
+      "bytes": 692
+    },
+    "S-PC-PROBE": {
+      "path": "research/DREAMS_MASTER/counterexamples/protected_commit_probe.tsv",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "653a332eb1ed117ab6958fbf46b1b2ef7ad792252fc28c1d0291234caa3a637a",
+      "bytes": 2288
+    },
+    "S-DROPBOX": {
+      "path": "research/DREAMS_MASTER/DROPBOX_ROOT_CLASSIFICATION.tsv",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "5d655534cf04cce9515ae683c77837276cb0c2612a73705f67758b3bd4a6efd9",
+      "bytes": 8501
+    },
+    "S-OBLIG": {
+      "path": "research/DREAMS_MASTER/OBLIGATIONS_COMPARISON.md",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "4dd9dfad2383851b66f6b8f3876df47f1598137800e683e2633eb3006fc9edf3",
+      "bytes": 6655
+    },
+    "S-BASELINE": {
+      "path": "research/DREAMS_MASTER/DREAMS_CANONICAL_BASELINE.md",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "09750e603193eceee0035dc8ed7075fb0134fdeeb09902c61a5a2827c6ccd64e",
+      "bytes": 3280
+    },
+    "S-RUNTIME-README": {
+      "path": "packages/runtime/README.md",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "08b77a17637f95444c3ce2b81eab8e514cdf068ebd3b550ae4d8e86cd0eb669d",
+      "bytes": 2202
+    },
+    "S-CATALOG": {
+      "path": "governance/consolidation-v0.1/catalog.json",
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "branch": "ccr-b6e6f462-qgsw9r",
+      "sha256": "e0010375bb6fece8e47c0e35cfec826fd295183db536549b40432ffc0537c305",
+      "bytes": 6685
+    }
+  },
+  "repo_references": {
+    "S-CANDIDATE-CV": {
+      "repo": "ryansctt1994-sudo/cathedral-verified",
+      "ref": "483cc6a",
+      "kind": "PR #19 candidate (draft, not for merge)"
+    },
+    "S-CANONICAL-CV": {
+      "repo": "ryansctt1994-sudo/cathedral-verified",
+      "ref": "1c41817",
+      "kind": "main; chronicle/chronicle.py blob 22ea38402c9eb7c4... (sha256); test_chronicle.py blob a6a9966d",
+      "path": "chronicle/"
+    },
+    "S-C7C8-PR20": {
+      "repo": "ryansctt1994-sudo/cathedral-verified",
+      "ref": "b2ac429",
+      "kind": "PR #20 draft: C7 c6bbfa7, C8 b2ac429"
+    },
+    "S-WEAVEROS-PR156": {
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "ref": "3a53fb9",
+      "kind": "PR #156 draft; CI 12/12 success at head"
+    },
+    "S-CATHEDRAL-PC": {
+      "repo": "ryansctt1994-sudo/Weaver--Cathedral-",
+      "ref": "c78b90b",
+      "kind": "core/authority/protected_commit.py (read-only)"
+    },
+    "S-PR21": {
+      "repo": "ryansctt1994-sudo/Weaver_Os",
+      "ref": "a8b1b1b3",
+      "kind": "PR #21 draft (TX-AUTH-001); not reviewed"
+    }
+  },
+  "absent_sources": {
+    "A-PASS6-ENG": "dreams-p6-engineering_2026-12-04/ (reported; not present in this environment)",
+    "A-PASS6-REC": "dreams-p6-recovery_2026-12-04/ (reported; not present)",
+    "A-R13": "Cathedral R13 archive/inventory package (not located)",
+    "A-R14": "Cathedral R14 requirements/adjudication package (not located)",
+    "A-R15": "Weaver R15 consolidated package and R15 review transfer (not located)",
+    "A-EVREG": "Weaver Nexus Evidence Register (not located)",
+    "A-K22": "K22-PROOF-CLOSURE-001 (not located; K22 appears only in unrelated Delta-717 lockfiles)",
+    "A-FMC": "Formal mathematics consolidation incl. Dragon-64 (not located)",
+    "A-HW": "13.2M-cycle hardware simulation log (not located; packages/runtime/README cites the figure)",
+    "A-NODE-FULL": "Node implementation run over all 8,197 canonical leaf counts (only an 8,193-count run exists)",
+    "A-R16": "R16 candidate inventories (3,155 / 1,674 / 366 / 541 / 767) (not located)",
+    "A-EAL-AAP": "EAL-AAP specification text (not located)",
+    "A-DCT": "DCT-001\u2013012 namespace source (not located)",
+    "A-OCT11": "Oct 11 closure-candidate verifier source (not located)",
+    "A-AO-LEAN": "Alpha-Omega Lean 124/124 results (catalog AO-ROOT, NOT_RUN)",
+    "A-AL": "Assurance-Lab state/transition results (catalog AL-MODEL, AL-MUTANTS, NOT_RUN)",
+    "A-CATH-GATE": "Cathedral gate/custody model results (catalog CATHEDRAL-GATE, NOT_RUN)"
+  }
+}

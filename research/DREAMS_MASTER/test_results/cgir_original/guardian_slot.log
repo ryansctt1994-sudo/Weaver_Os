@@ -1,0 +1,58 @@
+======================================================================
+GUARDIAN SLOT — Cathedral-OS Δ717 v6.0
+======================================================================
+
+── TEST SUITE ──
+
+  ✓ _test_baseline_mean_affects_marginal
+  ✓ _test_betti_breach_kills
+  ✓ _test_boundary_cbf_at_zero
+  ✓ _test_boundary_tau_at_floor
+  ✓ _test_cbf_breach_kills
+  ✓ _test_chi_collapse_kills
+  ✓ _test_chi_elevated_blocks
+  ✓ _test_drift_elevated_blocks
+  ✓ _test_evaluation_time_recorded
+  ✓ _test_fail_closed_on_error
+  ✓ _test_human_execute_no_override_of_blocks
+  ✓ _test_human_hold_blocks
+  ✓ _test_human_kill_overrides_all
+  ✓ _test_iteration_at_max_executes
+  ✓ _test_iteration_exceeded_kills
+  ✓ _test_kill_priority_over_block
+  ✓ _test_low_confidence_blocks
+  ✓ _test_multiple_kill_reasons
+  ✓ _test_nominal_execute
+  ✓ _test_receipt_changes_with_input
+  ✓ _test_receipt_deterministic
+  ✓ _test_result_has_receipt
+  ✓ _test_result_to_dict
+  ✓ _test_signal_to_dict
+  ✓ _test_stats_reset
+  ✓ _test_stats_tracking
+  ✓ _test_tau_below_floor_kills
+  ✓ _test_tau_marginal_blocks
+
+  Results: 28 passed, 0 failed, 28 total
+
+── DEMO EVALUATIONS ──
+
+  Nominal              → EXECUTE   [—]
+  Low τ (KILL)         → KILL      [TAU_BELOW_FLOOR]
+  High drift           → BLOCK     [DRIFT_ELEVATED]
+  χ collapse           → KILL      [CHI_COLLAPSED]
+  CBF breach           → KILL      [CBF_BREACHED]
+  Low conf             → BLOCK     [LOW_CONFIDENCE]
+  Human KILL           → KILL      [HUMAN_KILL]
+  Human HOLD           → BLOCK     [HUMAN_HOLD]
+
+  Stats: {'evaluations': 8, 'kills': 4, 'blocks': 3, 'executes': 1}
+
+── RECEIPT ──
+  SHA-256: 91bc2ff6ca4acf9d0fcc12aeceb0478fe3b331caa05fb9f7a8c88f8cf36db535
+  File:    guardian_slot.py
+  Tests:   28/28
+
+======================================================================
+  Section C gap: safety/guardian_slot.py — CLOSED
+======================================================================

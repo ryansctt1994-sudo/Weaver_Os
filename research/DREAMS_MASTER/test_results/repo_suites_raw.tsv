@@ -1,0 +1,27 @@
+cv_chronicle	0	/home/user/cathedral-verified	0s	cd chronicle && python3 test_chronicle.py
+cv_hw	2	/home/user/cathedral-verified	0s	make test-hw
+wos_pytest	2	/home/user/Weaver_Os	2s	python -m pytest -q -p no:cacheprovider
+wos_verify_all	1	/home/user/Weaver_Os	43s	python -m tools.verify_all
+wos_check_frame	0	/home/user/Weaver_Os	0s	make check-frame
+wos_verifier_mutations	0	/home/user/Weaver_Os	42s	python -m tools.check_verifier_mutations
+wos_hw_negative	1	/home/user/Weaver_Os	0s	python3 tools/hw_negative_controls.py
+wos_test_hw	2	/home/user/Weaver_Os	0s	make test-hw
+wos_ledger_selftest	0	/home/user/Weaver_Os	0s	python governance/consolidation-v0.1/ledger.py --self-test && python governance/consolidation-v0.1/ledger_v02.py --self-test
+wos_witness_rc1	0	/home/user/Weaver_Os	0s	python -m tools.run_verified_witness releases/weaver-witness-signed-rc1/WEAVER_WITNESS_SIGNED_RC1.zip --expected-key-sha256 5ac8e9d25de8d37cd9165d4a7458c34634aeded53c1709573ddf4cc122bcefb9
+wos_spine_receipt	0	/home/user/Weaver_Os	1s	python3 -m tools.emit_spine_receipt --output $SCRATCH/test_results/spine-execution-receipt.json
+wc_pytest	0	/home/user/Weaver--Cathedral-	9s	python -m pytest -q -p no:cacheprovider
+zk_pytest	0	/home/user/zorel-kernel	1s	python -m pytest -q -p no:cacheprovider tests
+d717_tsc_build	0	/home/user/Delta-717	4s	npm ci --no-audit --no-fund && npx tsc --noEmit -p . && npm run build
+d717_guide_pytest	0	/home/user/Delta-717	11s	python -m pytest -q -p no:cacheprovider tests/guide
+d717_claim_audit	2	/home/user/Delta-717	0s	python .claim-auditor/skills/governance/claim_audit/claim_audit.py . --json $SCRATCH/test_results/d717-claims.json
+zk_claim_audit	2	/home/user/zorel-kernel	1s	python .claim-auditor/skills/governance/claim_audit/claim_audit.py . --json $SCRATCH/test_results/zk-claims.json
+wc_claim_audit	0	/home/user/Weaver--Cathedral-	0s	python skills/governance/claim_audit/claim_audit.py . --json $SCRATCH/test_results/wc-claims.json
+cv_hw	0	/home/user/cathedral-verified	1s	make test-hw
+wos_pytest	0	/home/user/Weaver_Os	15s	python -m pytest -q -p no:cacheprovider
+wos_hw_negative	0	/home/user/Weaver_Os	99s	python3 tools/hw_negative_controls.py
+wos_test_hw	2	/home/user/Weaver_Os	16s	make test-hw
+wos_mypy	0	/home/user/Weaver_Os	1s	mypy triadic_controls src packages/contracts packages/runtime packages/verifier packages/witness
+wos_ruff	0	/home/user/Weaver_Os	1s	ruff check .
+wos_verify_all	0	/home/user/Weaver_Os	66s	python -m tools.verify_all; rc=$?; mv verification-output $SCRATCH/test_results/wos_verification-output_run2; exit $rc
+d717_claim_audit	0	/home/user/Delta-717	0s	python $SCRATCH/claim-auditor/skills/governance/claim_audit/claim_audit.py . --json $SCRATCH/test_results/d717-claims.json
+zk_claim_audit	0	/home/user/zorel-kernel	1s	python $SCRATCH/claim-auditor/skills/governance/claim_audit/claim_audit.py . --json $SCRATCH/test_results/zk-claims.json
