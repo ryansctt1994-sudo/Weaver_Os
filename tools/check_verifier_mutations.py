@@ -122,7 +122,7 @@ MUTATIONS = [
         "packages/verifier/weaver_verifier/crypto.py",
         "            if not self.replay_cache.check_and_record(",
         "            if False and not self.replay_cache.check_and_record(",
-        "tests/triadic_controls/test_crypto_verifier.py::test_valid_envelope_then_replay_detected",
+        "tests/triadic_controls/test_crypto_verifier.py::test_valid_level_3_envelope_then_replay_detected",
     ),
     (
         "crypto-registry-root-signature",
