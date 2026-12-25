@@ -471,6 +471,11 @@ class CryptoVerifier:
         verified_keys: list[str] = []
         verified_groups: set[str] = set()
         failure_codes: list[str] = []
+        # Replay keys of blocks that passed every check. They are recorded only after the
+        # whole envelope (every block, then quorum) has passed, so a refused envelope never
+        # consumes a nonce. Otherwise anyone holding a signed envelope could append one junk
+        # block, submit it, and burn the real signer's nonce.
+        pending_replay_keys: list[str] = []
         signing_domain = envelope["signing_domain"]
         payload_type = envelope["payload_type"]
         payload_schema_version = envelope["payload_schema_version"]
@@ -558,11 +563,10 @@ class CryptoVerifier:
             if not is_authorized:
                 failure_codes.append(role_failure or "ISSUER_ROLE_UNAUTHORIZED")
                 continue
-            if not self.replay_cache.check_and_record(
-                replay_key, expires_at=cache_expiry, now=now_ts
-            ):
+            if replay_key in pending_replay_keys:
                 failure_codes.append("REPLAY_DETECTED")
                 continue
+            pending_replay_keys.append(replay_key)
             verified_issuers.append(issuer_id)
             verified_keys.append(key_id)
             if separation_group:
@@ -589,6 +593,21 @@ class CryptoVerifier:
                     "Insufficient independent organizational signatures for requested level."
                 ),
             )
+        # Every block and the quorum passed: consume the nonces now. A concurrent duplicate
+        # that wins the race between seen() above and this point is still refused here.
+        for replay_key in pending_replay_keys:
+            if not self.replay_cache.check_and_record(
+                replay_key, expires_at=cache_expiry, now=now_ts
+            ):
+                return VerificationResult(
+                    False,
+                    "SIGNATURE_VERIFICATION_FAILED",
+                    ["REPLAY_DETECTED"],
+                    verified_issuers,
+                    now_iso,
+                    verified_keys=verified_keys,
+                    failure_details="A signature nonce was consumed concurrently.",
+                )
         return VerificationResult(
             True,
             "REFUSAL_SIGNATURE_VALIDATED" if is_refusal else "TOKEN_SIGNATURE_VALIDATED",

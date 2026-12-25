@@ -143,6 +143,17 @@ def validate_event_integrity(
     verify_event_signature(event)
 
 
+def _index_matches(value: Any, expected: int) -> bool:
+    """True only for an exact ``int`` equal to ``expected``.
+
+    Python's ``==`` lets ``1.0`` and ``True`` stand in for ``1``, and JSON Schema
+    "integer" accepts ``1.0``. Those aliases hash differently from the integer
+    form, so the same chain position could be held by byte-different events.
+    """
+
+    return type(value) is int and value == expected
+
+
 def verify_chain(
     events: Iterable[dict[str, Any]], validator: Draft202012Validator | None = None
 ) -> list[dict[str, Any]]:
@@ -160,7 +171,7 @@ def verify_chain(
     for expected_index, event in enumerate(verified_events):
         validate_event_integrity(event, validator=active_validator)
 
-        if event["index"] != expected_index:
+        if not _index_matches(event["index"], expected_index):
             raise LedgerChainError(
                 f"event index mismatch at position {expected_index}: got {event['index']}"
             )
@@ -242,7 +253,7 @@ class TriadLedger:
             expected_index = len(events)
             expected_prev_hash = events[-1]["event_hash"] if events else GENESIS_PREV_HASH
 
-            if event.get("index") != expected_index:
+            if not _index_matches(event.get("index"), expected_index):
                 raise LedgerChainError(
                     f"event index mismatch: got {event.get('index')!r} expected {expected_index!r}"
                 )

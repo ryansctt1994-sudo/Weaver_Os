@@ -148,9 +148,40 @@ def test_valid_envelope_then_replay_detected(keypair, mock_registry):
     assert result_1.is_valid is False
     assert "INSUFFICIENT_QUORUM" in result_1.failure_codes
 
+    # A refused envelope consumes no nonce, so presenting it again is refused for the same
+    # reason (quorum), not as a replay.
     result_2 = verifier.verify_authority_token(envelope, requested_level=4, inner_payload=payload)
     assert result_2.is_valid is False
-    assert "REPLAY_DETECTED" in result_2.failure_codes
+    assert "INSUFFICIENT_QUORUM" in result_2.failure_codes
+    assert "REPLAY_DETECTED" not in result_2.failure_codes
+
+
+def test_appended_junk_block_does_not_burn_valid_signers_nonce(keypair, mock_registry):
+    signing_key, _ = keypair
+    cache = InMemoryReplayCache()
+    verifier = CryptoVerifier(key_registry=mock_registry, replay_cache=cache)
+    payload = authority_payload(level=3)
+    envelope = signed_envelope(
+        signing_key, nonce="seq-junk", inner_payload=payload, scope_hash="9" * 64
+    )
+    poisoned = {
+        **envelope,
+        "signatures": envelope["signatures"]
+        + [
+            {
+                **envelope["signatures"][0],
+                "issuer_id": "99999999-9999-4999-8999-999999999999",
+                "key_id": "88888888-8888-4888-8888-888888888888",
+            }
+        ],
+    }
+
+    result_1 = verifier.verify_authority_token(poisoned, requested_level=3, inner_payload=payload)
+    assert result_1.is_valid is False
+    assert "UNKNOWN_ISSUER" in result_1.failure_codes
+
+    result_2 = verifier.verify_authority_token(envelope, requested_level=3, inner_payload=payload)
+    assert result_2.is_valid is True
 
 
 def test_valid_level_3_envelope_then_replay_detected(keypair, mock_registry):
