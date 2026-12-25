@@ -66,9 +66,7 @@ def test_loaded_float_index_ledger_is_refused(tmp_path):
     first = make_event(key, 0, GENESIS_PREV_HASH)
     second = make_event(key, 1.0, first["event_hash"])
     path = tmp_path / "ledger.jsonl"
-    path.write_text(
-        "".join(json.dumps(e, sort_keys=True, separators=(",", ":")) + "\n" for e in (first, second)),
-        encoding="utf-8",
-    )
+    lines = [json.dumps(e, sort_keys=True, separators=(",", ":")) for e in (first, second)]
+    path.write_text("".join(line + "\n" for line in lines), encoding="utf-8")
     with pytest.raises(LedgerChainError, match="event index mismatch"):
         TriadLedger(path).load_events()
